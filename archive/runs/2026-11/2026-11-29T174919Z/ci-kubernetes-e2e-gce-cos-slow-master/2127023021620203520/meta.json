@@ -1,0 +1,72 @@
+{
+  "job": "ci-kubernetes-e2e-gce-cos-slow-master",
+  "build": "2127023021620203520",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-slow-master",
+  "started": 1795956812,
+  "created": 1795956781,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "gce-cos-slow-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-api-machinery] Servers with support for API chunking should support continue listing from the last key if the original version has been compacted away, though the list is inconsistent [Conformance] [Slow]",
+          "status": "FAIL",
+          "message": "[FAILED] Expected\n    <int>: 440\nto be ==\n    <int>: 400\nIn [It] at: k...ernetes/test/e2e/apimachinery/chunking.go:202 @ 11/29/26 13:13:23.405\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gce-cos-slow-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.focus=\\[Slow\\] --ginkgo.ski...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1795960080,
+  "commits": {
+    "kubernetes/kubernetes": "ce9710e510979a14cdbe27f70fd695cf5a703db7"
+  },
+  "job_version": "v1.38.0-beta.0.911+ce9710e510979a",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-slow-master/2127023021620203520",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-slow-master/2127023021620203520/build-log.txt",
+  "log": {
+    "bytes": 123840,
+    "md5": "3056919825163108c17857416e10deaf",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 20789,
+    "gcs": {
+      "generation": "1795960086668079",
+      "md5": "3056919825163108c17857416e10deaf",
+      "crc32c": "34d4a64e",
+      "bytes": 123840,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 97014,
+    "md5": "743bbacd232399fbca97ac75347e9a0a",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12363,
+    "gcs": {
+      "generation": "1795960089493247",
+      "md5": "743bbacd232399fbca97ac75347e9a0a",
+      "crc32c": "d459604e",
+      "bytes": 97014,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-11-29T174919Z",
+  "archived_at": 1795974559.0,
+  "settled": true,
+  "final": false
+}

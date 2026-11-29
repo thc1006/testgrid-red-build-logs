@@ -1,0 +1,72 @@
+{
+  "job": "ci-kubernetes-e2e-gce-cos-default-master",
+  "build": "2126969921668648960",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master",
+  "started": 1795944150,
+  "created": 1795944121,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-default-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-api-machinery] CustomResourceValidationRules [Privileged:ClusterAdmin] MUST fail validation for create of a custom resource that does not satisfy the x-kubernetes-validations rules",
+          "status": "FAIL",
+          "message": "[FAILED] creating CustomResourceDefinition: object is being deleted: c.../e2e/apimachinery/crd_validation_rules.go:133 @ 11/29/26 09:34:48.532\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gce-cos-default-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1795946389,
+  "commits": {
+    "kubernetes/kubernetes": "ce9710e510979a14cdbe27f70fd695cf5a703db7"
+  },
+  "job_version": "v1.38.0-beta.0.911+ce9710e510979a",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2126969921668648960",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2126969921668648960/build-log.txt",
+  "log": {
+    "bytes": 137211,
+    "md5": "697616214188c39ee7a2735c8a7dfbfd",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 22212,
+    "gcs": {
+      "generation": "1795946402367731",
+      "md5": "697616214188c39ee7a2735c8a7dfbfd",
+      "crc32c": "95cd45aa",
+      "bytes": 137211,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 96993,
+    "md5": "cec898e23c8302b98bd014496afa0384",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12361,
+    "gcs": {
+      "generation": "1795946407259143",
+      "md5": "cec898e23c8302b98bd014496afa0384",
+      "crc32c": "f19fac96",
+      "bytes": 96993,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-11-29T174919Z",
+  "archived_at": 1795974559.0,
+  "settled": true,
+  "final": false
+}
