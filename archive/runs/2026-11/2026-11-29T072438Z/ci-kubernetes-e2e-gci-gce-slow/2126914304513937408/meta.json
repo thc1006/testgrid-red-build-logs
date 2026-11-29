@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-gci-gce-slow",
+  "build": "2126914304513937408",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow",
+  "started": 1795930861,
+  "created": 1795930861,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "gce-cos-master-slow",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] HostPathType Character Device Should be able to mount character device 'achardev' successfully when HostPathType is HostPathCharDev [Slow]",
+          "status": "FAIL",
+          "message": "[FAILED] command: \"mknod /mnt/test/achardev c 89 1\", stdout: \nstderr: ...ernetes/test/e2e/storage/host_path_type.go:273 @ 11/29/26 06:03:34.97\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gci-gce-slow.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.focus=\\[Slow\\] --ginkgo.ski...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1795933676,
+  "commits": {},
+  "job_version": "v1.38.0-beta.0.911+ce9710e510979a",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2126914304513937408",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2126914304513937408/build-log.txt",
+  "log": {
+    "bytes": 122370,
+    "md5": "f9728edecd41fe4e88ab21ec6b0e2b27",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 21089,
+    "gcs": {
+      "generation": "1795933682249304",
+      "md5": "f9728edecd41fe4e88ab21ec6b0e2b27",
+      "crc32c": "57d9cd3e",
+      "bytes": 122370,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 87356,
+    "md5": "ab183ca376ca38a9f1ef23da02a615e0",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11668,
+    "gcs": {
+      "generation": "1795933684760196",
+      "md5": "ab183ca376ca38a9f1ef23da02a615e0",
+      "crc32c": "fe0105c1",
+      "bytes": 87356,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-11-29T072438Z",
+  "archived_at": 1795937078.0,
+  "settled": false,
+  "final": false
+}

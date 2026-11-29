@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-unit",
+  "build": "2126798792257703936",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-unit",
+  "started": 1795903350,
+  "created": 1795903320,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "ci-kubernetes-unit",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "[sig-storage] k8s.io/kubernetes/pkg/registry/core/persistentvolume.storage",
+          "status": "FAIL",
+          "message": "Failed\n=== RUN   TestCreate\n    resttest.go:341: unexpected obj: &core...7399: use of closed network connection\"}\n--- FAIL: TestCreate (0.18s)\n"
+        },
+        {
+          "test": "ci-kubernetes-unit.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1795904773,
+  "commits": {
+    "kubernetes/kubernetes": "ce9710e510979a14cdbe27f70fd695cf5a703db7"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-unit/2126798792257703936",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-unit/2126798792257703936/build-log.txt",
+  "log": {
+    "bytes": 245866,
+    "md5": "62fb93ac14e2f47494ce447cad7e376d",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 34704,
+    "gcs": {
+      "generation": "1795904773696043",
+      "md5": "62fb93ac14e2f47494ce447cad7e376d",
+      "crc32c": "7bff69d2",
+      "bytes": 245866,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 92367,
+    "md5": "98f3a1c882f9a4d8d6c6b4842d70c33b",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11647,
+    "gcs": {
+      "generation": "1795904775934034",
+      "md5": "98f3a1c882f9a4d8d6c6b4842d70c33b",
+      "crc32c": "4077fe61",
+      "bytes": 92367,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-11-29T072438Z",
+  "archived_at": 1795937078.0,
+  "settled": true,
+  "final": false
+}
