@@ -1,0 +1,334 @@
+{
+  "job": "ci-kubernetes-node-e2e-containerd",
+  "build": "2127290789271703552",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-node-e2e-containerd",
+  "started": 1796020653,
+  "created": 1796020621,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "ci-node-e2e",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-node-e2e-containerd.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Node Tests",
+          "status": "FAIL",
+          "message": "error during go run /home/prow/go/src/k8s.io/kubernetes/test/e2e_node/...o/test-infra/jobs/e2e_node/containerd/image-config.yaml: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796022873,
+  "commits": {
+    "kubernetes/test-infra": "521076268d0f675e0155d7aad761b981ecced76a",
+    "kubernetes/kubernetes": "ce9710e510979a14cdbe27f70fd695cf5a703db7"
+  },
+  "job_version": "v1.38.0-beta.0.911+ce9710e510979a",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-node-e2e-containerd/2127290789271703552",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-node-e2e-containerd/2127290789271703552/build-log.txt",
+  "log": {
+    "bytes": 2991833,
+    "md5": "e11468b5ce959768a3027e389a177412",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 374654,
+    "gcs": {
+      "generation": "1796022874568576",
+      "md5": "e11468b5ce959768a3027e389a177412",
+      "crc32c": "3961aa1f",
+      "bytes": 2991833,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 98212,
+    "md5": "56fcaeea19b0c33e18a25dd77da16fb6",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12377,
+    "gcs": {
+      "generation": "1796022876481869",
+      "md5": "56fcaeea19b0c33e18a25dd77da16fb6",
+      "crc32c": "81d6d08b",
+      "bytes": 98212,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": true,
+  "archived_by_run": "2026-11-30T223337Z",
+  "archived_at": 1796078017.0,
+  "settled": true,
+  "final": false,
+  "artifacts_asset": {
+    "name": "ci-kubernetes-node-e2e-containerd_2127290789271703552.tar.xz",
+    "month": "2026-11",
+    "bytes": 10313588,
+    "sha256": "2ebe7fe4ef8d92be3960e69018a4dd70e8e2545538b0b6d541235c2e2ff81389",
+    "members": [
+      {
+        "path": "artifacts/junit_cos01.xml",
+        "bytes": 476753,
+        "md5": "62f978eeda888d6dfe7aa3a95135dc51",
+        "gcs": {
+          "generation": "1796022873523753",
+          "md5": "62f978eeda888d6dfe7aa3a95135dc51",
+          "crc32c": "7e0ad651",
+          "bytes": 476753,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/junit_runner.xml",
+        "bytes": 1906,
+        "md5": "ff7913ef572daac02e69bd6bf7e960a5",
+        "gcs": {
+          "generation": "1796022873582353",
+          "md5": "ff7913ef572daac02e69bd6bf7e960a5",
+          "crc32c": "90494345",
+          "bytes": 1906,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/junit_ubuntu01.xml",
+        "bytes": 553996,
+        "md5": "477eab630868c11ecb21c88f75ea33c4",
+        "gcs": {
+          "generation": "1796022873354938",
+          "md5": "477eab630868c11ecb21c88f75ea33c4",
+          "crc32c": "8d746a49",
+          "bytes": 553996,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/metadata.json",
+        "bytes": 141,
+        "md5": "9343e2ed1b6799dffd83e0fab068e7d7",
+        "gcs": {
+          "generation": "1796022873344412",
+          "md5": "9343e2ed1b6799dffd83e0fab068e7d7",
+          "crc32c": "6e548a39",
+          "bytes": 141,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/tmp-node-e2e-2dd718b6-cos-129-19506-625-71/cloud-init.log",
+        "bytes": 14233,
+        "md5": "ea75f0f5f176c5bf5aba7b88a1c20809",
+        "gcs": {
+          "generation": "1796022873412988",
+          "md5": "ea75f0f5f176c5bf5aba7b88a1c20809",
+          "crc32c": "44dd0e21",
+          "bytes": 14233,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/tmp-node-e2e-2dd718b6-cos-129-19506-625-71/containerd-installation.log",
+        "bytes": 17,
+        "md5": "cdfc37141b925a27919a83355bf842dd",
+        "gcs": {
+          "generation": "1796022874052708",
+          "md5": "cdfc37141b925a27919a83355bf842dd",
+          "crc32c": "4cbc7ffc",
+          "bytes": 17,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/tmp-node-e2e-2dd718b6-cos-129-19506-625-71/containerd.log",
+        "bytes": 24674638,
+        "md5": "d95958205ca11731e72326f0f0b2e326",
+        "gcs": {
+          "generation": "1796022874384494",
+          "md5": "d95958205ca11731e72326f0f0b2e326",
+          "crc32c": "c03bdf46",
+          "bytes": 24674638,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/tmp-node-e2e-2dd718b6-cos-129-19506-625-71/kern.log",
+        "bytes": 52425,
+        "md5": "b6c03f4c579ffda4ac07d9fb44a75f2e",
+        "gcs": {
+          "generation": "1796022873396089",
+          "md5": "b6c03f4c579ffda4ac07d9fb44a75f2e",
+          "crc32c": "df204d8b",
+          "bytes": 52425,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/tmp-node-e2e-2dd718b6-cos-129-19506-625-71/kubelet.log",
+        "bytes": 39279829,
+        "md5": "a04f97bc104f586c62750344e15c8841",
+        "gcs": {
+          "generation": "1796022873804981",
+          "md5": "a04f97bc104f586c62750344e15c8841",
+          "crc32c": "92a1ff71",
+          "bytes": 39279829,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/tmp-node-e2e-2dd718b6-cos-129-19506-625-71/serial-1.log",
+        "bytes": 198857,
+        "md5": "1809b7720be80573176e509b20598ab8",
+        "gcs": {
+          "generation": "1796022873410249",
+          "md5": "1809b7720be80573176e509b20598ab8",
+          "crc32c": "ca60be0f",
+          "bytes": 198857,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/tmp-node-e2e-2dd718b6-cos-129-19506-625-71/services.log",
+        "bytes": 27186123,
+        "md5": "bbadc181e51eef8a1a1ebf20d75055a5",
+        "gcs": {
+          "generation": "1796022873986203",
+          "md5": "bbadc181e51eef8a1a1ebf20d75055a5",
+          "crc32c": "f450340c",
+          "bytes": 27186123,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/tmp-node-e2e-2dd718b6-cos-129-19506-625-71/tmp-node-e2e-2dd718b6-cos-129-19506-625-71-ginkgo.log",
+        "bytes": 932926,
+        "md5": "7ad842a91ce777a385c5124b6bc579db",
+        "gcs": {
+          "generation": "1796022873349036",
+          "md5": "7ad842a91ce777a385c5124b6bc579db",
+          "crc32c": "7975c34f",
+          "bytes": 932926,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/tmp-node-e2e-2dd718b6-ubuntu-gke-2404-1-34-amd64-v20261123-system.log",
+        "bytes": 28971484,
+        "md5": "1490b93fa8fa5149f5d1dcca33a4e526",
+        "gcs": {
+          "generation": "1796022874297165",
+          "md5": "1490b93fa8fa5149f5d1dcca33a4e526",
+          "crc32c": "a933f08a",
+          "bytes": 28971484,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/tmp-node-e2e-2dd718b6-ubuntu-gke-2404-1-34-amd64-v20261123/cloud-init.log",
+        "bytes": 20722,
+        "md5": "71f2fbf31c5c6e16845fb688b882a8df",
+        "gcs": {
+          "generation": "1796022873548340",
+          "md5": "71f2fbf31c5c6e16845fb688b882a8df",
+          "crc32c": "120796d2",
+          "bytes": 20722,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/tmp-node-e2e-2dd718b6-ubuntu-gke-2404-1-34-amd64-v20261123/containerd-installation.log",
+        "bytes": 17,
+        "md5": "cdfc37141b925a27919a83355bf842dd",
+        "gcs": {
+          "generation": "1796022873448761",
+          "md5": "cdfc37141b925a27919a83355bf842dd",
+          "crc32c": "4cbc7ffc",
+          "bytes": 17,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/tmp-node-e2e-2dd718b6-ubuntu-gke-2404-1-34-amd64-v20261123/containerd.log",
+        "bytes": 26528884,
+        "md5": "06facceb94563304d11d3aa048f36a50",
+        "gcs": {
+          "generation": "1796022873943856",
+          "md5": "06facceb94563304d11d3aa048f36a50",
+          "crc32c": "ea1f8db9",
+          "bytes": 26528884,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/tmp-node-e2e-2dd718b6-ubuntu-gke-2404-1-34-amd64-v20261123/kern.log",
+        "bytes": 52227,
+        "md5": "56e6aca3b12fdce838a9ccba62bae5cd",
+        "gcs": {
+          "generation": "1796022873884741",
+          "md5": "56e6aca3b12fdce838a9ccba62bae5cd",
+          "crc32c": "bb9891d8",
+          "bytes": 52227,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/tmp-node-e2e-2dd718b6-ubuntu-gke-2404-1-34-amd64-v20261123/kubelet.log",
+        "bytes": 39850818,
+        "md5": "5e2cbeaff3204bd137791ce72c92cd18",
+        "gcs": {
+          "generation": "1796022874029322",
+          "md5": "5e2cbeaff3204bd137791ce72c92cd18",
+          "crc32c": "65374238",
+          "bytes": 39850818,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/tmp-node-e2e-2dd718b6-ubuntu-gke-2404-1-34-amd64-v20261123/serial-1.log",
+        "bytes": 77571,
+        "md5": "3b9662908e7e63f8116e1b4407157b90",
+        "gcs": {
+          "generation": "1796022873482161",
+          "md5": "3b9662908e7e63f8116e1b4407157b90",
+          "crc32c": "95d3e7cf",
+          "bytes": 77571,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/tmp-node-e2e-2dd718b6-ubuntu-gke-2404-1-34-amd64-v20261123/services.log",
+        "bytes": 27579065,
+        "md5": "5914a08715d51ce29a1e271f85735898",
+        "gcs": {
+          "generation": "1796022874329734",
+          "md5": "5914a08715d51ce29a1e271f85735898",
+          "crc32c": "4214e21c",
+          "bytes": 27579065,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/tmp-node-e2e-2dd718b6-ubuntu-gke-2404-1-34-amd64-v20261123/tmp-node-e2e-2dd718b6-ubuntu-gke-2404-1-34-amd64-v20261123-ginkgo.log",
+        "bytes": 986303,
+        "md5": "46e78313668173ed32f72eb871e7774e",
+        "gcs": {
+          "generation": "1796022873343356",
+          "md5": "46e78313668173ed32f72eb871e7774e",
+          "crc32c": "b85da601",
+          "bytes": 986303,
+          "encoding": "identity"
+        }
+      }
+    ],
+    "built_by_run": "2026-11-30T223337Z",
+    "pending_since": 1796078017.1981542,
+    "uploaded": {
+      "release": "node-logs-2026-11",
+      "url": "https://github.com/thc1006/testgrid-red-build-logs/releases/download/node-logs-2026-11/ci-kubernetes-node-e2e-containerd_2127290789271703552.tar.xz"
+    }
+  }
+}

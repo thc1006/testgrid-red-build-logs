@@ -1,0 +1,449 @@
+[
+  {
+    "time": 1796073514,
+    "job": "ci-kubernetes-integration-arm64-master",
+    "build": "2127512502156660736",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-arm64-master"
+    ],
+    "red_tests": [
+      "[sig-api-machinery] k8s.io/kubernetes/test/integration/apiserver.coordinatedleaderelection",
+      "ci-kubernetes-integration-arm64-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-integration-arm64-master/2127512502156660736",
+    "run": "2026-11-30T223337Z",
+    "files": [
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-integration-arm64-master/2127512502156660736/build-log.txt.gz",
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-integration-arm64-master/2127512502156660736/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 327276,
+    "settled": false,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2127512502156660736"
+  },
+  {
+    "time": 1796073150,
+    "job": "ci-node-crio-conformance",
+    "build": "2127510992047837184",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#ci-node-crio-conformance"
+    ],
+    "red_tests": [
+      "E2eNode Suite.[It] [sig-node] MirrorPod (Pod Generation) mirror pod updates mirror pod: update container image [NodeConformance]",
+      "kubetest2.Test",
+      "ci-node-crio-conformance.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-11/2026-11-30T223337Z/ci-node-crio-conformance/2127510992047837184",
+    "run": "2026-11-30T223337Z",
+    "files": [
+      "runs/2026-11/2026-11-30T223337Z/ci-node-crio-conformance/2127510992047837184/build-log.txt.gz",
+      "runs/2026-11/2026-11-30T223337Z/ci-node-crio-conformance/2127510992047837184/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 2030039,
+    "settled": false,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2127510992047837184"
+  },
+  {
+    "time": 1796071530,
+    "job": "ci-kubernetes-e2e-kind-alpha-beta-enabled",
+    "build": "2127504197120167936",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#kind-master-alpha-beta-enabled"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-api-machinery] Garbage collector should support orphan deletion of custom resources",
+      "ci-kubernetes-e2e-kind-alpha-beta-enabled.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-kind-alpha-beta-enabled/2127504197120167936",
+    "run": "2026-11-30T223337Z",
+    "files": [
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-kind-alpha-beta-enabled/2127504197120167936/build-log.txt.gz",
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-kind-alpha-beta-enabled/2127504197120167936/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 230149,
+    "settled": false,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2127504197120167936"
+  },
+  {
+    "time": 1796065952,
+    "job": "ci-node-crio-conformance",
+    "build": "2127480793834983424",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#ci-node-crio-conformance"
+    ],
+    "red_tests": [
+      "E2eNode Suite.[It] [sig-node] MirrorPod (Pod Generation) mirror pod updates mirror pod: update container image [NodeConformance]",
+      "kubetest2.Test",
+      "ci-node-crio-conformance.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-11/2026-11-30T223337Z/ci-node-crio-conformance/2127480793834983424",
+    "run": "2026-11-30T223337Z",
+    "files": [
+      "runs/2026-11/2026-11-30T223337Z/ci-node-crio-conformance/2127480793834983424/build-log.txt.gz",
+      "runs/2026-11/2026-11-30T223337Z/ci-node-crio-conformance/2127480793834983424/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 2009548,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "asset": {
+      "url": "https://github.com/thc1006/testgrid-red-build-logs/releases/download/node-logs-2026-11/ci-node-crio-conformance_2127480793834983424.tar.xz"
+    },
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2127480793834983424"
+  },
+  {
+    "time": 1796058928,
+    "job": "ci-kubernetes-integration-master",
+    "build": "2127451348185124864",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-master"
+    ],
+    "red_tests": [
+      "[sig-apps] k8s.io/kubernetes/test/integration.daemonset",
+      "ci-kubernetes-integration-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-integration-master/2127451348185124864",
+    "run": "2026-11-30T223337Z",
+    "files": [
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-integration-master/2127451348185124864/build-log.txt.gz",
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-integration-master/2127451348185124864/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 331758,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2127451348185124864"
+  },
+  {
+    "time": 1796058334,
+    "job": "ci-kubernetes-e2e-gce-cos-serial-master",
+    "build": "2127448840305905664",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#gce-cos-serial-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-node] Pod InPlace Resize Container (deferred-resizes) pod-resize-retry-deferred-test-2 [Serial]",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gce-cos-serial-master.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-gce-cos-serial-master/2127448840305905664",
+    "run": "2026-11-30T223337Z",
+    "files": [
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-gce-cos-serial-master/2127448840305905664/build-log.txt.gz",
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-gce-cos-serial-master/2127448840305905664/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 179887,
+    "settled": false,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-serial-master/2127448840305905664"
+  },
+  {
+    "time": 1796055457,
+    "job": "ci-kubernetes-integration-arm64-master",
+    "build": "2127436752007204864",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-arm64-master"
+    ],
+    "red_tests": [
+      "[sig-api-machinery] k8s.io/kubernetes/test/integration/apiserver.discovery",
+      "ci-kubernetes-integration-arm64-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-integration-arm64-master/2127436752007204864",
+    "run": "2026-11-30T223337Z",
+    "files": [
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-integration-arm64-master/2127436752007204864/build-log.txt.gz",
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-integration-arm64-master/2127436752007204864/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 373927,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2127436752007204864"
+  },
+  {
+    "time": 1796054525,
+    "job": "ci-kubernetes-e2e-ec2-scale-performance-5000",
+    "build": "2127432726310031360",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#ec2-master-scale-performance-5000"
+    ],
+    "red_tests": [
+      "kubetest2.Test",
+      "ci-kubernetes-e2e-ec2-scale-performance-5000.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-ec2-scale-performance-5000/2127432726310031360",
+    "run": "2026-11-30T223337Z",
+    "files": [
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-ec2-scale-performance-5000/2127432726310031360/build-log.txt.gz",
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-ec2-scale-performance-5000/2127432726310031360/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 15355697,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ec2-scale-performance-5000/2127432726310031360"
+  },
+  {
+    "time": 1796051163,
+    "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+    "build": "2127418885324935168",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-ubuntu-master-containerd"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-auth] [FeatureGate:ClusterTrustBundle] [FeatureGate:ClusterTrustBundleProjection] should prevent a pod from starting if: sets optional=false and no trust bundle matches query [MinimumKubeletVersion:1.37] [Conformance]",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2127418885324935168",
+    "run": "2026-11-30T223337Z",
+    "files": [
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2127418885324935168/build-log.txt.gz",
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2127418885324935168/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 218947,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2127418885324935168"
+  },
+  {
+    "time": 1796030316,
+    "job": "ci-kubernetes-e2e-kind-beta-features",
+    "build": "2127331054686572544",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-master-beta-features"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs] [Testpattern: Inline-volume (default fs)] volumes should allow exec of files on the volume",
+      "ci-kubernetes-e2e-kind-beta-features.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-kind-beta-features/2127331054686572544",
+    "run": "2026-11-30T223337Z",
+    "files": [
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-kind-beta-features/2127331054686572544/build-log.txt.gz",
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-kind-beta-features/2127331054686572544/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 265519,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2127331054686572544"
+  },
+  {
+    "time": 1796030015,
+    "job": "ci-kubernetes-integration-arm64-master",
+    "build": "2127330047818731520",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-arm64-master"
+    ],
+    "red_tests": [
+      "[sig-apps] k8s.io/kubernetes/test/integration.daemonset",
+      "ci-kubernetes-integration-arm64-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-integration-arm64-master/2127330047818731520",
+    "run": "2026-11-30T223337Z",
+    "files": [
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-integration-arm64-master/2127330047818731520/build-log.txt.gz",
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-integration-arm64-master/2127330047818731520/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 320461,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2127330047818731520"
+  },
+  {
+    "time": 1796028809,
+    "job": "ci-kubernetes-e2e-gce-cos-slow-master",
+    "build": "2127325015119499264",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#gce-cos-slow-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-network] LoadBalancers ExternalTrafficPolicy: Local [Feature:LoadBalancer] should only target nodes with endpoints [Slow]",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gce-cos-slow-master.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-gce-cos-slow-master/2127325015119499264",
+    "run": "2026-11-30T223337Z",
+    "files": [
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-gce-cos-slow-master/2127325015119499264/build-log.txt.gz",
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-gce-cos-slow-master/2127325015119499264/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 217196,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-slow-master/2127325015119499264"
+  },
+  {
+    "time": 1796020653,
+    "job": "ci-kubernetes-node-e2e-containerd",
+    "build": "2127290789271703552",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#ci-node-e2e"
+    ],
+    "red_tests": [
+      "kubetest.Node Tests",
+      "ci-kubernetes-node-e2e-containerd.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-node-e2e-containerd/2127290789271703552",
+    "run": "2026-11-30T223337Z",
+    "files": [
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-node-e2e-containerd/2127290789271703552/build-log.txt.gz",
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-node-e2e-containerd/2127290789271703552/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 3090045,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "asset": {
+      "url": "https://github.com/thc1006/testgrid-red-build-logs/releases/download/node-logs-2026-11/ci-kubernetes-node-e2e-containerd_2127290789271703552.tar.xz"
+    },
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-node-e2e-containerd/2127290789271703552"
+  },
+  {
+    "time": 1796019872,
+    "job": "ci-kubernetes-e2e-kind-beta-enabled",
+    "build": "2127287517488091136",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#kind-master-beta-enabled"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs] [Testpattern: Pre-provisioned PV (default fs)] volumes should store data",
+      "ci-kubernetes-e2e-kind-beta-enabled.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-kind-beta-enabled/2127287517488091136",
+    "run": "2026-11-30T223337Z",
+    "files": [
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-kind-beta-enabled/2127287517488091136/build-log.txt.gz",
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-kind-beta-enabled/2127287517488091136/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 233971,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled/2127287517488091136"
+  },
+  {
+    "time": 1796000162,
+    "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+    "build": "2127204972138336256",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-ubuntu-master-containerd"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-apps] Deployment iterative rollouts should eventually progress",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2127204972138336256",
+    "run": "2026-11-30T223337Z",
+    "files": [
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2127204972138336256/build-log.txt.gz",
+      "runs/2026-11/2026-11-30T223337Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2127204972138336256/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 655483,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2127204972138336256"
+  }
+]

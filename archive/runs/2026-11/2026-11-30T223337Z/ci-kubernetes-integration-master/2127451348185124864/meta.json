@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-integration-master",
+  "build": "2127451348185124864",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-integration-master",
+  "started": 1796058928,
+  "created": 1796058902,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "integration-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "[sig-apps] k8s.io/kubernetes/test/integration.daemonset",
+          "status": "FAIL",
+          "message": "Failed\n=== RUN   TestUpdateStatusDespitePodCreationFailure/OnDelete\n  ...nFailure\n--- FAIL: TestUpdateStatusDespitePodCreationFailure (65.34s)\n"
+        },
+        {
+          "test": "ci-kubernetes-integration-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796061306,
+  "commits": {
+    "kubernetes/kubernetes": "ce9710e510979a14cdbe27f70fd695cf5a703db7"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2127451348185124864",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2127451348185124864/build-log.txt",
+  "log": {
+    "bytes": 234338,
+    "md5": "61e4d15ff87c0526641fca4ac6bb5f0b",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 19994,
+    "gcs": {
+      "generation": "1796061310629635",
+      "md5": "61e4d15ff87c0526641fca4ac6bb5f0b",
+      "crc32c": "1350faae",
+      "bytes": 234338,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 97420,
+    "md5": "737fd7842161c1d8da89d79abdc74adc",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12398,
+    "gcs": {
+      "generation": "1796061327298264",
+      "md5": "737fd7842161c1d8da89d79abdc74adc",
+      "crc32c": "38bd3c50",
+      "bytes": 97420,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-11-30T223337Z",
+  "archived_at": 1796078017.0,
+  "settled": true,
+  "final": false
+}
