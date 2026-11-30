@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "build": "2127097514434760704",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "started": 1795974542,
+  "created": 1795974541,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-ubuntu-master-containerd",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[SynchronizedBeforeSuite]",
+          "status": "FAIL",
+          "message": "0/25 runs passed: [FAILED] �[1m�[38;5;9mSynchronizedBeforeSuite fa...ite] at: k8s.io/kubernetes/test/e2e/e2e.go:69 @ 11/29/26 18:05:26.249\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1795975923,
+  "commits": {},
+  "job_version": "v1.38.0-beta.0.911+ce9710e510979a",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2127097514434760704",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2127097514434760704/build-log.txt",
+  "log": {
+    "bytes": 242855,
+    "md5": "8a422761d4d1744d1945ef90cb546aa4",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 35539,
+    "gcs": {
+      "generation": "1795975925347582",
+      "md5": "8a422761d4d1744d1945ef90cb546aa4",
+      "crc32c": "4cca63b7",
+      "bytes": 242855,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 88679,
+    "md5": "22228663ba741856da6d0361b6e23b98",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11921,
+    "gcs": {
+      "generation": "1795975927678729",
+      "md5": "22228663ba741856da6d0361b6e23b98",
+      "crc32c": "e8a774ed",
+      "bytes": 88679,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-11-30T001125Z",
+  "archived_at": 1795997485.0,
+  "settled": true,
+  "final": false
+}

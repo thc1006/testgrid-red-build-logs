@@ -1,5 +1,93 @@
 [
   {
+    "time": 1795986451,
+    "job": "ci-kubernetes-integration-master",
+    "build": "2127147341986140160",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-master"
+    ],
+    "red_tests": [
+      "[sig-api-machinery] k8s.io/kubernetes/test/integration/apiserver.coordinatedleaderelection",
+      "ci-kubernetes-integration-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-11/2026-11-30T001125Z/ci-kubernetes-integration-master/2127147341986140160",
+    "run": "2026-11-30T001125Z",
+    "files": [
+      "runs/2026-11/2026-11-30T001125Z/ci-kubernetes-integration-master/2127147341986140160/build-log.txt.gz",
+      "runs/2026-11/2026-11-30T001125Z/ci-kubernetes-integration-master/2127147341986140160/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 326419,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2127147341986140160"
+  },
+  {
+    "time": 1795974542,
+    "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+    "build": "2127097514434760704",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-ubuntu-master-containerd"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[SynchronizedBeforeSuite]",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-11/2026-11-30T001125Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2127097514434760704",
+    "run": "2026-11-30T001125Z",
+    "files": [
+      "runs/2026-11/2026-11-30T001125Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2127097514434760704/build-log.txt.gz",
+      "runs/2026-11/2026-11-30T001125Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2127097514434760704/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 331534,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2127097514434760704"
+  },
+  {
+    "time": 1795972353,
+    "job": "ci-kubernetes-integration-arm64-master",
+    "build": "2127088201867726848",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-arm64-master"
+    ],
+    "red_tests": [
+      "[sig-api-machinery] k8s.io/kubernetes/test/integration/apiserver.coordinatedleaderelection",
+      "ci-kubernetes-integration-arm64-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-11/2026-11-30T001125Z/ci-kubernetes-integration-arm64-master/2127088201867726848",
+    "run": "2026-11-30T001125Z",
+    "files": [
+      "runs/2026-11/2026-11-30T001125Z/ci-kubernetes-integration-arm64-master/2127088201867726848/build-log.txt.gz",
+      "runs/2026-11/2026-11-30T001125Z/ci-kubernetes-integration-arm64-master/2127088201867726848/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 325692,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2127088201867726848"
+  },
+  {
     "time": 1795956812,
     "job": "ci-kubernetes-e2e-gce-cos-slow-master",
     "build": "2127023021620203520",
@@ -770,7 +858,7 @@
     "remote": [],
     "bytes": 353643,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -799,7 +887,7 @@
     "remote": [],
     "bytes": 232335,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -828,7 +916,7 @@
     "remote": [],
     "bytes": 5594701,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
