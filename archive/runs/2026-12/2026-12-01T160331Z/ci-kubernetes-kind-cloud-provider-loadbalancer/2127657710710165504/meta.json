@@ -1,0 +1,62 @@
+{
+  "job": "ci-kubernetes-kind-cloud-provider-loadbalancer",
+  "build": "2127657710710165504",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-kind-cloud-provider-loadbalancer",
+  "started": 1796108130,
+  "created": 1796108102,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "sig-network-kind, loadbalancer",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-kind-cloud-provider-loadbalancer.Overall",
+          "status": "FAIL",
+          "message": "Build failed outside of test results"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796108184,
+  "commits": {
+    "kubernetes-sigs/cloud-provider-kind": "3f2761a85392b3e6d7207a64c00bacd2f390837d",
+    "kubernetes/kubernetes": "7a108ae989c4bdbfe1b2b66e024ce4c1536eb90e"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-kind-cloud-provider-loadbalancer/2127657710710165504",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-kind-cloud-provider-loadbalancer/2127657710710165504/build-log.txt",
+  "log": {
+    "bytes": 2439,
+    "md5": "f57003af52ac1d2615b8519111e2e16e",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 923,
+    "gcs": {
+      "generation": "1796108184800786",
+      "md5": "f57003af52ac1d2615b8519111e2e16e",
+      "crc32c": "052e8514",
+      "bytes": 2439,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 98100,
+    "md5": "0ee55f5959577d6c9e8ce2bc50f44b9d",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12425,
+    "gcs": {
+      "generation": "1796108187320926",
+      "md5": "0ee55f5959577d6c9e8ce2bc50f44b9d",
+      "crc32c": "b77d17e9",
+      "bytes": 98100,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-01T160331Z",
+  "archived_at": 1796141011.0,
+  "settled": true,
+  "final": false
+}

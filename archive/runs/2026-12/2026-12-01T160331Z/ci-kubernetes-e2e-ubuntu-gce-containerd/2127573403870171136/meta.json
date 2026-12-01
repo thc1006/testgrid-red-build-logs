@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "build": "2127573403870171136",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "started": 1796088003,
+  "created": 1796088002,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-ubuntu-master-containerd",
+      "tab_status": "PASSING",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] CSI Mock honor pv reclaim policy CSI honor pv reclaim policy using mock driver Static provisioning should honor pv delete reclaim policy when deleting pvc",
+          "status": "FAIL",
+          "message": "[FAILED] Unexpected error: could not load CSI driver logs: the server ...age/csimock/csi_honor_pv_reclaim_policy.go:227 @ 12/01/26 01:44:09.22\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796090451,
+  "commits": {},
+  "job_version": "v1.38.0-beta.0.911+ce9710e510979a",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2127573403870171136",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2127573403870171136/build-log.txt",
+  "log": {
+    "bytes": 214119,
+    "md5": "874d189324af8a56c2c0d3cbb052c4f2",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 29810,
+    "gcs": {
+      "generation": "1796090464155994",
+      "md5": "874d189324af8a56c2c0d3cbb052c4f2",
+      "crc32c": "65d5d5a0",
+      "bytes": 214119,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 88702,
+    "md5": "4e3ccdcc0893f2f737709a31ab363774",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11937,
+    "gcs": {
+      "generation": "1796090466834967",
+      "md5": "4e3ccdcc0893f2f737709a31ab363774",
+      "crc32c": "975ea102",
+      "bytes": 88702,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-01T160331Z",
+  "archived_at": 1796141011.0,
+  "settled": true,
+  "final": false
+}

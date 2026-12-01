@@ -1,0 +1,72 @@
+{
+  "job": "ci-kubernetes-e2e-gce-cos-slow-master",
+  "build": "2127778760521420800",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-slow-master",
+  "started": 1796136995,
+  "created": 1796136963,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "gce-cos-slow-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-network] LoadBalancers ExternalTrafficPolicy: Local [Feature:LoadBalancer] should work for type=LoadBalancer [Slow]",
+          "status": "FAIL",
+          "message": "[FAILED] timed out waiting for the condition\nIn [It] at: k8s.io/kubernetes/test/e2e/network/loadbalancer.go:1069 @ 12/01/26 15:20:56.669\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gce-cos-slow-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.focus=\\[Slow\\] --ginkgo.ski...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796139876,
+  "commits": {
+    "kubernetes/kubernetes": "c92a66da9306ce9fed1724bfe84b55968ae1eba1"
+  },
+  "job_version": "v1.38.0-beta.0.915+c92a66da9306ce",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-slow-master/2127778760521420800",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-slow-master/2127778760521420800/build-log.txt",
+  "log": {
+    "bytes": 138409,
+    "md5": "85789e8f552a4bc75da39bcf017178c5",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 23447,
+    "gcs": {
+      "generation": "1796139885664719",
+      "md5": "85789e8f552a4bc75da39bcf017178c5",
+      "crc32c": "22899950",
+      "bytes": 138409,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 96481,
+    "md5": "4cb977c93c7e69520956afaababfab26",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12299,
+    "gcs": {
+      "generation": "1796139888055438",
+      "md5": "4cb977c93c7e69520956afaababfab26",
+      "crc32c": "937a2917",
+      "bytes": 96481,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-01T160331Z",
+  "archived_at": 1796141011.0,
+  "settled": false,
+  "final": false
+}

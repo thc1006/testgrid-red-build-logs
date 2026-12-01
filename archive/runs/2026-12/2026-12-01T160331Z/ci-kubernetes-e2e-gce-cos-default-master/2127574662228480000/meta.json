@@ -1,0 +1,72 @@
+{
+  "job": "ci-kubernetes-e2e-gce-cos-default-master",
+  "build": "2127574662228480000",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master",
+  "started": 1796088331,
+  "created": 1796088302,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-default-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] CSI Mock volume expansion Expansion with recovery should allow recovery if controller expansion fails with final error",
+          "status": "FAIL",
+          "message": "[FAILED] While waiting for PV resize to finish: error while waiting fo...e/storage/csimock/csi_volume_expansion.go:852 @ 12/01/26 01:43:54.148\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gce-cos-default-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796090827,
+  "commits": {
+    "kubernetes/kubernetes": "ce9710e510979a14cdbe27f70fd695cf5a703db7"
+  },
+  "job_version": "v1.38.0-beta.0.911+ce9710e510979a",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2127574662228480000",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2127574662228480000/build-log.txt",
+  "log": {
+    "bytes": 257037,
+    "md5": "65b09b6debb2fd4259426a1c3bda25db",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 35413,
+    "gcs": {
+      "generation": "1796090844171621",
+      "md5": "65b09b6debb2fd4259426a1c3bda25db",
+      "crc32c": "bfb83755",
+      "bytes": 257037,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 99095,
+    "md5": "53cae5db1667864d3958b2c6c897bc92",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12542,
+    "gcs": {
+      "generation": "1796090846321484",
+      "md5": "53cae5db1667864d3958b2c6c897bc92",
+      "crc32c": "ceb9fc93",
+      "bytes": 99095,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-01T160331Z",
+  "archived_at": 1796141011.0,
+  "settled": true,
+  "final": false
+}

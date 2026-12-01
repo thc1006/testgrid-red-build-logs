@@ -1,0 +1,71 @@
+{
+  "job": "ci-kubernetes-integration-arm64-master",
+  "build": "2127542701468422144",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master",
+  "started": 1796080820,
+  "created": 1796080682,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "integration-arm64-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-integration-arm64-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "[sig-api-machinery] k8s.io/kubernetes/test/integration.examples",
+          "status": "FAIL",
+          "message": "Failed\n=== RUN   TestAggregatedAPIServer/WithoutWardleFeatureGateAtV1....  TestAggregatedAPIServer\n--- FAIL: TestAggregatedAPIServer (263.00s)\n"
+        },
+        {
+          "test": "[sig-node] k8s.io/kubernetes/test/integration.dra",
+          "status": "FAIL",
+          "message": "Failed\n=== RUN   TestResourcePoolStatusRequest/feature-enabled/AdminAc...rcePoolStatusRequest\n--- FAIL: TestResourcePoolStatusRequest (26.60s)\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796083267,
+  "commits": {
+    "kubernetes/kubernetes": "ce9710e510979a14cdbe27f70fd695cf5a703db7"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2127542701468422144",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2127542701468422144/build-log.txt",
+  "log": {
+    "bytes": 661886,
+    "md5": "7d0ba6c594a44bb9700715e49bdd9b51",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 78092,
+    "gcs": {
+      "generation": "1796083271622677",
+      "md5": "7d0ba6c594a44bb9700715e49bdd9b51",
+      "crc32c": "abb18951",
+      "bytes": 661886,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 109424,
+    "md5": "df0c7c00ac4b9a4327c97d78ecf35ba0",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 13273,
+    "gcs": {
+      "generation": "1796083273863259",
+      "md5": "df0c7c00ac4b9a4327c97d78ecf35ba0",
+      "crc32c": "c5110b86",
+      "bytes": 109424,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-01T160331Z",
+  "archived_at": 1796141011.0,
+  "settled": true,
+  "final": false
+}

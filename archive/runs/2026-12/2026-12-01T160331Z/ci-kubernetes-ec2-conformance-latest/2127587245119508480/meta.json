@@ -1,0 +1,68 @@
+{
+  "job": "ci-kubernetes-ec2-conformance-latest",
+  "build": "2127587245119508480",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-ec2-conformance-latest",
+  "started": 1796091336,
+  "created": 1796091302,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "Conformance - EC2 - master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-ec2-conformance-latest.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest2.Up",
+          "status": "FAIL",
+          "message": "cloud-init failed on control plane, see cloud-init-output.log: status: error"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796092320,
+  "commits": {
+    "kubernetes-sigs/provider-aws-test-infra": "979c92f54413eddcece0311bd8f7ba7237364d3f",
+    "kubernetes/kubernetes": "ce9710e510979a14cdbe27f70fd695cf5a703db7"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-ec2-conformance-latest/2127587245119508480",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-ec2-conformance-latest/2127587245119508480/build-log.txt",
+  "log": {
+    "bytes": 47214,
+    "md5": "bd9fc3b129b9a7262d436eeef4f1f149",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 6853,
+    "gcs": {
+      "generation": "1796092321312140",
+      "md5": "bd9fc3b129b9a7262d436eeef4f1f149",
+      "crc32c": "c19bc83d",
+      "bytes": 47214,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 88283,
+    "md5": "7cc7916f14ed31e56661a953b585b8d7",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11782,
+    "gcs": {
+      "generation": "1796092325406512",
+      "md5": "7cc7916f14ed31e56661a953b585b8d7",
+      "crc32c": "2e8ed7c5",
+      "bytes": 88283,
+      "encoding": "identity"
+    }
+  },
+  "artifacts": [],
+  "node_e2e": false,
+  "archived_by_run": "2026-12-01T160331Z",
+  "archived_at": 1796141011.0,
+  "settled": true,
+  "final": false
+}
