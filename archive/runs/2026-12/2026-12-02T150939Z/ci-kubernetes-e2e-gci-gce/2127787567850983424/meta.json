@@ -1,0 +1,80 @@
+{
+  "job": "ci-kubernetes-e2e-gci-gce",
+  "build": "2127787567850983424",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce",
+  "started": 1796139063,
+  "created": 1796139063,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-master-default",
+      "tab_status": "PASSING",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-cli] Kubectl client Simple pod should return command exit codes should handle in-cluster config",
+          "status": "FAIL",
+          "message": "[FAILED] error running /workspace/kubernetes/platforms/linux/amd64/kub...etes/test/e2e/framework/kubectl/builder.go:97 @ 12/01/26 15:57:56.788\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-node] Container Lifecycle Hook when create a pod with lifecycle hook should execute poststart exec hook properly [Conformance] [NodeConformance]",
+          "status": "FAIL",
+          "message": "[INTERRUPTED] Interrupted by User\nIn [It] at: k8s.io/kubernetes/test/e...es/test/e2e/common/node/lifecycle_hook.go:145 @ 12/01/26 17:31:05.984\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gci-gce.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...r=/logs/artifacts --disable-log-dump=true (interrupted): exit status 1"
+        },
+        {
+          "test": "kubetest.Timeout",
+          "status": "FAIL",
+          "message": "kubetest --timeout triggered"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796146760,
+  "commits": {},
+  "job_version": "v1.38.0-beta.0.915+c92a66da9306ce",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2127787567850983424",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2127787567850983424/build-log.txt",
+  "log": {
+    "bytes": 303294,
+    "md5": "f097dc11dcea2300328c61815e5cecd3",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 37964,
+    "gcs": {
+      "generation": "1796146779327915",
+      "md5": "f097dc11dcea2300328c61815e5cecd3",
+      "crc32c": "69d0e866",
+      "bytes": 303294,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 66038,
+    "md5": "5b224de2e23e6402cb7ce79e690532f0",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 10273,
+    "gcs": {
+      "generation": "1796146808130678",
+      "md5": "5b224de2e23e6402cb7ce79e690532f0",
+      "crc32c": "3509fed9",
+      "bytes": 66038,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-02T150939Z",
+  "archived_at": 1796224179.0,
+  "settled": true,
+  "final": false
+}

@@ -64,7 +64,7 @@
   "archived_by_run": "2026-11-30T223337Z",
   "archived_at": 1796078017.0,
   "settled": true,
-  "final": false,
+  "final": true,
   "artifacts_asset": {
     "name": "ci-kubernetes-node-e2e-containerd_2127290789271703552.tar.xz",
     "month": "2026-11",

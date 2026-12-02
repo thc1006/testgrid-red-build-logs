@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "build": "2128123283864817664",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "started": 1796219104,
+  "created": 1796219104,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-ubuntu-master-containerd",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-apps] ReplicationController should surface a failure condition on a common issue like exceeded quota [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] verify the controller failure condition for \"condition-test\" ...at: k8s.io/kubernetes/test/e2e/apps/rc.go:591 @ 12/02/26 13:55:42.427\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796221410,
+  "commits": {},
+  "job_version": "v1.38.0-beta.0.917+4738781fff52b9",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2128123283864817664",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2128123283864817664/build-log.txt",
+  "log": {
+    "bytes": 132673,
+    "md5": "f28bd4f581f800b74bdb57a2f6faf880",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 21876,
+    "gcs": {
+      "generation": "1796221425806426",
+      "md5": "f28bd4f581f800b74bdb57a2f6faf880",
+      "crc32c": "d493c5b2",
+      "bytes": 132673,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 87779,
+    "md5": "dc8d635c92f6699f1aff2afd5d891b3a",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11900,
+    "gcs": {
+      "generation": "1796221428264490",
+      "md5": "dc8d635c92f6699f1aff2afd5d891b3a",
+      "crc32c": "38b594dc",
+      "bytes": 87779,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-02T150939Z",
+  "archived_at": 1796224179.0,
+  "settled": false,
+  "final": false
+}

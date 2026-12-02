@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-beta-features",
+  "build": "2128074713065328640",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features",
+  "started": 1796207553,
+  "created": 1796207523,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master-beta-features",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-node] Probing restartable init container should *not* be restarted by liveness probe because startup probe delays it [NodeConformance]",
+          "status": "FAIL",
+          "message": "[FAILED] pod container-probe-9422/startup-sidecar-3787ee14-2710-41cb-9.../test/e2e/common/node/container_probe.go:2139 @ 12/02/26 10:46:48.216\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-beta-features.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796209112,
+  "commits": {
+    "kubernetes/kubernetes": "4738781fff52b9985c3bbf68e3a745a6e974a414"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2128074713065328640",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2128074713065328640/build-log.txt",
+  "log": {
+    "bytes": 144902,
+    "md5": "1395805179966c0ed2339a82d2a4f97f",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 21478,
+    "gcs": {
+      "generation": "1796209129627927",
+      "md5": "1395805179966c0ed2339a82d2a4f97f",
+      "crc32c": "6d844a57",
+      "bytes": 144902,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 96836,
+    "md5": "0566f4de35183e7ea2582dc24c18e12d",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12475,
+    "gcs": {
+      "generation": "1796209132177796",
+      "md5": "0566f4de35183e7ea2582dc24c18e12d",
+      "crc32c": "b7115117",
+      "bytes": 96836,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-02T150939Z",
+  "archived_at": 1796224179.0,
+  "settled": true,
+  "final": false
+}

@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-unit",
+  "build": "2127937054867197952",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-unit",
+  "started": 1796174781,
+  "created": 1796174703,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "ci-kubernetes-unit",
+      "tab_status": "PASSING",
+      "red_cells": [
+        {
+          "test": "[sig-node] k8s.io/kubernetes/pkg/kubelet.prober",
+          "status": "FAIL",
+          "message": "Failed\n=== RUN   TestNewWorkerActiveProbesGauge/HTTP_probe_without_pro...kerActiveProbesGauge\n--- FAIL: TestNewWorkerActiveProbesGauge (3.03s)\n"
+        },
+        {
+          "test": "ci-kubernetes-unit.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796176228,
+  "commits": {
+    "kubernetes/kubernetes": "4738781fff52b9985c3bbf68e3a745a6e974a414"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-unit/2127937054867197952",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-unit/2127937054867197952/build-log.txt",
+  "log": {
+    "bytes": 235546,
+    "md5": "a23fc48fa25c588162e8a057fe2a0450",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 32687,
+    "gcs": {
+      "generation": "1796176228760594",
+      "md5": "a23fc48fa25c588162e8a057fe2a0450",
+      "crc32c": "23cc9414",
+      "bytes": 235546,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 101413,
+    "md5": "13f3a557b777ce4543c6687c9eff1ba9",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12570,
+    "gcs": {
+      "generation": "1796176289101767",
+      "md5": "13f3a557b777ce4543c6687c9eff1ba9",
+      "crc32c": "714f1eea",
+      "bytes": 101413,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-02T150939Z",
+  "archived_at": 1796224179.0,
+  "settled": true,
+  "final": false
+}
