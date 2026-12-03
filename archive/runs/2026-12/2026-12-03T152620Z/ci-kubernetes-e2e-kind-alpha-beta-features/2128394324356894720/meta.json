@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-alpha-beta-features",
+  "build": "2128394324356894720",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features",
+  "started": 1796283754,
+  "created": 1796283725,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kind-master-alpha-beta-features",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-kind-alpha-beta-features.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-apps] ReplicaSet should replace a deleted gang pod without recreating the PodGroup [FeatureGate:GenericWorkload] [FeatureGate:WorkloadWithDeployment] [Alpha] [Beta] [Feature:OffByDefault]",
+          "status": "FAIL",
+          "message": "[FAILED] Expected\n    <[]v1.Pod | len:2, cap:2>: \n        - metadata:\n...o/kubernetes/test/e2e/apps/replica_set.go:278 @ 12/03/26 07:50:21.226\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796285414,
+  "commits": {
+    "kubernetes/kubernetes": "95543ece9b16e17d866212c9079d7757fee5220e"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2128394324356894720",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2128394324356894720/build-log.txt",
+  "log": {
+    "bytes": 164234,
+    "md5": "f14d7ef06aafbfeb12e898d172f6147f",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 23055,
+    "gcs": {
+      "generation": "1796285430400488",
+      "md5": "f14d7ef06aafbfeb12e898d172f6147f",
+      "crc32c": "ee9ed6f2",
+      "bytes": 164234,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 98743,
+    "md5": "67d81a00a14735cc234e7db91497de51",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12713,
+    "gcs": {
+      "generation": "1796285432643053",
+      "md5": "67d81a00a14735cc234e7db91497de51",
+      "crc32c": "4f5b6e29",
+      "bytes": 98743,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-03T152620Z",
+  "archived_at": 1796311580.0,
+  "settled": true,
+  "final": false
+}

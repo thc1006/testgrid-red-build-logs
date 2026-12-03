@@ -1,0 +1,72 @@
+{
+  "job": "ci-kubernetes-e2e-gce-cos-default-master",
+  "build": "2128180410893471744",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master",
+  "started": 1796232754,
+  "created": 1796232724,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-default-master",
+      "tab_status": "PASSING",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] Volume metrics PVC should create prometheus metrics for volume provisioning and attach/detach",
+          "status": "FAIL",
+          "message": "[FAILED] Unable to get updated metrics for plugin csi-hostpath-volume-...rnetes/test/e2e/storage/volume_metrics.go:624 @ 12/02/26 18:18:38.459\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gce-cos-default-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796236019,
+  "commits": {
+    "kubernetes/kubernetes": "95543ece9b16e17d866212c9079d7757fee5220e"
+  },
+  "job_version": "v1.38.0-beta.0.919+95543ece9b16e1",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2128180410893471744",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2128180410893471744/build-log.txt",
+  "log": {
+    "bytes": 184893,
+    "md5": "abba044a9d1437e9ce0ded758306c813",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 25679,
+    "gcs": {
+      "generation": "1796236037537080",
+      "md5": "abba044a9d1437e9ce0ded758306c813",
+      "crc32c": "30f2ee25",
+      "bytes": 184893,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 96958,
+    "md5": "3a5f3289522e912851c91a5d2aade694",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12353,
+    "gcs": {
+      "generation": "1796236039911480",
+      "md5": "3a5f3289522e912851c91a5d2aade694",
+      "crc32c": "efdee8ec",
+      "bytes": 96958,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-03T152620Z",
+  "archived_at": 1796311580.0,
+  "settled": true,
+  "final": false
+}

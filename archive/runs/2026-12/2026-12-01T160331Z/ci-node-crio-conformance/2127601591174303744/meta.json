@@ -68,7 +68,7 @@
   "archived_by_run": "2026-12-01T160331Z",
   "archived_at": 1796141011.0,
   "settled": true,
-  "final": false,
+  "final": true,
   "artifacts_asset": {
     "name": "ci-node-crio-conformance_2127601591174303744.tar.xz",
     "month": "2026-12",

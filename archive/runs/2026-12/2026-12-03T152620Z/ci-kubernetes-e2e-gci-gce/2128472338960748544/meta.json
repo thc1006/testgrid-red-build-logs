@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-gci-gce",
+  "build": "2128472338960748544",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce",
+  "started": 1796302326,
+  "created": 1796302325,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-master-default",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-gci-gce.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Up",
+          "status": "FAIL",
+          "message": "error during ./hack/e2e-internal/e2e-up.sh: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796302942,
+  "commits": {},
+  "job_version": "v1.38.0-beta.0.919+95543ece9b16e1",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2128472338960748544",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2128472338960748544/build-log.txt",
+  "log": {
+    "bytes": 37836,
+    "md5": "b58eab92b5b2b50c049fe80472586399",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 7622,
+    "gcs": {
+      "generation": "1796302942969372",
+      "md5": "b58eab92b5b2b50c049fe80472586399",
+      "crc32c": "b23d098e",
+      "bytes": 37836,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 88712,
+    "md5": "08863b97060bf507fc1d5dece7cda4de",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11712,
+    "gcs": {
+      "generation": "1796302954475606",
+      "md5": "08863b97060bf507fc1d5dece7cda4de",
+      "crc32c": "738ab6d4",
+      "bytes": 88712,
+      "encoding": "identity"
+    }
+  },
+  "artifacts": [],
+  "node_e2e": false,
+  "archived_by_run": "2026-12-03T152620Z",
+  "archived_at": 1796311580.0,
+  "settled": true,
+  "final": false
+}

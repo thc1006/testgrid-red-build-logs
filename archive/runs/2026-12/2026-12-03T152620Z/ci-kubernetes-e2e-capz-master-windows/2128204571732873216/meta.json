@@ -1,0 +1,68 @@
+{
+  "job": "ci-kubernetes-e2e-capz-master-windows",
+  "build": "2128204571732873216",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows",
+  "started": 1796238492,
+  "created": 1796238484,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "capz-windows-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-capz-master-windows.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-auth] [FeatureGate:ClusterTrustBundle] [FeatureGate:ClusterTrustBundleProjection] should be capable to mount multiple trust bundles by signer+labels can combine multiple CTBs with signer name and label selector [MinimumKubeletVersion:1.37] [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] expected \"(mode of file \\\"/var/run/ctbtest/trust-bundle.crt\\\"...detected after the initial failure. These are visible in the timeline\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796243580,
+  "commits": {
+    "kubernetes-sigs/windows-testing": "8fc420ae464573a40bbe8f9baa18b54e88a82611",
+    "kubernetes-sigs/cluster-api-provider-azure": "401ecfd5e299070c4ea2ef3a7a1b59f251611c53",
+    "kubernetes-sigs/cloud-provider-azure": "26fcf2c4d6165d8bad3e76c65ab0ea85434266a6"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows/2128204571732873216",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows/2128204571732873216/build-log.txt",
+  "log": {
+    "bytes": 262332,
+    "md5": "0e070ad4c378c49cf5fc80c383ce54be",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 38883,
+    "gcs": {
+      "generation": "1796243591020714",
+      "md5": "0e070ad4c378c49cf5fc80c383ce54be",
+      "crc32c": "79844ff1",
+      "bytes": 262332,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 63073,
+    "md5": "47acdb27f61c28d74432ea70501223f5",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 10393,
+    "gcs": {
+      "generation": "1796243730676212",
+      "md5": "47acdb27f61c28d74432ea70501223f5",
+      "crc32c": "5e2fd89c",
+      "bytes": 63073,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-03T152620Z",
+  "archived_at": 1796311580.0,
+  "settled": true,
+  "final": false
+}
