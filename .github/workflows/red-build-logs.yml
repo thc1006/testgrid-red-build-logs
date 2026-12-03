@@ -337,16 +337,17 @@ jobs:
           echo "::error::The archive was $((AGE / 3600)) hours old when this scheduled run started: for more than a day, GitHub did not start the scheduled runs or they did not commit (this run's archive job: $ARCHIVE)."
           exit 1
 
-  # An outside check that GitHub keeps starting the schedule: a dead man's switch
-  # (such as healthchecks.io) alerts when these pings stop, which GitHub cannot
-  # do when it is the one not starting the workflow (a failed run it does email
-  # about). Every scheduled run pings, about every 3 hours. Optional: set the
-  # repository variable HEARTBEAT to "on", and the check's ping URL as the secret
+  # heartbeat pings an outside check, such as healthchecks.io, that alerts when
+  # the pings stop: GitHub emails about a failed run, not about one it never
+  # starts. Runs on main ping, scheduled or started by hand: GitHub has gone a day
+  # without starting the schedule (December 2026), and runs started by hand, from
+  # a timer for example, then keep the archive up. Optional: set the repository
+  # variable HEARTBEAT to "on", and the check's ping URL as the secret
   # HEARTBEAT_URL of the environment "heartbeat" (used without a deployment).
   heartbeat:
     name: Send the heartbeat
     needs: due
-    if: vars.HEARTBEAT == 'on' && github.event_name == 'schedule'
+    if: vars.HEARTBEAT == 'on' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     environment:

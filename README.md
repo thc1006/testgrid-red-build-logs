@@ -197,8 +197,10 @@ GitHub sends nothing when it starts no run at all. For that case, an optional
 heartbeat pings an outside check that alerts when the pings stop, such as
 healthchecks.io. To turn it on, set the repository variable `HEARTBEAT` to
 `on`, and the ping URL as the secret `HEARTBEAT_URL` of an environment named
-`heartbeat`. Only scheduled runs ping, so set the check to expect a ping about
-every 12 hours.
+`heartbeat`. Runs on `main` ping, scheduled or started by hand. GitHub can go a
+day without starting the schedule, so also start a run by hand, from a timer for
+example, once the archive is half a day old. Set the check to expect a ping
+about every 12 hours.
 
 GitHub disables the schedule of a public repository after 60 days without
 activity. If that happens, enable the workflow again from the Actions tab, or
