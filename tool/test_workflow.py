@@ -119,6 +119,18 @@ class FailedSteps(unittest.TestCase):
         self.assertTrue(after[1]["if"].startswith("${{ failure() && "))
 
 
+class Heartbeat(unittest.TestCase):
+    """Runs on main ping, scheduled or started by hand: GitHub has gone a day without starting the schedule
+    (December 2026)."""
+
+    def test_runs_on_main_ping(self):
+        with open(WORKFLOW) as f:
+            job = yaml.safe_load(f)["jobs"]["heartbeat"]
+        self.assertEqual(job["if"], "vars.HEARTBEAT == 'on' && github.ref == 'refs/heads/main'")
+        # fails: vars.HEARTBEAT == 'on' && github.event_name == 'schedule'
+        self.assertEqual(job["needs"], "due")  # (not the archive job: a run that does not archive pings too)
+
+
 class Token(unittest.TestCase):
     """The archive job's token: the checkout keeps none in .git/config, where any later step could read it, only
     the upload of the node logs and the commit get it, and the upload runs only upload_assets.py, on the runner's
