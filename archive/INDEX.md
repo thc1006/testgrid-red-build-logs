@@ -1,15 +1,15 @@
 # Red TestGrid builds
 
-Updated 2026-12-03T15:27:28Z. The builds with a red cell on sig-release-master-blocking and sig-release-master-informing that the runs found: seen red on TestGrid, or taken from GCS by TestGrid's rule ([what that can miss or add](../README.md#limits)); times are UTC. Each archived build is in the folder of the run that first archived it, under [runs/](runs/). A file marked provisional may have been taken before Prow finished uploading; it is compared with GCS on every run and fetched again if GCS changes.
+Updated 2026-12-03T17:06:27Z. The builds with a red cell on sig-release-master-blocking and sig-release-master-informing that the runs found: seen red on TestGrid, or taken from GCS by TestGrid's rule ([what that can miss or add](../README.md#limits)); times are UTC. Each archived build is in the folder of the run that first archived it, under [runs/](runs/). A file marked provisional may have been taken before Prow finished uploading; it is compared with GCS on every run and fetched again if GCS changes.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/trend-dark.svg">
-  <img alt="Red builds per day, data to Dec 3 15:27 UTC. Blocking: week-over-week change appears after 14 fully covered days; Informing: last 7 full days 38 · -16% vs previous 7 (45)" src="charts/trend-light.svg">
+  <img alt="Red builds per day, data to Dec 3 17:06 UTC. Blocking: week-over-week change appears after 14 fully covered days; Informing: last 7 full days 38 · -16% vs previous 7 (45)" src="charts/trend-light.svg">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/tabs-dark.svg">
-  <img alt="Red builds per tab, 14 days to Dec 3 15:27 UTC. Busiest over the last 7 of them: integration-arm64-master 12, integration-master 9, gce-cos-master-default 7, ci-node-crio-conformance 7, capz-windows-master 7." src="charts/tabs-light.svg">
+  <img alt="Red builds per tab, 14 days to Dec 3 17:06 UTC. Busiest over the last 7 of them: integration-arm64-master 12, integration-master 9, gce-cos-master-default 7, ci-node-crio-conformance 7, capz-windows-master 7." src="charts/tabs-light.svg">
 </picture>
 
 <details><summary>Red builds per tab (table)</summary>
@@ -45,9 +45,9 @@ Updated 2026-12-03T15:27:28Z. The builds with a red cell on sig-release-master-b
 | Informing | Conformance - EC2 - master | 2 | 2 |
 | Informing | ci-node-e2e-containerd-2-4-ubuntu-dra | 2 | 2 |
 | Informing | gce-cos-master-serial | 1 | 5 |
+| Informing | kubeadm-kinder-upgrade-1-37-latest | 1 | 3 |
 | Informing | kind-master-alpha-beta-enabled | 1 | 2 |
 | Informing | kind-master-beta-enabled-conformance | 1 | 1 |
-| Informing | kubeadm-kinder-upgrade-1-37-latest | 0 | 2 |
 
 </details>
 
@@ -55,7 +55,7 @@ Updated 2026-12-03T15:27:28Z. The builds with a red cell on sig-release-master-b
 
 | Day (UTC) | Blocking | Informing |
 |---|---:|---:|
-| 2026-12-03 | 6 (so far, to 15:27 UTC) | 3 (so far, to 15:27 UTC) |
+| 2026-12-03 | 6 (so far, to 17:06 UTC) | 4 (so far, to 17:06 UTC) |
 | 2026-12-02 | 9 (partial) | 11 |
 | 2026-12-01 | 10 (partial) | 7 |
 | 2026-11-30 | 12 | 5 |
@@ -96,6 +96,7 @@ Verification is the outcome that verification recorded in the run's verification
 
 | Run (UTC) | New builds | Updated | Collection result | Verification |
 |---|---:|---:|---|---|
+| [2026-12-03 17:06:13](runs/2026-12/2026-12-03T170613Z/) | 1 | 0 | ok | [ok](runs/2026-12/2026-12-03T170613Z/verification.json) |
 | [2026-12-03 15:26:20](runs/2026-12/2026-12-03T152620Z/) | 17 | 0 | ok | [ok](runs/2026-12/2026-12-03T152620Z/verification.json) |
 | [2026-12-02 15:09:39](runs/2026-12/2026-12-02T150939Z/) | 16 | 0 | ok | [ok](runs/2026-12/2026-12-02T150939Z/verification.json) |
 | [2026-12-01 16:03:31](runs/2026-12/2026-12-01T160331Z/) | 15 | 0 | ok | [ok](runs/2026-12/2026-12-01T160331Z/verification.json) |
@@ -124,13 +125,14 @@ Verification is the outcome that verification recorded in the run's verification
 
 ## Builds from the last 14 days
 
-272 archived builds that started since 2026-11-20 (UTC), newest first.
+273 archived builds that started since 2026-11-20 (UTC), newest first.
 
 ### 2026-12-03
 
 | Time | Tab | Build | Red tests | Files |
 |---|---|---|---|---|
-| 13:44 | informing#kind-master-alpha-beta-features | [ci-kubernetes-e2e-kind-alpha-beta-features 2128485423809302528](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2128485423809302528) | Kubernetes e2e suite.\[It\] \[sig-storage\] PersistentVolumes NFS with multiple PVs and PVCs a (+1) | [build-log.txt.gz](runs/2026-12/2026-12-03T152620Z/ci-kubernetes-e2e-kind-alpha-beta-features/2128485423809302528/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-03T152620Z/ci-kubernetes-e2e-kind-alpha-beta-features/2128485423809302528/podinfo.json.gz) (provisional) |
+| 15:44 | informing#kubeadm-kinder-upgrade-1-37-latest | [ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-37-latest 2128515624622624768](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-37-latest/2128515624622624768) | task-01-add-kubernetes-versions (+2) | [build-log.txt.gz](runs/2026-12/2026-12-03T170613Z/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-37-latest/2128515624622624768/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-03T170613Z/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-37-latest/2128515624622624768/podinfo.json.gz) (provisional) |
+| 13:44 | informing#kind-master-alpha-beta-features | [ci-kubernetes-e2e-kind-alpha-beta-features 2128485423809302528](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2128485423809302528) | Kubernetes e2e suite.\[It\] \[sig-storage\] PersistentVolumes NFS with multiple PVs and PVCs a (+1) | [build-log.txt.gz](runs/2026-12/2026-12-03T152620Z/ci-kubernetes-e2e-kind-alpha-beta-features/2128485423809302528/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-03T152620Z/ci-kubernetes-e2e-kind-alpha-beta-features/2128485423809302528/podinfo.json.gz) |
 | 12:52 | blocking#gce-cos-master-default | [ci-kubernetes-e2e-gci-gce 2128472338960748544](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2128472338960748544) | kubetest.Up (+1) | [build-log.txt.gz](runs/2026-12/2026-12-03T152620Z/ci-kubernetes-e2e-gci-gce/2128472338960748544/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-03T152620Z/ci-kubernetes-e2e-gci-gce/2128472338960748544/podinfo.json.gz) |
 | 11:38 | blocking#ci-kubernetes-unit | [ci-kubernetes-unit 2128453714598432768](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-unit/2128453714598432768) | \[sig-node\] k8s.io/kubernetes/pkg/kubelet.prober (+1) | [build-log.txt.gz](runs/2026-12/2026-12-03T152620Z/ci-kubernetes-unit/2128453714598432768/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-03T152620Z/ci-kubernetes-unit/2128453714598432768/podinfo.json.gz) |
 | 07:42 | informing#kind-master-alpha-beta-features | [ci-kubernetes-e2e-kind-alpha-beta-features 2128394324356894720](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2128394324356894720) | Kubernetes e2e suite.\[It\] \[sig-apps\] ReplicaSet should replace a deleted gang pod without (+1) | [build-log.txt.gz](runs/2026-12/2026-12-03T152620Z/ci-kubernetes-e2e-kind-alpha-beta-features/2128394324356894720/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-03T152620Z/ci-kubernetes-e2e-kind-alpha-beta-features/2128394324356894720/podinfo.json.gz) |
@@ -472,8 +474,8 @@ Verification is the outcome that verification recorded in the run's verification
 
 | | Builds |
 |---|---:|
-| Archived builds | 2228 |
-| … with a log | 2216 |
+| Archived builds | 2229 |
+| … with a log | 2217 |
 | … with only podinfo.json (the pod never ran) | 12 |
 | … without a file (GCS had none) | 0 |
 | … with a file stored in parts (too large for one file in git) | 0 |
@@ -481,7 +483,7 @@ Verification is the outcome that verification recorded in the run's verification
 | … with its artifacts/ in a release (a node e2e build) | 111 |
 | … whose artifacts/ are pending upload | 0 |
 | … provisional (perhaps taken before Prow finished uploading) | 1 |
-| … still compared with GCS on every run | 35 |
+| … still compared with GCS on every run | 33 |
 | … given up on after failed comparisons with GCS (still compared at least once a week) | 0 |
 | … taken from GCS, judged by TestGrid's rule | 0 |
 | Red builds waiting to be archived | 0 |
@@ -491,7 +493,7 @@ Verification is the outcome that verification recorded in the run's verification
 
 ## Every week
 
-- [2026-W49](weeks/2026-W49.md): Nov 30 – Dec 6, 63 builds
+- [2026-W49](weeks/2026-W49.md): Nov 30 – Dec 6, 64 builds
 - [2026-W48](weeks/2026-W48.md): Nov 23 – Nov 29, 123 builds
 - [2026-W47](weeks/2026-W47.md): Nov 16 – Nov 22, 218 builds
 - [2026-W46](weeks/2026-W46.md): Nov 9 – Nov 15, 250 builds

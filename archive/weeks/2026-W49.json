@@ -1,5 +1,35 @@
 [
   {
+    "time": 1796312681,
+    "job": "ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-37-latest",
+    "build": "2128515624622624768",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#kubeadm-kinder-upgrade-1-37-latest"
+    ],
+    "red_tests": [
+      "task-01-add-kubernetes-versions",
+      "task-11-reset",
+      "ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-37-latest.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-03T170613Z/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-37-latest/2128515624622624768",
+    "run": "2026-12-03T170613Z",
+    "files": [
+      "runs/2026-12/2026-12-03T170613Z/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-37-latest/2128515624622624768/build-log.txt.gz",
+      "runs/2026-12/2026-12-03T170613Z/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-37-latest/2128515624622624768/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 113476,
+    "settled": false,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-37-latest/2128515624622624768"
+  },
+  {
     "time": 1796305473,
     "job": "ci-kubernetes-e2e-kind-alpha-beta-features",
     "build": "2128485423809302528",
@@ -20,7 +50,7 @@
     ],
     "remote": [],
     "bytes": 249164,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,
@@ -900,7 +930,7 @@
     "remote": [],
     "bytes": 201811,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -991,7 +1021,7 @@
     "remote": [],
     "bytes": 234890,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1019,7 +1049,7 @@
     "remote": [],
     "bytes": 2186790,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,

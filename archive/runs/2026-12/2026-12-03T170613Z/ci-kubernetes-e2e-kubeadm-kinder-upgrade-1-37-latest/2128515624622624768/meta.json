@@ -1,0 +1,72 @@
+{
+  "job": "ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-37-latest",
+  "build": "2128515624622624768",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-37-latest",
+  "started": 1796312681,
+  "created": 1796312645,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kubeadm-kinder-upgrade-1-37-latest",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-37-latest.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "task-01-add-kubernetes-versions",
+          "status": "FAIL",
+          "message": "exit status 1"
+        },
+        {
+          "test": "task-11-reset",
+          "status": "FAIL",
+          "message": "exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796312794,
+  "commits": {
+    "kubernetes/kubeadm": "bd64f5badf14abad9f9b23bd24f1f95b642b54d7",
+    "kubernetes/kubernetes": "95543ece9b16e17d866212c9079d7757fee5220e"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-37-latest/2128515624622624768",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-37-latest/2128515624622624768/build-log.txt",
+  "log": {
+    "bytes": 31524,
+    "md5": "4b0e65b140c6e3b5a008ecf68ad04ec4",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 5849,
+    "gcs": {
+      "generation": "1796312795195247",
+      "md5": "4b0e65b140c6e3b5a008ecf68ad04ec4",
+      "crc32c": "85f9cef3",
+      "bytes": 31524,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 81952,
+    "md5": "bc87cbbf3670a6b763a263e928745b55",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11586,
+    "gcs": {
+      "generation": "1796312797217498",
+      "md5": "bc87cbbf3670a6b763a263e928745b55",
+      "crc32c": "cb8197b3",
+      "bytes": 81952,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-03T170613Z",
+  "archived_at": 1796317573.0,
+  "settled": false,
+  "final": false
+}
