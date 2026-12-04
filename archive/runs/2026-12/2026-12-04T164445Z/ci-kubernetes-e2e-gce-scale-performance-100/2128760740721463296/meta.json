@@ -1,0 +1,64 @@
+{
+  "job": "ci-kubernetes-e2e-gce-scale-performance-100",
+  "build": "2128760740721463296",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-scale-performance-100",
+  "started": 1796371117,
+  "created": 1796371085,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-master-scale-performance-100",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-gce-scale-performance-100.Overall",
+          "status": "FAIL",
+          "message": "Build failed outside of test results"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796374928,
+  "commits": {
+    "kubernetes/perf-tests": "96fb4d208d6a05a865e9d0205716e1a0f6d34386",
+    "kubernetes/kops": "d08a2c7e8e52f8ee27dd0423e172990a73ba8e38",
+    "kubernetes/kubernetes": "f0132307ee038b6e54997192c237e006512948ea"
+  },
+  "job_version": "v1.38.0-beta.0.921+f0132307ee038b",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-scale-performance-100/2128760740721463296",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-scale-performance-100/2128760740721463296/build-log.txt",
+  "log": {
+    "bytes": 1812220,
+    "md5": "585ffb6a0fbdd4f96fb4246797694a98",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 158776,
+    "gcs": {
+      "generation": "1796374956663366",
+      "md5": "585ffb6a0fbdd4f96fb4246797694a98",
+      "crc32c": "e81dd9dd",
+      "bytes": 1812220,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 78461,
+    "md5": "5ed74ca36b0ba4a157b3dc7d7a4176c6",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11213,
+    "gcs": {
+      "generation": "1796374958692511",
+      "md5": "5ed74ca36b0ba4a157b3dc7d7a4176c6",
+      "crc32c": "08322112",
+      "bytes": 78461,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-04T164445Z",
+  "archived_at": 1796402685.0,
+  "settled": true,
+  "final": false
+}

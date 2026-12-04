@@ -1,0 +1,69 @@
+{
+  "job": "ci-kubernetes-e2e-gce-scale-performance-100",
+  "build": "2128838755816050688",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-scale-performance-100",
+  "started": 1796389717,
+  "created": 1796389685,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-master-scale-performance-100",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-gce-scale-performance-100.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest2.Test",
+          "status": "FAIL",
+          "message": "exit status 255"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796391099,
+  "commits": {
+    "kubernetes/perf-tests": "96fb4d208d6a05a865e9d0205716e1a0f6d34386",
+    "kubernetes/kops": "d08a2c7e8e52f8ee27dd0423e172990a73ba8e38",
+    "kubernetes/kubernetes": "f0132307ee038b6e54997192c237e006512948ea"
+  },
+  "job_version": "v1.38.0-beta.0.921+f0132307ee038b",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-scale-performance-100/2128838755816050688",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-scale-performance-100/2128838755816050688/build-log.txt",
+  "log": {
+    "bytes": 317283,
+    "md5": "51af003c47096f0a7367cf75874f80b5",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 35971,
+    "gcs": {
+      "generation": "1796391112833461",
+      "md5": "51af003c47096f0a7367cf75874f80b5",
+      "crc32c": "bcbb830a",
+      "bytes": 317283,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 104244,
+    "md5": "73c1f3f24710dd932e653e26616c8780",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12913,
+    "gcs": {
+      "generation": "1796391114969201",
+      "md5": "73c1f3f24710dd932e653e26616c8780",
+      "crc32c": "408c9d94",
+      "bytes": 104244,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-04T164445Z",
+  "archived_at": 1796402685.0,
+  "settled": true,
+  "final": false
+}

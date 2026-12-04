@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-integration-master",
+  "build": "2128787678433382400",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-integration-master",
+  "started": 1796377536,
+  "created": 1796377508,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "integration-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "[sig-apps] k8s.io/kubernetes/test/integration.controllermanager",
+          "status": "FAIL",
+          "message": "Failed\n=== RUN   TestKubeControllerManagerLeaderElectionRecovery\n    t...il>\n--- FAIL: TestKubeControllerManagerLeaderElectionRecovery (3.55s)\n"
+        },
+        {
+          "test": "ci-kubernetes-integration-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796379892,
+  "commits": {
+    "kubernetes/kubernetes": "f0132307ee038b6e54997192c237e006512948ea"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2128787678433382400",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2128787678433382400/build-log.txt",
+  "log": {
+    "bytes": 310413,
+    "md5": "33a074d546d61c2568ba73a088eb9c5c",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 32696,
+    "gcs": {
+      "generation": "1796379896617457",
+      "md5": "33a074d546d61c2568ba73a088eb9c5c",
+      "crc32c": "49b463e8",
+      "bytes": 310413,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 97512,
+    "md5": "ea87db008b55c08262cc106b9c397814",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12229,
+    "gcs": {
+      "generation": "1796379898369485",
+      "md5": "ea87db008b55c08262cc106b9c397814",
+      "crc32c": "89831ab8",
+      "bytes": 97512,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-04T164445Z",
+  "archived_at": 1796402685.0,
+  "settled": true,
+  "final": false
+}
