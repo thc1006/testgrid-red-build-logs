@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-unit",
+  "build": "2128529968613822464",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-unit",
+  "started": 1796316097,
+  "created": 1796316065,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "ci-kubernetes-unit",
+      "tab_status": "PASSING",
+      "red_cells": [
+        {
+          "test": "[sig-node] k8s.io/kubernetes/pkg/kubelet.prober",
+          "status": "FAIL",
+          "message": "Failed\n=== RUN   TestNewWorkerActiveProbesGauge/HTTP2_probe_with_gate_...kerActiveProbesGauge\n--- FAIL: TestNewWorkerActiveProbesGauge (3.02s)\n"
+        },
+        {
+          "test": "ci-kubernetes-unit.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796317528,
+  "commits": {
+    "kubernetes/kubernetes": "95543ece9b16e17d866212c9079d7757fee5220e"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-unit/2128529968613822464",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-unit/2128529968613822464/build-log.txt",
+  "log": {
+    "bytes": 235580,
+    "md5": "cf01a0d936d450021e848b448a0fa181",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 32668,
+    "gcs": {
+      "generation": "1796317528839860",
+      "md5": "cf01a0d936d450021e848b448a0fa181",
+      "crc32c": "01b697da",
+      "bytes": 235580,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 91395,
+    "md5": "414d412fb40bdd80a83e23907ec601c9",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11662,
+    "gcs": {
+      "generation": "1796317530537071",
+      "md5": "414d412fb40bdd80a83e23907ec601c9",
+      "crc32c": "52f46ead",
+      "bytes": 91395,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-04T044445Z",
+  "archived_at": 1796359485.0,
+  "settled": true,
+  "final": false
+}

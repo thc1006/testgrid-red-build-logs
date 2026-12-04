@@ -1,0 +1,71 @@
+{
+  "job": "ci-kubernetes-e2e-kind-alpha-beta-features",
+  "build": "2128546327515107328",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features",
+  "started": 1796319995,
+  "created": 1796319965,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kind-master-alpha-beta-features",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs3] [Testpattern: Pre-provisioned PV (default fs)] volumes should store data",
+          "status": "FAIL",
+          "message": "[FAILED] Failed to create injector pod: Timed out after 300.001s.\nExpe...tes/test/e2e/framework/volume/fixtures.go:641 @ 12/03/26 17:57:53.522\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS when invoking the Recycle reclaim policy should test that a PV becomes Available and is clean after the PVC is deleted.",
+          "status": "FAIL",
+          "message": "[FAILED] Timed out after 300.001s.\nexpected pod to be Succeeded or Fai...es/test/e2e/storage/persistent_volumes.go:390 @ 12/03/26 18:07:22.204\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-alpha-beta-features.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796321639,
+  "commits": {
+    "kubernetes/kubernetes": "95543ece9b16e17d866212c9079d7757fee5220e"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2128546327515107328",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2128546327515107328/build-log.txt",
+  "log": {
+    "bytes": 212772,
+    "md5": "e3cfd70c4a314da46b424d8494106ff0",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 32436,
+    "gcs": {
+      "generation": "1796321658610398",
+      "md5": "e3cfd70c4a314da46b424d8494106ff0",
+      "crc32c": "48462c47",
+      "bytes": 212772,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 96695,
+    "md5": "3683cb15ae1fd7e459d0a1b8709a3817",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12656,
+    "gcs": {
+      "generation": "1796321661038594",
+      "md5": "3683cb15ae1fd7e459d0a1b8709a3817",
+      "crc32c": "1224c17c",
+      "bytes": 96695,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-04T044445Z",
+  "archived_at": 1796359485.0,
+  "settled": true,
+  "final": false
+}
