@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-ipv6",
+  "build": "2129048640415600640",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6",
+  "started": 1796439775,
+  "created": 1796439726,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-ipv6-master",
+      "tab_status": "PASSING",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-api-machinery] ResourceQuota [FeatureGate:VolumeAttributesClass] should verify ResourceQuota's volume attributes class scope (quota set to pvc count: 1) against a pvc with different volume attributes class.",
+          "status": "FAIL",
+          "message": "[FAILED] persistentvolumeclaims \"test-claim\" is forbidden: exceeded qu.../test/e2e/apimachinery/resource_quota.go:1387 @ 12/05/26 03:09:35.081\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-ipv6.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796441505,
+  "commits": {
+    "kubernetes/kubernetes": "6892fb29c376b8129f9ee6de0e3ca531cc0af443"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2129048640415600640",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2129048640415600640/build-log.txt",
+  "log": {
+    "bytes": 132184,
+    "md5": "8f7da8b3ced16f36adb95555898b0352",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 20437,
+    "gcs": {
+      "generation": "1796441519603090",
+      "md5": "8f7da8b3ced16f36adb95555898b0352",
+      "crc32c": "bb1654fc",
+      "bytes": 132184,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 98096,
+    "md5": "6d640d08b3dd5989428495af845a9c4d",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12799,
+    "gcs": {
+      "generation": "1796441521818623",
+      "md5": "6d640d08b3dd5989428495af845a9c4d",
+      "crc32c": "ab443618",
+      "bytes": 98096,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-05T144338Z",
+  "archived_at": 1796481818.0,
+  "settled": true,
+  "final": false
+}

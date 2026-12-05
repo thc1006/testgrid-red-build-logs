@@ -1,5 +1,243 @@
 [
   {
+    "time": 1796475620,
+    "job": "ci-kubernetes-unit",
+    "build": "2129198881810944000",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#ci-kubernetes-unit"
+    ],
+    "red_tests": [
+      "[sig-network] k8s.io/kubernetes/pkg/controller/nodeipam/ipam.sync",
+      "ci-kubernetes-unit.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-unit/2129198881810944000",
+    "run": "2026-12-05T144338Z",
+    "files": [
+      "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-unit/2129198881810944000/build-log.txt.gz",
+      "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-unit/2129198881810944000/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 335924,
+    "settled": false,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-unit/2129198881810944000"
+  },
+  {
+    "time": 1796454574,
+    "job": "ci-kubernetes-e2e-gce-cos-slow-master",
+    "build": "2129110801993175040",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#gce-cos-slow-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-network] LoadBalancers [Feature:LoadBalancer] should be able to change the type and ports of a UDP service [Slow]",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gce-cos-slow-master.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-e2e-gce-cos-slow-master/2129110801993175040",
+    "run": "2026-12-05T144338Z",
+    "files": [
+      "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-e2e-gce-cos-slow-master/2129110801993175040/build-log.txt.gz",
+      "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-e2e-gce-cos-slow-master/2129110801993175040/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 238317,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-slow-master/2129110801993175040"
+  },
+  {
+    "time": 1796449415,
+    "job": "ci-node-crio-conformance",
+    "build": "2129089157518069760",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#ci-node-crio-conformance"
+    ],
+    "red_tests": [
+      "E2eNode Suite.[It] [sig-node] MirrorPod (Pod Generation) mirror pod updates mirror pod: update initContainer image [NodeConformance]",
+      "kubetest2.Test",
+      "ci-node-crio-conformance.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-05T144338Z/ci-node-crio-conformance/2129089157518069760",
+    "run": "2026-12-05T144338Z",
+    "files": [
+      "runs/2026-12/2026-12-05T144338Z/ci-node-crio-conformance/2129089157518069760/build-log.txt.gz",
+      "runs/2026-12/2026-12-05T144338Z/ci-node-crio-conformance/2129089157518069760/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 2024271,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "asset": {
+      "url": "https://github.com/thc1006/testgrid-red-build-logs/releases/download/node-logs-2026-12/ci-node-crio-conformance_2129089157518069760.tar.xz"
+    },
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2129089157518069760"
+  },
+  {
+    "time": 1796448276,
+    "job": "ci-kubernetes-e2e-kind",
+    "build": "2129084376791650304",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS with Single PV - PVC pairs create a PV and a pre-bound PVC: test phase transition timestamp is set",
+      "ci-kubernetes-e2e-kind.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-e2e-kind/2129084376791650304",
+    "run": "2026-12-05T144338Z",
+    "files": [
+      "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-e2e-kind/2129084376791650304/build-log.txt.gz",
+      "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-e2e-kind/2129084376791650304/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 231840,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2129084376791650304"
+  },
+  {
+    "time": 1796446594,
+    "job": "ci-kubernetes-integration-master",
+    "build": "2129077329538846720",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-master"
+    ],
+    "red_tests": [
+      "[sig-api-machinery] k8s.io/apiextensions-apiserver/test/integration.conversion",
+      "[sig-scheduling] k8s.io/kubernetes/test/integration/scheduler/podgroup.queueing",
+      "ci-kubernetes-integration-master.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-integration-master/2129077329538846720",
+    "run": "2026-12-05T144338Z",
+    "files": [
+      "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-integration-master/2129077329538846720/build-log.txt.gz",
+      "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-integration-master/2129077329538846720/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 390550,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2129077329538846720"
+  },
+  {
+    "time": 1796439775,
+    "job": "ci-kubernetes-e2e-kind-ipv6",
+    "build": "2129048640415600640",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-ipv6-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-api-machinery] ResourceQuota [FeatureGate:VolumeAttributesClass] should verify ResourceQuota's volume attributes class scope (quota set to pvc count: 1) against a pvc with different volume attributes class.",
+      "ci-kubernetes-e2e-kind-ipv6.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-e2e-kind-ipv6/2129048640415600640",
+    "run": "2026-12-05T144338Z",
+    "files": [
+      "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-e2e-kind-ipv6/2129048640415600640/build-log.txt.gz",
+      "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-e2e-kind-ipv6/2129048640415600640/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 230280,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2129048640415600640"
+  },
+  {
+    "time": 1796434806,
+    "job": "ci-kubernetes-e2e-gci-gce",
+    "build": "2129028004569944064",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-cos-master-default"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-cli] Kubectl client Simple pod should return command exit codes should handle in-cluster config",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gci-gce.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-e2e-gci-gce/2129028004569944064",
+    "run": "2026-12-05T144338Z",
+    "files": [
+      "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-e2e-gci-gce/2129028004569944064/build-log.txt.gz",
+      "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-e2e-gci-gce/2129028004569944064/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 226502,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2129028004569944064"
+  },
+  {
+    "time": 1796427073,
+    "job": "ci-kubernetes-e2e-capz-master-windows",
+    "build": "2128995539927175168",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#capz-windows-master"
+    ],
+    "red_tests": [
+      "ci-kubernetes-e2e-capz-master-windows.Overall"
+    ],
+    "red_test_count": 1,
+    "dir": "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-e2e-capz-master-windows/2128995539927175168",
+    "run": "2026-12-05T144338Z",
+    "files": [
+      "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-e2e-capz-master-windows/2128995539927175168/build-log.txt.gz",
+      "runs/2026-12/2026-12-05T144338Z/ci-kubernetes-e2e-capz-master-windows/2128995539927175168/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 719822,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows/2128995539927175168"
+  },
+  {
     "time": 1796424159,
     "job": "ci-kubernetes-e2e-gce-cos-alphafeatures-master",
     "build": "2128983208384008192",
@@ -709,7 +947,7 @@
     "remote": [],
     "bytes": 249164,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -738,7 +976,7 @@
     "remote": [],
     "bytes": 126548,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -767,7 +1005,7 @@
     "remote": [],
     "bytes": 327463,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -796,7 +1034,7 @@
     "remote": [],
     "bytes": 262977,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -825,7 +1063,7 @@
     "remote": [],
     "bytes": 316177,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -854,7 +1092,7 @@
     "remote": [],
     "bytes": 319970,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -882,7 +1120,7 @@
     "remote": [],
     "bytes": 755866,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
