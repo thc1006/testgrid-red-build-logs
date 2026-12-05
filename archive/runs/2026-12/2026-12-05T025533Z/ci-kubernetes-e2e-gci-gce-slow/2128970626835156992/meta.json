@@ -1,0 +1,75 @@
+{
+  "job": "ci-kubernetes-e2e-gci-gce-slow",
+  "build": "2128970626835156992",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow",
+  "started": 1796421127,
+  "created": 1796421126,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "gce-cos-master-slow",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-network] LoadBalancers ExternalTrafficPolicy: Local [Feature:LoadBalancer] should only target nodes with endpoints [Slow]",
+          "status": "FAIL",
+          "message": "[FAILED] Could not reach HTTP service through 34.72.96.223:8081 after .../kubernetes/test/e2e/framework/service/util.go:49 @ 12/04/26 22:14:04\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gci-gce-slow.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.focus=\\[Slow\\] --ginkgo.ski...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-network] LoadBalancers [Feature:LoadBalancer] should be able to change the type and ports of a UDP service [Slow]",
+          "status": "FAIL",
+          "message": "[FAILED] Could not reach UDP service through 35.188.125.23:80 after 2m...io/kubernetes/test/e2e/network/service.go:569 @ 12/04/26 22:11:18.243\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796423936,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.6+6892fb29c376b8",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2128970626835156992",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2128970626835156992/build-log.txt",
+  "log": {
+    "bytes": 241652,
+    "md5": "85f83f760059d68b27539fe58096ce37",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 36064,
+    "gcs": {
+      "generation": "1796423944331543",
+      "md5": "85f83f760059d68b27539fe58096ce37",
+      "crc32c": "8cf48783",
+      "bytes": 241652,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 86914,
+    "md5": "12f4e88e97c22140d8503e6507245ea3",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11634,
+    "gcs": {
+      "generation": "1796423946847384",
+      "md5": "12f4e88e97c22140d8503e6507245ea3",
+      "crc32c": "70727f7e",
+      "bytes": 86914,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-05T025533Z",
+  "archived_at": 1796439333.0,
+  "settled": true,
+  "final": false
+}
