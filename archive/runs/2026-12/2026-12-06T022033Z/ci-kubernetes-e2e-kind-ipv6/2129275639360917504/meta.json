@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-ipv6",
+  "build": "2129275639360917504",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6",
+  "started": 1796493876,
+  "created": 1796493847,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-ipv6-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-api-machinery] Garbage collector should support orphan deletion of custom resources",
+          "status": "FAIL",
+          "message": "[FAILED] Told to stop trying after 0.001s.\nUnexpected final error whil...st/e2e/apimachinery/garbage_collector.go:1116 @ 12/05/26 18:10:59.069\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-ipv6.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796495600,
+  "commits": {
+    "kubernetes/kubernetes": "2e9613925f74817b10f3b09a62251e9db65688cf"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2129275639360917504",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2129275639360917504/build-log.txt",
+  "log": {
+    "bytes": 120923,
+    "md5": "5495e40f667047ff147ff2a3586602c7",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 18282,
+    "gcs": {
+      "generation": "1796495618270113",
+      "md5": "5495e40f667047ff147ff2a3586602c7",
+      "crc32c": "cfd6bc74",
+      "bytes": 120923,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 97832,
+    "md5": "1b74f445ee0ddf32073494d6fe0e3b04",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12561,
+    "gcs": {
+      "generation": "1796495620137692",
+      "md5": "1b74f445ee0ddf32073494d6fe0e3b04",
+      "crc32c": "929436cf",
+      "bytes": 97832,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-06T022033Z",
+  "archived_at": 1796523633.0,
+  "settled": true,
+  "final": false
+}

@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind",
+  "build": "2129220274204184576",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind",
+  "started": 1796480674,
+  "created": 1796480647,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-kind.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-api-machinery] ResourceQuota should verify ResourceQuota with terminating scopes. [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] Timed out after 300.001s.\nExpected:\n    <*v1.ResourceQuota | ...s/test/e2e/apimachinery/resource_quota.go:833 @ 12/05/26 14:49:28.507\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796482320,
+  "commits": {
+    "kubernetes/kubernetes": "2e9613925f74817b10f3b09a62251e9db65688cf"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2129220274204184576",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2129220274204184576/build-log.txt",
+  "log": {
+    "bytes": 119836,
+    "md5": "23e9b099632bfc40eebb7a72814abdd3",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 18799,
+    "gcs": {
+      "generation": "1796482337770121",
+      "md5": "23e9b099632bfc40eebb7a72814abdd3",
+      "crc32c": "dd20d992",
+      "bytes": 119836,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 95819,
+    "md5": "9eff12c3dc4d8b09d17af4350db0ac94",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12561,
+    "gcs": {
+      "generation": "1796482340380650",
+      "md5": "9eff12c3dc4d8b09d17af4350db0ac94",
+      "crc32c": "1ee3e32e",
+      "bytes": 95819,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-06T022033Z",
+  "archived_at": 1796523633.0,
+  "settled": true,
+  "final": false
+}

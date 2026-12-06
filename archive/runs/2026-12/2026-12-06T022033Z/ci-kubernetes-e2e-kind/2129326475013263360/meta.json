@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind",
+  "build": "2129326475013263360",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind",
+  "started": 1796506089,
+  "created": 1796505967,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS with Single PV - PVC pairs create a PV and a pre-bound PVC: test phase transition timestamp is set",
+          "status": "FAIL",
+          "message": "[FAILED] pod \"pvc-tester-hzz2w\" did not exit with Success: pod \"pvc-te...tes/test/e2e/storage/persistent_volumes.go:63 @ 12/05/26 21:39:17.689\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796507707,
+  "commits": {
+    "kubernetes/kubernetes": "2edb17d2379dcf3372a7c41c47c76ea107f47bd8"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2129326475013263360",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2129326475013263360/build-log.txt",
+  "log": {
+    "bytes": 133893,
+    "md5": "5134c68344f81be670a46f3b140f1b2b",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 21804,
+    "gcs": {
+      "generation": "1796507722902981",
+      "md5": "5134c68344f81be670a46f3b140f1b2b",
+      "crc32c": "8462b40d",
+      "bytes": 133893,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 110601,
+    "md5": "bae6ea9d5c0f790e1fc71edc0e21b407",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 13429,
+    "gcs": {
+      "generation": "1796507725516268",
+      "md5": "bae6ea9d5c0f790e1fc71edc0e21b407",
+      "crc32c": "be0e7695",
+      "bytes": 110601,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-06T022033Z",
+  "archived_at": 1796523633.0,
+  "settled": true,
+  "final": false
+}
