@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-gci-gce",
+  "build": "2129447270997823488",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce",
+  "started": 1796534767,
+  "created": 1796534767,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-master-default",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-gci-gce.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] CSI Mock volume expansion Expansion with recovery should allow recovery if controller expansion fails with infeasible error",
+          "status": "FAIL",
+          "message": "[FAILED] While waiting for PV resize to finish: error while waiting fo...e/storage/csimock/csi_volume_expansion.go:852 @ 12/06/26 05:40:50.582\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796537482,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.17+1f1544a35c787a",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2129447270997823488",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2129447270997823488/build-log.txt",
+  "log": {
+    "bytes": 255581,
+    "md5": "d353028f788f086644267ac7815df217",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 35049,
+    "gcs": {
+      "generation": "1796537498196476",
+      "md5": "d353028f788f086644267ac7815df217",
+      "crc32c": "2a2bf716",
+      "bytes": 255581,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 87827,
+    "md5": "b98d9cd6ec1c749d83e9565871aab80e",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11735,
+    "gcs": {
+      "generation": "1796537500537565",
+      "md5": "b98d9cd6ec1c749d83e9565871aab80e",
+      "crc32c": "0641d80a",
+      "bytes": 87827,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-06T134328Z",
+  "archived_at": 1796564608.0,
+  "settled": true,
+  "final": false
+}

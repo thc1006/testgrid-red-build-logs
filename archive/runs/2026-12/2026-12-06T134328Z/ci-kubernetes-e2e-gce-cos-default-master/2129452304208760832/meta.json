@@ -1,0 +1,72 @@
+{
+  "job": "ci-kubernetes-e2e-gce-cos-default-master",
+  "build": "2129452304208760832",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master",
+  "started": 1796535996,
+  "created": 1796535967,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-default-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs] [Testpattern: Pre-provisioned PV (default fs)] volumes should store data",
+          "status": "FAIL",
+          "message": "[FAILED] Failed to create injector pod: Timed out after 300.001s.\nExpe...etes/test/e2e/framework/volume/fixtures.go:641 @ 12/06/26 06:05:33.39\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gce-cos-default-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796538541,
+  "commits": {
+    "kubernetes/kubernetes": "1f1544a35c787a366ab66b8b5bc7d785f2effd33"
+  },
+  "job_version": "v1.39.0-alpha.0.17+1f1544a35c787a",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2129452304208760832",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2129452304208760832/build-log.txt",
+  "log": {
+    "bytes": 142466,
+    "md5": "0715810d34e34dbf6ab1699f82c0682f",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 24076,
+    "gcs": {
+      "generation": "1796538559264871",
+      "md5": "0715810d34e34dbf6ab1699f82c0682f",
+      "crc32c": "b013adf5",
+      "bytes": 142466,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 97980,
+    "md5": "86a6ec156535de02de2fd27de4edb2e2",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12379,
+    "gcs": {
+      "generation": "1796538561277366",
+      "md5": "86a6ec156535de02de2fd27de4edb2e2",
+      "crc32c": "eca812d7",
+      "bytes": 97980,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-06T134328Z",
+  "archived_at": 1796564608.0,
+  "settled": true,
+  "final": false
+}
