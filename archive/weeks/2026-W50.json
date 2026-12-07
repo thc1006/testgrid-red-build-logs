@@ -1,0 +1,31 @@
+[
+  {
+    "time": 1796601881,
+    "job": "ci-kubernetes-integration-arm64-master",
+    "build": "2129728627695161344",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-arm64-master"
+    ],
+    "red_tests": [
+      "[sig-scheduling] k8s.io/kubernetes/test/integration/scheduler.podgroup",
+      "ci-kubernetes-integration-arm64-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-07T014335Z/ci-kubernetes-integration-arm64-master/2129728627695161344",
+    "run": "2026-12-07T014335Z",
+    "files": [
+      "runs/2026-12/2026-12-07T014335Z/ci-kubernetes-integration-arm64-master/2129728627695161344/build-log.txt.gz",
+      "runs/2026-12/2026-12-07T014335Z/ci-kubernetes-integration-arm64-master/2129728627695161344/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 318250,
+    "settled": false,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2129728627695161344"
+  }
+]

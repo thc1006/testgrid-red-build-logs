@@ -1,5 +1,96 @@
 [
   {
+    "time": 1796584556,
+    "job": "ci-kubernetes-e2e-kind-beta-features",
+    "build": "2129655899424296960",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-master-beta-features"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs] [Testpattern: Pre-provisioned PV (default fs)] volumes should store data",
+      "ci-kubernetes-e2e-kind-beta-features.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-07T014335Z/ci-kubernetes-e2e-kind-beta-features/2129655899424296960",
+    "run": "2026-12-07T014335Z",
+    "files": [
+      "runs/2026-12/2026-12-07T014335Z/ci-kubernetes-e2e-kind-beta-features/2129655899424296960/build-log.txt.gz",
+      "runs/2026-12/2026-12-07T014335Z/ci-kubernetes-e2e-kind-beta-features/2129655899424296960/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 232223,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2129655899424296960"
+  },
+  {
+    "time": 1796575657,
+    "job": "ci-node-crio-conformance",
+    "build": "2129618652838760448",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#ci-node-crio-conformance"
+    ],
+    "red_tests": [
+      "E2eNode Suite.[It] [sig-node] MirrorPod (Pod Generation) mirror pod updates mirror pod: update initContainer image [NodeConformance]",
+      "kubetest2.Test",
+      "ci-node-crio-conformance.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-07T014335Z/ci-node-crio-conformance/2129618652838760448",
+    "run": "2026-12-07T014335Z",
+    "files": [
+      "runs/2026-12/2026-12-07T014335Z/ci-node-crio-conformance/2129618652838760448/build-log.txt.gz",
+      "runs/2026-12/2026-12-07T014335Z/ci-node-crio-conformance/2129618652838760448/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 2025378,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "asset": {
+      "url": "https://github.com/thc1006/testgrid-red-build-logs/releases/download/node-logs-2026-12/ci-node-crio-conformance_2129618652838760448.tar.xz"
+    },
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2129618652838760448"
+  },
+  {
+    "time": 1796573566,
+    "job": "ci-kubernetes-e2e-kind-beta-features",
+    "build": "2129609845295288320",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-master-beta-features"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-cli] Kubectl client Simple pod should support inline execution and attach",
+      "ci-kubernetes-e2e-kind-beta-features.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-07T014335Z/ci-kubernetes-e2e-kind-beta-features/2129609845295288320",
+    "run": "2026-12-07T014335Z",
+    "files": [
+      "runs/2026-12/2026-12-07T014335Z/ci-kubernetes-e2e-kind-beta-features/2129609845295288320/build-log.txt.gz",
+      "runs/2026-12/2026-12-07T014335Z/ci-kubernetes-e2e-kind-beta-features/2129609845295288320/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 213440,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2129609845295288320"
+  },
+  {
     "time": 1796557658,
     "job": "ci-node-crio-conformance",
     "build": "2129543153785507840",
@@ -21,11 +112,14 @@
     ],
     "remote": [],
     "bytes": 2063669,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
+    "asset": {
+      "url": "https://github.com/thc1006/testgrid-red-build-logs/releases/download/node-logs-2026-12/ci-node-crio-conformance_2129543153785507840.tar.xz"
+    },
     "from_gcs": false,
     "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2129543153785507840"
   },
@@ -51,7 +145,7 @@
     ],
     "remote": [],
     "bytes": 236492,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,
@@ -741,7 +835,7 @@
     "remote": [],
     "bytes": 125939,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -772,7 +866,7 @@
     "remote": [],
     "bytes": 309227,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -803,7 +897,7 @@
     "remote": [],
     "bytes": 328566,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -832,7 +926,7 @@
     "remote": [],
     "bytes": 1221077,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -862,7 +956,7 @@
     "remote": [],
     "bytes": 2025650,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -893,7 +987,7 @@
     "remote": [],
     "bytes": 196475,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -923,7 +1017,7 @@
     "remote": [],
     "bytes": 132276,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -953,7 +1047,7 @@
     "remote": [],
     "bytes": 2025979,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -985,7 +1079,7 @@
     "remote": [],
     "bytes": 257003,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1043,7 +1137,7 @@
     "remote": [],
     "bytes": 263843,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,

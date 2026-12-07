@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-beta-features",
+  "build": "2129655899424296960",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features",
+  "started": 1796584556,
+  "created": 1796584508,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master-beta-features",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs] [Testpattern: Pre-provisioned PV (default fs)] volumes should store data",
+          "status": "FAIL",
+          "message": "[FAILED] Failed to create injector pod: Timed out after 300.001s.\nExpe...tes/test/e2e/framework/volume/fixtures.go:641 @ 12/06/26 19:29:35.553\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-beta-features.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796586167,
+  "commits": {
+    "kubernetes/kubernetes": "d576041686e15799e3a81389c1164bc1bbff0df7"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2129655899424296960",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2129655899424296960/build-log.txt",
+  "log": {
+    "bytes": 132488,
+    "md5": "c8f3e4620743c3b0438447664c0a15e9",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 21610,
+    "gcs": {
+      "generation": "1796586184265484",
+      "md5": "c8f3e4620743c3b0438447664c0a15e9",
+      "crc32c": "70bf2a57",
+      "bytes": 132488,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 99735,
+    "md5": "0f87c02b0425555539fbf0ff3120ffd1",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 13032,
+    "gcs": {
+      "generation": "1796586186665425",
+      "md5": "0f87c02b0425555539fbf0ff3120ffd1",
+      "crc32c": "c14ba7aa",
+      "bytes": 99735,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-07T014335Z",
+  "archived_at": 1796607815.0,
+  "settled": true,
+  "final": false
+}
