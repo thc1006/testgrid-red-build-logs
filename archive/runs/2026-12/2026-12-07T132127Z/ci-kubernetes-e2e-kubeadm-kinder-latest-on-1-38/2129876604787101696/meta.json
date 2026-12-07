@@ -1,0 +1,67 @@
+{
+  "job": "ci-kubernetes-e2e-kubeadm-kinder-latest-on-1-38",
+  "build": "2129876604787101696",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-latest-on-1-38",
+  "started": 1796637161,
+  "created": 1796637128,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kubeadm-kinder-latest-on-1-38",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-kubeadm-kinder-latest-on-1-38.Overall",
+          "status": "FAIL",
+          "message": "Build failed outside of test results"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kubeadm-kinder-latest-on-1-38.Pod",
+          "status": "FAIL",
+          "message": "sidecar still running"
+        }
+      ]
+    }
+  ],
+  "result": "ABORTED",
+  "finished": 1796638028,
+  "commits": {
+    "kubernetes/kubeadm": "91140353da2fd61c92baaa0d387cadd3e3ffb609",
+    "kubernetes/kubernetes": "b6f375713211a2fc2e0b9b23e33d9769e657b441"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-latest-on-1-38/2129876604787101696",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-latest-on-1-38/2129876604787101696/build-log.txt",
+  "log": {
+    "bytes": 92,
+    "md5": "9efa919dc40f98229494137653b7d006",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 97,
+    "gcs": {
+      "generation": "1796638028510542",
+      "md5": "9efa919dc40f98229494137653b7d006",
+      "crc32c": "f5fd795d",
+      "bytes": 92,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 81246,
+    "md5": "530681259593833e1ddc8d10f7c73e66",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 10750,
+    "gcs": {
+      "generation": "1796638094531884",
+      "md5": "530681259593833e1ddc8d10f7c73e66",
+      "crc32c": "cd6fdb7d",
+      "bytes": 81246,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-07T132127Z",
+  "archived_at": 1796649687.0,
+  "settled": true,
+  "final": false
+}

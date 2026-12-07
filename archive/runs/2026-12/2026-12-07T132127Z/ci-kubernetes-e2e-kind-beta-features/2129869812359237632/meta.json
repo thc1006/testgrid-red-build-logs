@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-beta-features",
+  "build": "2129869812359237632",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features",
+  "started": 1796635637,
+  "created": 1796635508,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master-beta-features",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS with Single PV - PVC pairs should create a non-pre-bound PV and PVC: test write access",
+          "status": "FAIL",
+          "message": "[FAILED] pod \"pvc-tester-bkmf8\" did not exit with Success: pod \"pvc-te...tes/test/e2e/storage/persistent_volumes.go:63 @ 12/07/26 09:38:30.778\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-beta-features.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796637307,
+  "commits": {
+    "kubernetes/kubernetes": "d576041686e15799e3a81389c1164bc1bbff0df7"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2129869812359237632",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2129869812359237632/build-log.txt",
+  "log": {
+    "bytes": 133434,
+    "md5": "7f2e735a9bb5b29847144ac819ba4ec5",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 21810,
+    "gcs": {
+      "generation": "1796637321301934",
+      "md5": "7f2e735a9bb5b29847144ac819ba4ec5",
+      "crc32c": "eb06a974",
+      "bytes": 133434,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 119824,
+    "md5": "be2d608de0bc559cafd19b43ee536e76",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 14097,
+    "gcs": {
+      "generation": "1796637324229501",
+      "md5": "be2d608de0bc559cafd19b43ee536e76",
+      "crc32c": "90d285d9",
+      "bytes": 119824,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-07T132127Z",
+  "archived_at": 1796649687.0,
+  "settled": true,
+  "final": false
+}

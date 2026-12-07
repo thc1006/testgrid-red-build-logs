@@ -11,7 +11,7 @@ TestGrid's config: test-infra df151ac41299 of 2026-12-05T14:53:13Z, uploaded 202
 
 | Time | Tab | Build | Red tests | Files |
 |---|---|---|---|---|
-| 00:04 | blocking#integration-arm64-master | [ci-kubernetes-integration-arm64-master 2129728627695161344](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2129728627695161344) | \[sig-scheduling\] k8s.io/kubernetes/test/integration/scheduler.podgroup (+1) | [build-log.txt.gz](../../../runs/2026-12/2026-12-07T014335Z/ci-kubernetes-integration-arm64-master/2129728627695161344/build-log.txt.gz) [podinfo.json.gz](../../../runs/2026-12/2026-12-07T014335Z/ci-kubernetes-integration-arm64-master/2129728627695161344/podinfo.json.gz) (provisional) |
+| 00:04 | blocking#integration-arm64-master | [ci-kubernetes-integration-arm64-master 2129728627695161344](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2129728627695161344) | \[sig-scheduling\] k8s.io/kubernetes/test/integration/scheduler.podgroup (+1) | [build-log.txt.gz](../../../runs/2026-12/2026-12-07T014335Z/ci-kubernetes-integration-arm64-master/2129728627695161344/build-log.txt.gz) [podinfo.json.gz](../../../runs/2026-12/2026-12-07T014335Z/ci-kubernetes-integration-arm64-master/2129728627695161344/podinfo.json.gz) |
 
 ### 2026-12-06
 

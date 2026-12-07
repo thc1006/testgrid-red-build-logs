@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-beta-features",
+  "build": "2129839611969540096",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features",
+  "started": 1796628337,
+  "created": 1796628308,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master-beta-features",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-kind-beta-features.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] Volume metrics Ephemeral should create prometheus metrics for volume provisioning and attach/detach",
+          "status": "FAIL",
+          "message": "[FAILED] Unable to get updated metrics for plugin csi-hostpath-volume-...rnetes/test/e2e/storage/volume_metrics.go:624 @ 12/07/26 08:04:31.317\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796630750,
+  "commits": {
+    "kubernetes/kubernetes": "d576041686e15799e3a81389c1164bc1bbff0df7"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2129839611969540096",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2129839611969540096/build-log.txt",
+  "log": {
+    "bytes": 156699,
+    "md5": "ce275f1c827e3148584362979edc668c",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 21589,
+    "gcs": {
+      "generation": "1796630765309334",
+      "md5": "ce275f1c827e3148584362979edc668c",
+      "crc32c": "c66fb94d",
+      "bytes": 156699,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 97609,
+    "md5": "29af525e1184fe08ee3170eb83565c25",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12677,
+    "gcs": {
+      "generation": "1796630767388410",
+      "md5": "29af525e1184fe08ee3170eb83565c25",
+      "crc32c": "704318cc",
+      "bytes": 97609,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-07T132127Z",
+  "archived_at": 1796649687.0,
+  "settled": true,
+  "final": false
+}

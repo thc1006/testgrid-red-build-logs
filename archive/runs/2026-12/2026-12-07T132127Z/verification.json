@@ -1,0 +1,53 @@
+{
+  "run": "2026-12-07T132127Z",
+  "outcome": "problems",
+  "started": 1796649745.3164337,
+  "finished": 1796649783.6702921,
+  "tool": {
+    "commit": "eeb7bbfb43835e5914814fed945c0bb66bfd1c8f",
+    "modified": false
+  },
+  "github": {
+    "repository": "thc1006/testgrid-red-build-logs",
+    "run_id": "47829304344",
+    "run_attempt": "1"
+  },
+  "scope": {
+    "window": {
+      "from": 1796476887.354707,
+      "to": 1796649687.354707
+    },
+    "tabs": 46,
+    "builds": 2288,
+    "compared_with_gcs": 341,
+    "sevenths": [
+      4
+    ],
+    "differ": 0,
+    "not_settled": 1,
+    "assets": {
+      "uploaded": 121,
+      "compared_with_gcs": 22,
+      "downloaded": 7
+    },
+    "red_on_testgrid": 28,
+    "red_not_settled": 0,
+    "gcs_builds": 1899,
+    "judged_by_rule": 64
+  },
+  "problem_count": 2,
+  "problems": [
+    "the run warned: sig-release-master-informing#kubeadm-kinder-latest-on-1-37: no longer listed on its dashboard",
+    "the run warned: sig-release-master-informing#kubeadm-kinder-upgrade-1-37-latest: no longer listed on its dashboard"
+  ],
+  "note_count": 7,
+  "notes": [
+    "ci-kubernetes-build-fast/2129472437341917184: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-build-fast/2129597764345008128: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-build-fast/2129683832457138176: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-build-fast/2129744230740922368: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-e2e-kind-alpha-beta-enabled/2129624188812529664: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-unit/2129729131208773632: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-unit/2129744230824808448: ERROR, not listed on TestGrid (not archived)"
+  ]
+}
