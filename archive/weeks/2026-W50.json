@@ -1,5 +1,135 @@
 [
   {
+    "time": 1796723558,
+    "job": "ci-kubernetes-e2e-gce-cos-default-master",
+    "build": "2130238996318523392",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-cos-default-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS with Single PV - PVC pairs should create a non-pre-bound PV and PVC: test write access",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gce-cos-default-master.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-gce-cos-default-master/2130238996318523392",
+    "run": "2026-12-08T124333Z",
+    "files": [
+      "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-gce-cos-default-master/2130238996318523392/build-log.txt.gz",
+      "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-gce-cos-default-master/2130238996318523392/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 269751,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2130238996318523392"
+  },
+  {
+    "time": 1796718969,
+    "job": "ci-kubernetes-e2e-gci-gce",
+    "build": "2130219869822521344",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-cos-master-default"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS when invoking the Recycle reclaim policy should test that a PV becomes Available and is clean after the PVC is deleted.",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gci-gce.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-gci-gce/2130219869822521344",
+    "run": "2026-12-08T124333Z",
+    "files": [
+      "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-gci-gce/2130219869822521344/build-log.txt.gz",
+      "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-gci-gce/2130219869822521344/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 236942,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2130219869822521344"
+  },
+  {
+    "time": 1796718790,
+    "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+    "build": "2130219115657302016",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-ubuntu-master-containerd"
+    ],
+    "red_tests": [
+      "kubetest.Up",
+      "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2130219115657302016",
+    "run": "2026-12-08T124333Z",
+    "files": [
+      "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2130219115657302016/build-log.txt.gz",
+      "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2130219115657302016/podinfo.json.gz",
+      "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2130219115657302016/bootstrap-e2e-master.containerd.log.gz",
+      "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2130219115657302016/bootstrap-e2e-master.kube-master-configuration.log.gz",
+      "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2130219115657302016/bootstrap-e2e-master.kube-master-installation.log.gz",
+      "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2130219115657302016/bootstrap-e2e-master.serial-1.log.gz",
+      "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2130219115657302016/bootstrap-e2e-minion-group-0c6w.kube-node-configuration.log.gz",
+      "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2130219115657302016/bootstrap-e2e-minion-group-0c6w.kube-node-installation.log.gz",
+      "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2130219115657302016/bootstrap-e2e-minion-group-fvj4.kube-node-configuration.log.gz",
+      "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2130219115657302016/bootstrap-e2e-minion-group-fvj4.kube-node-installation.log.gz",
+      "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2130219115657302016/bootstrap-e2e-minion-group-mrgt.kube-node-configuration.log.gz",
+      "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2130219115657302016/bootstrap-e2e-minion-group-mrgt.kube-node-installation.log.gz"
+    ],
+    "remote": [],
+    "bytes": 616914,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "node_logs": true,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2130219115657302016"
+  },
+  {
+    "time": 1796690769,
+    "job": "ci-kubernetes-e2e-gci-gce-slow",
+    "build": "2130101588998492160",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#gce-cos-master-slow"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-node] kubelet host cleanup with volume mounts [HostCleanup] Host cleanup after disrupting NFS volume [NFS] [Provider:gce,aws,local,azure] after stopping the nfs-server and deleting the (sleeping) client pod, the NFS mount and the pod's UID directory should be removed. [Slow]",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gci-gce-slow.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-gci-gce-slow/2130101588998492160",
+    "run": "2026-12-08T124333Z",
+    "files": [
+      "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-gci-gce-slow/2130101588998492160/build-log.txt.gz",
+      "runs/2026-12/2026-12-08T124333Z/ci-kubernetes-e2e-gci-gce-slow/2130101588998492160/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 217860,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2130101588998492160"
+  },
+  {
     "time": 1796680541,
     "job": "ci-node-crio-conformance",
     "build": "2130058556659994624",

@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-gci-gce",
+  "build": "2130219869822521344",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce",
+  "started": 1796718969,
+  "created": 1796718969,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-master-default",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS when invoking the Recycle reclaim policy should test that a PV becomes Available and is clean after the PVC is deleted.",
+          "status": "FAIL",
+          "message": "[FAILED] Timed out after 300.000s.\nexpected pod to be Succeeded or Fai...es/test/e2e/storage/persistent_volumes.go:390 @ 12/08/26 09:07:09.788\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gci-gce.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796721725,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.31+1713caffe1c7b5",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2130219869822521344",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2130219869822521344/build-log.txt",
+  "log": {
+    "bytes": 150099,
+    "md5": "5b5c12e3b6d22d39d3ab9aae435c393a",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 25353,
+    "gcs": {
+      "generation": "1796721742684705",
+      "md5": "5b5c12e3b6d22d39d3ab9aae435c393a",
+      "crc32c": "da30778e",
+      "bytes": 150099,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 86843,
+    "md5": "26ad17abac60cba56e622d5df041f6d4",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11707,
+    "gcs": {
+      "generation": "1796721805175773",
+      "md5": "26ad17abac60cba56e622d5df041f6d4",
+      "crc32c": "e40a6e01",
+      "bytes": 86843,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-08T124333Z",
+  "archived_at": 1796733813.0,
+  "settled": true,
+  "final": false
+}

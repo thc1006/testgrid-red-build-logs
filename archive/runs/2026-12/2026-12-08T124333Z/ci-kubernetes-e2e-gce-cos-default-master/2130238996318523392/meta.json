@@ -1,0 +1,72 @@
+{
+  "job": "ci-kubernetes-e2e-gce-cos-default-master",
+  "build": "2130238996318523392",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master",
+  "started": 1796723558,
+  "created": 1796723529,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-default-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS with Single PV - PVC pairs should create a non-pre-bound PV and PVC: test write access",
+          "status": "FAIL",
+          "message": "[FAILED] pod \"pvc-tester-sl6sq\" did not exit with Success: pod \"pvc-te...tes/test/e2e/storage/persistent_volumes.go:63 @ 12/08/26 10:21:48.418\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gce-cos-default-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796726093,
+  "commits": {
+    "kubernetes/kubernetes": "1713caffe1c7b5c1a8c96d96864bafd21663cb15"
+  },
+  "job_version": "v1.39.0-alpha.0.31+1713caffe1c7b5",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2130238996318523392",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2130238996318523392/build-log.txt",
+  "log": {
+    "bytes": 172722,
+    "md5": "1181af1b2233f653048abf8facbc3395",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 27349,
+    "gcs": {
+      "generation": "1796726109074308",
+      "md5": "1181af1b2233f653048abf8facbc3395",
+      "crc32c": "4257e819",
+      "bytes": 172722,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 97029,
+    "md5": "5fc912618507e3e51def7cc4a15315e9",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12364,
+    "gcs": {
+      "generation": "1796726111874983",
+      "md5": "5fc912618507e3e51def7cc4a15315e9",
+      "crc32c": "17b65cd4",
+      "bytes": 97029,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-08T124333Z",
+  "archived_at": 1796733813.0,
+  "settled": true,
+  "final": false
+}

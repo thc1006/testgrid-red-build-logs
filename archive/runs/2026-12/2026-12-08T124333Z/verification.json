@@ -1,0 +1,50 @@
+{
+  "run": "2026-12-08T124333Z",
+  "outcome": "ok",
+  "started": 1796733834.7234921,
+  "finished": 1796733858.2667153,
+  "tool": {
+    "commit": "a3f04c5d1ab2958e48f8d85766e6987d6257ae3b",
+    "modified": false
+  },
+  "github": {
+    "repository": "thc1006/testgrid-red-build-logs",
+    "run_id": "48062507535",
+    "run_attempt": "1"
+  },
+  "scope": {
+    "window": {
+      "from": 1796561013.6570807,
+      "to": 1796733813.6570807
+    },
+    "tabs": 46,
+    "builds": 2304,
+    "compared_with_gcs": 351,
+    "sevenths": [
+      5
+    ],
+    "differ": 0,
+    "not_settled": 0,
+    "assets": {
+      "uploaded": 123,
+      "compared_with_gcs": 21,
+      "downloaded": 6
+    },
+    "red_on_testgrid": 29,
+    "red_not_settled": 0,
+    "gcs_builds": 1914,
+    "judged_by_rule": 24
+  },
+  "problem_count": 0,
+  "problems": [],
+  "note_count": 7,
+  "notes": [
+    "ci-kubernetes-build-fast/2129597764345008128: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-build-fast/2129683832457138176: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-build-fast/2129744230740922368: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-build-fast/2129927691573399552: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-e2e-kind-alpha-beta-enabled/2129624188812529664: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-unit/2130047734084800512: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-unit/2130108637673164800: ERROR, not listed on TestGrid (not archived)"
+  ]
+}
