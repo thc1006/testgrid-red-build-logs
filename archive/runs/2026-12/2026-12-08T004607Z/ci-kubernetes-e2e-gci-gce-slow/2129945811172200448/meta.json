@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-gci-gce-slow",
+  "build": "2129945811172200448",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow",
+  "started": 1796653630,
+  "created": 1796653628,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "gce-cos-master-slow",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-gci-gce-slow.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.focus=\\[Slow\\] --ginkgo.ski...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-network] LoadBalancers [Feature:LoadBalancer] should be able to change the type and ports of a UDP service [Slow]",
+          "status": "FAIL",
+          "message": "[FAILED] Could not reach UDP service through 34.56.239.244:80 after 2m....io/kubernetes/test/e2e/network/service.go:569 @ 12/07/26 14:51:01.19\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796657160,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.21+d576041686e157",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2129945811172200448",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2129945811172200448/build-log.txt",
+  "log": {
+    "bytes": 139971,
+    "md5": "5420564aa750483caa356f4497de12d0",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 23189,
+    "gcs": {
+      "generation": "1796657169400120",
+      "md5": "5420564aa750483caa356f4497de12d0",
+      "crc32c": "c5bec62d",
+      "bytes": 139971,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 90334,
+    "md5": "dbb1b7c58f59b129265631baf48025ff",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11861,
+    "gcs": {
+      "generation": "1796657244057488",
+      "md5": "dbb1b7c58f59b129265631baf48025ff",
+      "crc32c": "f5dcb3f1",
+      "bytes": 90334,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-08T004607Z",
+  "archived_at": 1796690767.0,
+  "settled": true,
+  "final": false
+}

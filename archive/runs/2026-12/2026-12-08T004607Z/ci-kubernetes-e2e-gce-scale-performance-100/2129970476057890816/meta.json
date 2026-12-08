@@ -1,0 +1,79 @@
+{
+  "job": "ci-kubernetes-e2e-gce-scale-performance-100",
+  "build": "2129970476057890816",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-scale-performance-100",
+  "started": 1796659540,
+  "created": 1796659509,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-master-scale-performance-100",
+      "tab_status": "PASSING",
+      "red_cells": [
+        {
+          "test": "ClusterLoaderV2.huge-service overall (/home/prow/go/src/k8s.io/perf-tests/clusterloader2/testing/huge-service/config.yaml)",
+          "status": "FAIL",
+          "message": ":0\n[measurement call APIResponsivenessPrometheus - APIResponsivenessPr...c99: 1.391428571s Count:4011 SlowCount:44}; expected perc99 <= 1s]]\n:0"
+        },
+        {
+          "test": "ClusterLoaderV2.huge-service: [step: 11] gathering measurements [01] - APIResponsivenessPrometheusSimple",
+          "status": "FAIL",
+          "message": ":0\n[measurement call APIResponsivenessPrometheus - APIResponsivenessPr...c99: 1.391428571s Count:4011 SlowCount:44}; expected perc99 <= 1s]]\n:0"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gce-scale-performance-100.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest2.Test",
+          "status": "FAIL",
+          "message": "exit status 255"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796661883,
+  "commits": {
+    "kubernetes/perf-tests": "b853d62e6d1fb6c77506faf3d1e041ff25a6bed7",
+    "kubernetes/kops": "7329faa3fb6758a9e128132977b34fd6d5143153",
+    "kubernetes/kubernetes": "1713caffe1c7b5c1a8c96d96864bafd21663cb15"
+  },
+  "job_version": "v1.39.0-alpha.0.25+ba495fa1729a0d",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-scale-performance-100/2129970476057890816",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-scale-performance-100/2129970476057890816/build-log.txt",
+  "log": {
+    "bytes": 1856993,
+    "md5": "9d219c9da852c762a969fa724693ee5a",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 159803,
+    "gcs": {
+      "generation": "1796661899319547",
+      "md5": "9d219c9da852c762a969fa724693ee5a",
+      "crc32c": "35e7527c",
+      "bytes": 1856993,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 104201,
+    "md5": "1bf37c52dce5033c5801d6b2111e85ea",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12897,
+    "gcs": {
+      "generation": "1796661901178633",
+      "md5": "1bf37c52dce5033c5801d6b2111e85ea",
+      "crc32c": "e6920afc",
+      "bytes": 104201,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-08T004607Z",
+  "archived_at": 1796690767.0,
+  "settled": true,
+  "final": false
+}
