@@ -1,0 +1,72 @@
+{
+  "job": "ci-kubernetes-e2e-kubeadm-kinder-latest",
+  "build": "2130409372365361152",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-latest",
+  "started": 1796764184,
+  "created": 1796764150,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kubeadm-kinder-latest",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-api-machinery] CustomResourceDefinition resources [Privileged:ClusterAdmin] Simple CustomResourceDefinition creating/deleting custom resource definition objects works [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] deleting CustomResourceDefinition: context deadline exceeded\n...apimachinery/custom_resource_definition.go:76 @ 12/08/26 21:19:53.132\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kubeadm-kinder-latest.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "task-07-e2e",
+          "status": "FAIL",
+          "message": "exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796765386,
+  "commits": {
+    "kubernetes/kubeadm": "91140353da2fd61c92baaa0d387cadd3e3ffb609",
+    "kubernetes/kubernetes": "19e0a66977e5ce1d9df16fce3199cc2259d106b5"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-latest/2130409372365361152",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-latest/2130409372365361152/build-log.txt",
+  "log": {
+    "bytes": 321514,
+    "md5": "c84c81475e6e6ee123aa7ed3270639cc",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 48083,
+    "gcs": {
+      "generation": "1796765390722891",
+      "md5": "c84c81475e6e6ee123aa7ed3270639cc",
+      "crc32c": "3433076e",
+      "bytes": 321514,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 81521,
+    "md5": "6d83b8c131aff7ccfb951848fc1e18ad",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11557,
+    "gcs": {
+      "generation": "1796765392360696",
+      "md5": "6d83b8c131aff7ccfb951848fc1e18ad",
+      "crc32c": "9937075b",
+      "bytes": 81521,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-09T004441Z",
+  "archived_at": 1796777081.0,
+  "settled": true,
+  "final": false
+}

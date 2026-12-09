@@ -1,0 +1,128 @@
+{
+  "job": "ci-kubernetes-e2e-capz-master-windows",
+  "build": "2130305183765237760",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows",
+  "started": 1796739316,
+  "created": 1796739309,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "capz-windows-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-apps] Job should create pods for an Indexed job with completion indexes and specified hostname [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] ensure job completion in namespace: job-2875: Timed out after...detected after the initial failure. These are visible in the timeline\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-apps] Job should execute all indexes despite some failing when using backoffLimitPerIndex [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] ensure job completion in namespace: job-7309: Timed out after...detected after the initial failure. These are visible in the timeline\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-apps] ReplicaSet should list and delete a collection of ReplicaSets [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] Failed to create pods: failed to wait for pods running: [Time...detected after the initial failure. These are visible in the timeline\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-apps] StatefulSet Basic StatefulSet functionality [StatefulSetBasic] should perform canary updates and phased rolling updates of template modifications [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] Failed waiting for pods to enter running: context deadline ex...detected after the initial failure. These are visible in the timeline\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-apps] StatefulSet Basic StatefulSet functionality [StatefulSetBasic] should perform rolling updates and roll backs of template modifications [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] Failed waiting for pods to enter running: context deadline ex...detected after the initial failure. These are visible in the timeline\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-cli] Kubectl client Update Demo should create and stop a replication controller [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] Timed out after 300 seconds waiting for name=update-demo pods...detected after the initial failure. These are visible in the timeline\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-cli] Kubectl client Update Demo should scale a replication controller [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] Timed out after 300 seconds waiting for name=update-demo pods...detected after the initial failure. These are visible in the timeline\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-network] DNS should provide DNS for ExternalName services [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] Timed out after 900.000s.\nExpected Pod to be in <v1.PodPhase>...detected after the initial failure. These are visible in the timeline\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-network] Networking Granular Checks: Pods should function for intra-pod communication: http [Conformance] [NodeConformance]",
+          "status": "FAIL",
+          "message": "[FAILED] Timed out after 300.000s.\nexpected pod to be running and read...detected after the initial failure. These are visible in the timeline\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-network] Networking Granular Checks: Pods should function for intra-pod communication: udp [Conformance] [NodeConformance]",
+          "status": "FAIL",
+          "message": "[FAILED] Timed out after 300.000s.\nexpected pod to be running and read...detected after the initial failure. These are visible in the timeline\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-network] Services should serve multiport endpoints from pods [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] Timed out after 300.001s.\nexpected pod to be running and read...detected after the initial failure. These are visible in the timeline\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-node] Pods should delete a collection of pods [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] 3 pods not found running.: Timed out after 300.001s.\nExpected...detected after the initial failure. These are visible in the timeline\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] Downward API volume should provide container's cpu request [Conformance] [NodeConformance]",
+          "status": "FAIL",
+          "message": "[FAILED] expected pod \"downwardapi-volume-761e1fac-932c-4937-a2f0-0baa...detected after the initial failure. These are visible in the timeline\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-capz-master-windows.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796749118,
+  "commits": {
+    "kubernetes-sigs/windows-testing": "8fc420ae464573a40bbe8f9baa18b54e88a82611",
+    "kubernetes-sigs/cluster-api-provider-azure": "72ebaf1b4b7c554f48e9431f4016b1db61034d99",
+    "kubernetes-sigs/cloud-provider-azure": "d1f82fc28b8ddec049410efeb4afa91a3e910000"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows/2130305183765237760",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows/2130305183765237760/build-log.txt",
+  "log": {
+    "bytes": 2615346,
+    "md5": "2e6b5462195ec7c0fcab5ff3cb778e0f",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 354448,
+    "gcs": {
+      "generation": "1796749126173964",
+      "md5": "2e6b5462195ec7c0fcab5ff3cb778e0f",
+      "crc32c": "8708fb3d",
+      "bytes": 2615346,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 63411,
+    "md5": "a1a56c31dba0587bd8ec46f05a9479bd",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 10428,
+    "gcs": {
+      "generation": "1796749129051778",
+      "md5": "a1a56c31dba0587bd8ec46f05a9479bd",
+      "crc32c": "474a76d5",
+      "bytes": 63411,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-09T004441Z",
+  "archived_at": 1796777081.0,
+  "settled": true,
+  "final": false
+}

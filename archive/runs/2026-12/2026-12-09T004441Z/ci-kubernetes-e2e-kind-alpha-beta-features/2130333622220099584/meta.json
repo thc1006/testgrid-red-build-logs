@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-alpha-beta-features",
+  "build": "2130333622220099584",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features",
+  "started": 1796746124,
+  "created": 1796746089,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kind-master-alpha-beta-features",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-kind-alpha-beta-features.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] CSI Volumes [Driver: csi-hostpath] [Testpattern: Dynamic PV (block volmode)] volumes should store data",
+          "status": "FAIL",
+          "message": "[FAILED] Failed to create injector pod: Timed out after 300.001s.\nExpe...tes/test/e2e/framework/volume/fixtures.go:641 @ 12/08/26 16:20:21.594\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796747746,
+  "commits": {
+    "kubernetes/kubernetes": "eaef64acb64570986153721cfdac4a390432addc"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2130333622220099584",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2130333622220099584/build-log.txt",
+  "log": {
+    "bytes": 199902,
+    "md5": "e4134124f2bd2f9d073a3bd64f60245e",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 27024,
+    "gcs": {
+      "generation": "1796747769148142",
+      "md5": "e4134124f2bd2f9d073a3bd64f60245e",
+      "crc32c": "2fd1a44e",
+      "bytes": 199902,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 97016,
+    "md5": "b2fe857be2313cde35efb5de40346b5d",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12546,
+    "gcs": {
+      "generation": "1796747772357628",
+      "md5": "b2fe857be2313cde35efb5de40346b5d",
+      "crc32c": "259b6668",
+      "bytes": 97016,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-09T004441Z",
+  "archived_at": 1796777081.0,
+  "settled": true,
+  "final": false
+}
