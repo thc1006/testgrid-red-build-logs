@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-beta-enabled",
+  "build": "2130588051477368832",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled",
+  "started": 1796806779,
+  "created": 1796806750,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kind-master-beta-enabled",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-kind-beta-enabled.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs] [Testpattern: Inline-volume (default fs)] volumes should store data",
+          "status": "FAIL",
+          "message": "[FAILED] Failed to create injector pod: Timed out after 300.000s.\nExpe...tes/test/e2e/framework/volume/fixtures.go:641 @ 12/09/26 09:14:48.777\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796808362,
+  "commits": {
+    "kubernetes/kubernetes": "471bc4539b3d7d4d3d2e550e5048706be691615a"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled/2130588051477368832",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled/2130588051477368832/build-log.txt",
+  "log": {
+    "bytes": 132943,
+    "md5": "ae0a88cb351157b86f30d4bf7f636f74",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 21242,
+    "gcs": {
+      "generation": "1796808380467679",
+      "md5": "ae0a88cb351157b86f30d4bf7f636f74",
+      "crc32c": "e705bfec",
+      "bytes": 132943,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 96958,
+    "md5": "31bb8f1656d50286c2263183bddfdec7",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12555,
+    "gcs": {
+      "generation": "1796808382850616",
+      "md5": "31bb8f1656d50286c2263183bddfdec7",
+      "crc32c": "a2064a4b",
+      "bytes": 96958,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-09T124430Z",
+  "archived_at": 1796820270.0,
+  "settled": true,
+  "final": false
+}

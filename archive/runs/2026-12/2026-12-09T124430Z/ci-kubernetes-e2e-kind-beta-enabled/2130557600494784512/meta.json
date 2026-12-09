@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-beta-enabled",
+  "build": "2130557600494784512",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled",
+  "started": 1796799520,
+  "created": 1796799490,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kind-master-beta-enabled",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-kind-beta-enabled.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-apps] StatefulSet Non-retain StatefulSetPersistentVolumeClaimPolicy should not delete PVCs when there is another controller",
+          "status": "FAIL",
+          "message": "[FAILED] get PersistentVolumeClaim \"datadir-ss-0\" in namespace \"statef.../kubernetes/test/e2e/apps/statefulset.go:1961 @ 12/09/26 07:25:32.015\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796801210,
+  "commits": {
+    "kubernetes/kubernetes": "471bc4539b3d7d4d3d2e550e5048706be691615a"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled/2130557600494784512",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled/2130557600494784512/build-log.txt",
+  "log": {
+    "bytes": 146564,
+    "md5": "59fbd9e5b7295ccb48e5d3c3451fbcf8",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 21522,
+    "gcs": {
+      "generation": "1796801225321818",
+      "md5": "59fbd9e5b7295ccb48e5d3c3451fbcf8",
+      "crc32c": "d2736f42",
+      "bytes": 146564,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 98472,
+    "md5": "7e75285b0345055506a9ad7514157d76",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12976,
+    "gcs": {
+      "generation": "1796801227467507",
+      "md5": "7e75285b0345055506a9ad7514157d76",
+      "crc32c": "c25e9c7b",
+      "bytes": 98472,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-09T124430Z",
+  "archived_at": 1796820270.0,
+  "settled": true,
+  "final": false
+}

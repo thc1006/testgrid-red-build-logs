@@ -1,5 +1,243 @@
 [
   {
+    "time": 1796814580,
+    "job": "ci-node-crio-conformance",
+    "build": "2130620766729801728",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#ci-node-crio-conformance"
+    ],
+    "red_tests": [
+      "E2eNode Suite.[It] [sig-node] MirrorPod (Pod Generation) mirror pod updates mirror pod: update activeDeadlineSeconds [NodeConformance]",
+      "kubetest2.Test",
+      "ci-node-crio-conformance.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-09T124430Z/ci-node-crio-conformance/2130620766729801728",
+    "run": "2026-12-09T124430Z",
+    "files": [
+      "runs/2026-12/2026-12-09T124430Z/ci-node-crio-conformance/2130620766729801728/build-log.txt.gz",
+      "runs/2026-12/2026-12-09T124430Z/ci-node-crio-conformance/2130620766729801728/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 2031497,
+    "settled": false,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2130620766729801728"
+  },
+  {
+    "time": 1796806779,
+    "job": "ci-kubernetes-e2e-kind-beta-enabled",
+    "build": "2130588051477368832",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#kind-master-beta-enabled"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs] [Testpattern: Inline-volume (default fs)] volumes should store data",
+      "ci-kubernetes-e2e-kind-beta-enabled.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-09T124430Z/ci-kubernetes-e2e-kind-beta-enabled/2130588051477368832",
+    "run": "2026-12-09T124430Z",
+    "files": [
+      "runs/2026-12/2026-12-09T124430Z/ci-kubernetes-e2e-kind-beta-enabled/2130588051477368832/build-log.txt.gz",
+      "runs/2026-12/2026-12-09T124430Z/ci-kubernetes-e2e-kind-beta-enabled/2130588051477368832/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 229901,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled/2130588051477368832"
+  },
+  {
+    "time": 1796801388,
+    "job": "ci-kubernetes-integration-arm64-master",
+    "build": "2130565400763568128",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-arm64-master"
+    ],
+    "red_tests": [
+      "[sig-scheduling] k8s.io/kubernetes/test/integration/scheduler.batch",
+      "ci-kubernetes-integration-arm64-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-09T124430Z/ci-kubernetes-integration-arm64-master/2130565400763568128",
+    "run": "2026-12-09T124430Z",
+    "files": [
+      "runs/2026-12/2026-12-09T124430Z/ci-kubernetes-integration-arm64-master/2130565400763568128/build-log.txt.gz",
+      "runs/2026-12/2026-12-09T124430Z/ci-kubernetes-integration-arm64-master/2130565400763568128/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 313552,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2130565400763568128"
+  },
+  {
+    "time": 1796800029,
+    "job": "ci-node-crio-conformance",
+    "build": "2130559360475074560",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#ci-node-crio-conformance"
+    ],
+    "red_tests": [
+      "E2eNode Suite.[It] [sig-node] MirrorPod (Pod Generation) mirror pod updates mirror pod: update container image [NodeConformance]",
+      "kubetest2.Test",
+      "ci-node-crio-conformance.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-09T124430Z/ci-node-crio-conformance/2130559360475074560",
+    "run": "2026-12-09T124430Z",
+    "files": [
+      "runs/2026-12/2026-12-09T124430Z/ci-node-crio-conformance/2130559360475074560/build-log.txt.gz",
+      "runs/2026-12/2026-12-09T124430Z/ci-node-crio-conformance/2130559360475074560/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 2034523,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "asset": {
+      "url": "https://github.com/thc1006/testgrid-red-build-logs/releases/download/node-logs-2026-12/ci-node-crio-conformance_2130559360475074560.tar.xz"
+    },
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2130559360475074560"
+  },
+  {
+    "time": 1796799520,
+    "job": "ci-kubernetes-e2e-kind-beta-enabled",
+    "build": "2130557600494784512",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#kind-master-beta-enabled"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-apps] StatefulSet Non-retain StatefulSetPersistentVolumeClaimPolicy should not delete PVCs when there is another controller",
+      "ci-kubernetes-e2e-kind-beta-enabled.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-09T124430Z/ci-kubernetes-e2e-kind-beta-enabled/2130557600494784512",
+    "run": "2026-12-09T124430Z",
+    "files": [
+      "runs/2026-12/2026-12-09T124430Z/ci-kubernetes-e2e-kind-beta-enabled/2130557600494784512/build-log.txt.gz",
+      "runs/2026-12/2026-12-09T124430Z/ci-kubernetes-e2e-kind-beta-enabled/2130557600494784512/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 245036,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled/2130557600494784512"
+  },
+  {
+    "time": 1796783189,
+    "job": "ci-kubernetes-integration-arm64-master",
+    "build": "2130488897870761984",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-arm64-master"
+    ],
+    "red_tests": [
+      "[sig-api-machinery] k8s.io/kubernetes/test/integration.examples",
+      "ci-kubernetes-integration-arm64-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-09T124430Z/ci-kubernetes-integration-arm64-master/2130488897870761984",
+    "run": "2026-12-09T124430Z",
+    "files": [
+      "runs/2026-12/2026-12-09T124430Z/ci-kubernetes-integration-arm64-master/2130488897870761984/build-log.txt.gz",
+      "runs/2026-12/2026-12-09T124430Z/ci-kubernetes-integration-arm64-master/2130488897870761984/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 675286,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2130488897870761984"
+  },
+  {
+    "time": 1796776930,
+    "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+    "build": "2130462974383493120",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-ubuntu-master-containerd"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-network] Networking Granular Checks: Services should update endpoints: http",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-09T124430Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2130462974383493120",
+    "run": "2026-12-09T124430Z",
+    "files": [
+      "runs/2026-12/2026-12-09T124430Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2130462974383493120/build-log.txt.gz",
+      "runs/2026-12/2026-12-09T124430Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2130462974383493120/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 227139,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2130462974383493120"
+  },
+  {
+    "time": 1796775964,
+    "job": "ci-kubernetes-integration-arm64-master",
+    "build": "2130458764237606912",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-arm64-master"
+    ],
+    "red_tests": [
+      "[sig-api-machinery] k8s.io/kubernetes/test/integration.examples",
+      "ci-kubernetes-integration-arm64-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-09T124430Z/ci-kubernetes-integration-arm64-master/2130458764237606912",
+    "run": "2026-12-09T124430Z",
+    "files": [
+      "runs/2026-12/2026-12-09T124430Z/ci-kubernetes-integration-arm64-master/2130458764237606912/build-log.txt.gz",
+      "runs/2026-12/2026-12-09T124430Z/ci-kubernetes-integration-arm64-master/2130458764237606912/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 674280,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2130458764237606912"
+  },
+  {
     "time": 1796774939,
     "job": "ci-kubernetes-e2e-kind-alpha-beta-features",
     "build": "2130454418259185664",
@@ -20,7 +258,7 @@
     ],
     "remote": [],
     "bytes": 251821,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,
@@ -910,7 +1148,7 @@
     "remote": [],
     "bytes": 81338,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -939,7 +1177,7 @@
     "remote": [],
     "bytes": 253258,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -968,7 +1206,7 @@
     "remote": [],
     "bytes": 81364,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -997,7 +1235,7 @@
     "remote": [],
     "bytes": 254308,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1026,7 +1264,7 @@
     "remote": [],
     "bytes": 125700,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1055,7 +1293,7 @@
     "remote": [],
     "bytes": 1220094,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1085,7 +1323,7 @@
     "remote": [],
     "bytes": 2046793,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1117,7 +1355,7 @@
     "remote": [],
     "bytes": 348322,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1146,7 +1384,7 @@
     "remote": [],
     "bytes": 318250,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,

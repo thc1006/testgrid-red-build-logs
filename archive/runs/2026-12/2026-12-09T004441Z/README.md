@@ -11,7 +11,7 @@ TestGrid's config: test-infra ae41cf9e3c4c of 2026-12-08T21:07:21Z, uploaded 202
 
 | Time | Tab | Build | Red tests | Files |
 |---|---|---|---|---|
-| 00:08 | informing#kind-master-alpha-beta-features | [ci-kubernetes-e2e-kind-alpha-beta-features 2130454418259185664](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2130454418259185664) | Kubernetes e2e suite.\[It\] \[sig-storage\] PersistentVolumes NFS with Single PV - PVC pairs c (+1) | [build-log.txt.gz](../../../runs/2026-12/2026-12-09T004441Z/ci-kubernetes-e2e-kind-alpha-beta-features/2130454418259185664/build-log.txt.gz) [podinfo.json.gz](../../../runs/2026-12/2026-12-09T004441Z/ci-kubernetes-e2e-kind-alpha-beta-features/2130454418259185664/podinfo.json.gz) (provisional) |
+| 00:08 | informing#kind-master-alpha-beta-features | [ci-kubernetes-e2e-kind-alpha-beta-features 2130454418259185664](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2130454418259185664) | Kubernetes e2e suite.\[It\] \[sig-storage\] PersistentVolumes NFS with Single PV - PVC pairs c (+1) | [build-log.txt.gz](../../../runs/2026-12/2026-12-09T004441Z/ci-kubernetes-e2e-kind-alpha-beta-features/2130454418259185664/build-log.txt.gz) [podinfo.json.gz](../../../runs/2026-12/2026-12-09T004441Z/ci-kubernetes-e2e-kind-alpha-beta-features/2130454418259185664/podinfo.json.gz) |
 
 ### 2026-12-08
 

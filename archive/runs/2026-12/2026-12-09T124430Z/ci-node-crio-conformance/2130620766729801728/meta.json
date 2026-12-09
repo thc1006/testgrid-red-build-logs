@@ -1,0 +1,72 @@
+{
+  "job": "ci-node-crio-conformance",
+  "build": "2130620766729801728",
+  "query": "kubernetes-ci-logs/logs/ci-node-crio-conformance",
+  "started": 1796814580,
+  "created": 1796814550,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "ci-node-crio-conformance",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "E2eNode Suite.[It] [sig-node] MirrorPod (Pod Generation) mirror pod updates mirror pod: update activeDeadlineSeconds [NodeConformance]",
+          "status": "FAIL",
+          "message": "[FAILED] Timed out after 120.000s.\nExpected success, but got an error:...bernetes/test/e2e_node/mirror_pod_test.go:383 @ 12/09/26 11:40:11.806\n"
+        },
+        {
+          "test": "ci-node-crio-conformance.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest2.Test",
+          "status": "FAIL",
+          "message": "exit status 255"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796816596,
+  "commits": {
+    "kubernetes/test-infra": "0c65cfa658418cee3aaad352c9f6c7461ac8181a",
+    "kubernetes/kubernetes": "471bc4539b3d7d4d3d2e550e5048706be691615a"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2130620766729801728",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-node-crio-conformance/2130620766729801728/build-log.txt",
+  "log": {
+    "bytes": 1931701,
+    "md5": "ccce0ea865a575116e52d075f9ce6e1e",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 243783,
+    "gcs": {
+      "generation": "1796816598307505",
+      "md5": "ccce0ea865a575116e52d075f9ce6e1e",
+      "crc32c": "a787163e",
+      "bytes": 1931701,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 99796,
+    "md5": "c373c1ef62aa8d271253ffae485210ce",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12699,
+    "gcs": {
+      "generation": "1796816624764494",
+      "md5": "c373c1ef62aa8d271253ffae485210ce",
+      "crc32c": "5fa7822c",
+      "bytes": 99796,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": true,
+  "archived_by_run": "2026-12-09T124430Z",
+  "archived_at": 1796820270.0,
+  "settled": false,
+  "final": false
+}

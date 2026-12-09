@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "build": "2130462974383493120",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "started": 1796776930,
+  "created": 1796776929,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-ubuntu-master-containerd",
+      "tab_status": "PASSING",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-network] Networking Granular Checks: Services should update endpoints: http",
+          "status": "FAIL",
+          "message": "[FAILED] failed dialing endpoint (recovery), received unexpected respo...o/kubernetes/test/e2e/network/networking.go:337 @ 12/09/26 00:51:56.3\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796779214,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.48+bc4ed6386a697e",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2130462974383493120",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2130462974383493120/build-log.txt",
+  "log": {
+    "bytes": 139389,
+    "md5": "5cbb4a8b5f5bec58226037f7c2470513",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 22901,
+    "gcs": {
+      "generation": "1796779228065425",
+      "md5": "5cbb4a8b5f5bec58226037f7c2470513",
+      "crc32c": "5f99e93f",
+      "bytes": 139389,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 87750,
+    "md5": "65ddd91749ad8877e2f51521e1376b6e",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11871,
+    "gcs": {
+      "generation": "1796779230347923",
+      "md5": "65ddd91749ad8877e2f51521e1376b6e",
+      "crc32c": "d00b1aaa",
+      "bytes": 87750,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-09T124430Z",
+  "archived_at": 1796820270.0,
+  "settled": true,
+  "final": false
+}
