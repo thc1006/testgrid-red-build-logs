@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-integration-arm64-master",
+  "build": "2130960659821629440",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master",
+  "started": 1796895623,
+  "created": 1796895587,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "integration-arm64-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "[sig-scheduling] k8s.io/kubernetes/test/integration/scheduler/preemption.podgroup",
+          "status": "FAIL",
+          "message": "Failed\n=== RUN   TestPodGroupPreemptionRespectsWaitingPod/preemptor_wi...aitingPod\n--- FAIL: TestPodGroupPreemptionRespectsWaitingPod (20.53s)\n"
+        },
+        {
+          "test": "ci-kubernetes-integration-arm64-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796898080,
+  "commits": {
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2130960659821629440",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2130960659821629440/build-log.txt",
+  "log": {
+    "bytes": 226753,
+    "md5": "65e39515cf50a8e31aea2794c41e883e",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 19784,
+    "gcs": {
+      "generation": "1796898086507161",
+      "md5": "65e39515cf50a8e31aea2794c41e883e",
+      "crc32c": "ee693223",
+      "bytes": 226753,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 95618,
+    "md5": "2a19b71a5e5c6af09516293bdc143251",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12316,
+    "gcs": {
+      "generation": "1796898088600439",
+      "md5": "2a19b71a5e5c6af09516293bdc143251",
+      "crc32c": "a5749308",
+      "bytes": 95618,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-10T124615Z",
+  "archived_at": 1796906775.0,
+  "settled": true,
+  "final": false
+}

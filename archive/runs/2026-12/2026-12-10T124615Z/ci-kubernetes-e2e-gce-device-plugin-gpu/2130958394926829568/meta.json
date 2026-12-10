@@ -1,0 +1,67 @@
+{
+  "job": "ci-kubernetes-e2e-gce-device-plugin-gpu",
+  "build": "2130958394926829568",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-device-plugin-gpu",
+  "started": 1796895077,
+  "created": 1796895047,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-device-plugin-gpu-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-gce-device-plugin-gpu.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest2.Up",
+          "status": "FAIL",
+          "message": "error encountered during /home/prow/go/src/k8s.io/kubernetes/cluster/kube-up.sh: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796895434,
+  "commits": {
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-device-plugin-gpu/2130958394926829568",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-device-plugin-gpu/2130958394926829568/build-log.txt",
+  "log": {
+    "bytes": 28137,
+    "md5": "bc5de8f9462b34b685579b4de2534b6d",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 6385,
+    "gcs": {
+      "generation": "1796895434877371",
+      "md5": "bc5de8f9462b34b685579b4de2534b6d",
+      "crc32c": "c8318a2e",
+      "bytes": 28137,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 98585,
+    "md5": "335cd042d4d86d6d27e0200287d05e90",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12521,
+    "gcs": {
+      "generation": "1796895436623765",
+      "md5": "335cd042d4d86d6d27e0200287d05e90",
+      "crc32c": "ddab3f45",
+      "bytes": 98585,
+      "encoding": "identity"
+    }
+  },
+  "artifacts": [],
+  "node_e2e": false,
+  "archived_by_run": "2026-12-10T124615Z",
+  "archived_at": 1796906775.0,
+  "settled": true,
+  "final": false
+}

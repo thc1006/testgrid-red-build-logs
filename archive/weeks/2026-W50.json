@@ -1,5 +1,214 @@
 [
   {
+    "time": 1796901377,
+    "job": "ci-node-crio-conformance",
+    "build": "2130984818928783360",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#ci-node-crio-conformance"
+    ],
+    "red_tests": [
+      "kubetest2.Test",
+      "ci-node-crio-conformance.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-10T124615Z/ci-node-crio-conformance/2130984818928783360",
+    "run": "2026-12-10T124615Z",
+    "files": [
+      "runs/2026-12/2026-12-10T124615Z/ci-node-crio-conformance/2130984818928783360/build-log.txt.gz",
+      "runs/2026-12/2026-12-10T124615Z/ci-node-crio-conformance/2130984818928783360/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 117045,
+    "settled": false,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2130984818928783360"
+  },
+  {
+    "time": 1796895623,
+    "job": "ci-kubernetes-integration-arm64-master",
+    "build": "2130960659821629440",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-arm64-master"
+    ],
+    "red_tests": [
+      "[sig-scheduling] k8s.io/kubernetes/test/integration/scheduler/preemption.podgroup",
+      "ci-kubernetes-integration-arm64-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-10T124615Z/ci-kubernetes-integration-arm64-master/2130960659821629440",
+    "run": "2026-12-10T124615Z",
+    "files": [
+      "runs/2026-12/2026-12-10T124615Z/ci-kubernetes-integration-arm64-master/2130960659821629440/build-log.txt.gz",
+      "runs/2026-12/2026-12-10T124615Z/ci-kubernetes-integration-arm64-master/2130960659821629440/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 322371,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2130960659821629440"
+  },
+  {
+    "time": 1796895077,
+    "job": "ci-kubernetes-e2e-gce-device-plugin-gpu",
+    "build": "2130958394926829568",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-device-plugin-gpu-master"
+    ],
+    "red_tests": [
+      "kubetest2.Up",
+      "ci-kubernetes-e2e-gce-device-plugin-gpu.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-10T124615Z/ci-kubernetes-e2e-gce-device-plugin-gpu/2130958394926829568",
+    "run": "2026-12-10T124615Z",
+    "files": [
+      "runs/2026-12/2026-12-10T124615Z/ci-kubernetes-e2e-gce-device-plugin-gpu/2130958394926829568/build-log.txt.gz",
+      "runs/2026-12/2026-12-10T124615Z/ci-kubernetes-e2e-gce-device-plugin-gpu/2130958394926829568/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 126722,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-device-plugin-gpu/2130958394926829568"
+  },
+  {
+    "time": 1796889527,
+    "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+    "build": "2130935241567637504",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-ubuntu-master-containerd"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-network] Networking Granular Checks: Services should update endpoints: http",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-10T124615Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2130935241567637504",
+    "run": "2026-12-10T124615Z",
+    "files": [
+      "runs/2026-12/2026-12-10T124615Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2130935241567637504/build-log.txt.gz",
+      "runs/2026-12/2026-12-10T124615Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2130935241567637504/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 230459,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2130935241567637504"
+  },
+  {
+    "time": 1796883161,
+    "job": "ci-node-crio-conformance",
+    "build": "2130908414467903488",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#ci-node-crio-conformance"
+    ],
+    "red_tests": [
+      "E2eNode Suite.[It] [sig-node] MirrorPod (Pod Generation) mirror pod updates mirror pod: update activeDeadlineSeconds [NodeConformance]",
+      "kubetest2.Test",
+      "ci-node-crio-conformance.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-10T124615Z/ci-node-crio-conformance/2130908414467903488",
+    "run": "2026-12-10T124615Z",
+    "files": [
+      "runs/2026-12/2026-12-10T124615Z/ci-node-crio-conformance/2130908414467903488/build-log.txt.gz",
+      "runs/2026-12/2026-12-10T124615Z/ci-node-crio-conformance/2130908414467903488/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 2034595,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "asset": {
+      "url": "https://github.com/thc1006/testgrid-red-build-logs/releases/download/node-logs-2026-12/ci-node-crio-conformance_2130908414467903488.tar.xz"
+    },
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2130908414467903488"
+  },
+  {
+    "time": 1796880017,
+    "job": "ci-kubernetes-e2e-capz-master-windows",
+    "build": "2130895327631249408",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#capz-windows-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-auth] [FeatureGate:ClusterTrustBundle] [FeatureGate:ClusterTrustBundleProjection] should be capable to mount multiple trust bundles by signer+labels can combine all signer CTBs with an empty label selector [MinimumKubeletVersion:1.37] [Conformance]",
+      "ci-kubernetes-e2e-capz-master-windows.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-10T124615Z/ci-kubernetes-e2e-capz-master-windows/2130895327631249408",
+    "run": "2026-12-10T124615Z",
+    "files": [
+      "runs/2026-12/2026-12-10T124615Z/ci-kubernetes-e2e-capz-master-windows/2130895327631249408/build-log.txt.gz",
+      "runs/2026-12/2026-12-10T124615Z/ci-kubernetes-e2e-capz-master-windows/2130895327631249408/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 343344,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows/2130895327631249408"
+  },
+  {
+    "time": 1796864259,
+    "job": "ci-kubernetes-e2e-gce-cos-alphafeatures-master",
+    "build": "2130829141300219904",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-cos-alphafeatures-master"
+    ],
+    "red_tests": [
+      "kubetest.TearDown",
+      "kubetest.Timeout",
+      "ci-kubernetes-e2e-gce-cos-alphafeatures-master.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-10T124615Z/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2130829141300219904",
+    "run": "2026-12-10T124615Z",
+    "files": [
+      "runs/2026-12/2026-12-10T124615Z/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2130829141300219904/build-log.txt.gz",
+      "runs/2026-12/2026-12-10T124615Z/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2130829141300219904/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 137143,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2130829141300219904"
+  },
+  {
     "time": 1796845017,
     "job": "ci-kubernetes-integration-arm64-master",
     "build": "2130748399337607168",
@@ -746,7 +955,7 @@
     "remote": [],
     "bytes": 269751,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -776,7 +985,7 @@
     "remote": [],
     "bytes": 236942,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -815,7 +1024,7 @@
     "remote": [],
     "bytes": 616914,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -846,7 +1055,7 @@
     "remote": [],
     "bytes": 217860,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
