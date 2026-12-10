@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind",
+  "build": "2130694502296326144",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind",
+  "started": 1796832160,
+  "created": 1796832130,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS with Single PV - PVC pairs create a PV and a pre-bound PVC: test phase transition timestamp multiple updates",
+          "status": "FAIL",
+          "message": "[FAILED] pod \"pvc-tester-c4kj4\" did not exit with Success: pod \"pvc-te...tes/test/e2e/storage/persistent_volumes.go:63 @ 12/09/26 16:14:23.508\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796833768,
+  "commits": {
+    "kubernetes/kubernetes": "471bc4539b3d7d4d3d2e550e5048706be691615a"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2130694502296326144",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2130694502296326144/build-log.txt",
+  "log": {
+    "bytes": 133636,
+    "md5": "68910d5fb7a2749b613691fa6acb0c99",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 21737,
+    "gcs": {
+      "generation": "1796833785482282",
+      "md5": "68910d5fb7a2749b613691fa6acb0c99",
+      "crc32c": "6222e04e",
+      "bytes": 133636,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 96414,
+    "md5": "9b6c70475be6be214024abb284f53dc0",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12420,
+    "gcs": {
+      "generation": "1796833788632525",
+      "md5": "9b6c70475be6be214024abb284f53dc0",
+      "crc32c": "8e97fa1a",
+      "bytes": 96414,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-10T004438Z",
+  "archived_at": 1796863478.0,
+  "settled": true,
+  "final": false
+}
