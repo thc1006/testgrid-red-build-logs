@@ -1,0 +1,72 @@
+{
+  "job": "ci-kubernetes-e2e-gce-cos-slow-master",
+  "build": "2131229685877575680",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-slow-master",
+  "started": 1796959761,
+  "created": 1796959728,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "gce-cos-slow-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-network] LoadBalancers ExternalTrafficPolicy: Local [Feature:LoadBalancer] should only target nodes with endpoints [Slow]",
+          "status": "FAIL",
+          "message": "[FAILED] Could not reach HTTP service through 34.63.221.162:8081 after...ernetes/test/e2e/framework/service/util.go:49 @ 12/11/26 03:40:43.076\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gce-cos-slow-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.focus=\\[Slow\\] --ginkgo.ski...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796962865,
+  "commits": {
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "job_version": "v1.39.0-alpha.0.55+b63bb470f728d1",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-slow-master/2131229685877575680",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-slow-master/2131229685877575680/build-log.txt",
+  "log": {
+    "bytes": 137661,
+    "md5": "0cc5ff277ec4c1505000583ae6e601b9",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 22976,
+    "gcs": {
+      "generation": "1796962872361207",
+      "md5": "0cc5ff277ec4c1505000583ae6e601b9",
+      "crc32c": "0763cc7c",
+      "bytes": 137661,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 97023,
+    "md5": "d75c1696089c616eafbb96bae2aba08f",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12330,
+    "gcs": {
+      "generation": "1796962874944769",
+      "md5": "d75c1696089c616eafbb96bae2aba08f",
+      "crc32c": "e7729a72",
+      "bytes": 97023,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-11T124434Z",
+  "archived_at": 1796993074.0,
+  "settled": true,
+  "final": false
+}

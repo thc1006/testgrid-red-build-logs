@@ -1,0 +1,72 @@
+{
+  "job": "ci-kubernetes-e2e-gce-cos-default-master",
+  "build": "2131177590998700032",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master",
+  "started": 1796947336,
+  "created": 1796947307,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-default-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-gce-cos-default-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-api-machinery] ResourceQuota should create a ResourceQuota and capture the life of a pod. [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] Timed out after 300.001s.\nExpected:\n    <*v1.ResourceQuota | ...s/test/e2e/apimachinery/resource_quota.go:282 @ 12/11/26 00:27:45.784\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796950022,
+  "commits": {
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "job_version": "v1.39.0-alpha.0.55+b63bb470f728d1",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2131177590998700032",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2131177590998700032/build-log.txt",
+  "log": {
+    "bytes": 146849,
+    "md5": "af5bfd8f81e0d52879b011baefc0b1e0",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 23965,
+    "gcs": {
+      "generation": "1796950040924365",
+      "md5": "af5bfd8f81e0d52879b011baefc0b1e0",
+      "crc32c": "cca7456a",
+      "bytes": 146849,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 97133,
+    "md5": "7ec41c79442f83f8fa34be0958782295",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12391,
+    "gcs": {
+      "generation": "1796950042525319",
+      "md5": "7ec41c79442f83f8fa34be0958782295",
+      "crc32c": "d1d11fe4",
+      "bytes": 97133,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-11T124434Z",
+  "archived_at": 1796993074.0,
+  "settled": true,
+  "final": false
+}
