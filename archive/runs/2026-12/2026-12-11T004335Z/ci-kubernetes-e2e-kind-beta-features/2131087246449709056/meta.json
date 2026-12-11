@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-beta-features",
+  "build": "2131087246449709056",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features",
+  "started": 1796925800,
+  "created": 1796925767,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master-beta-features",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-kind-beta-features.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-api-machinery] ResourceQuota [FeatureGate:VolumeAttributesClass] should verify ResourceQuota's volume attributes class scope (quota set to pvc count: 1) against a pvc with different volume attributes class.",
+          "status": "FAIL",
+          "message": "[FAILED] persistentvolumeclaims \"test-claim\" is forbidden: exceeded qu.../test/e2e/apimachinery/resource_quota.go:1387 @ 12/10/26 18:21:03.565\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1796927451,
+  "commits": {
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2131087246449709056",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2131087246449709056/build-log.txt",
+  "log": {
+    "bytes": 132080,
+    "md5": "e640de3ad0f24ea3a5f57b8b4f38ff83",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 20763,
+    "gcs": {
+      "generation": "1796927470139109",
+      "md5": "e640de3ad0f24ea3a5f57b8b4f38ff83",
+      "crc32c": "70e0924d",
+      "bytes": 132080,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 98717,
+    "md5": "4ed3d25e54e9d3fcfd492785f77c80c2",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12702,
+    "gcs": {
+      "generation": "1796927472773737",
+      "md5": "4ed3d25e54e9d3fcfd492785f77c80c2",
+      "crc32c": "e8828137",
+      "bytes": 98717,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-11T004335Z",
+  "archived_at": 1796949815.0,
+  "settled": true,
+  "final": false
+}
