@@ -1,0 +1,72 @@
+{
+  "job": "ci-kubernetes-e2e-gce-cos-alphafeatures-master",
+  "build": "2131411887064092672",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-alphafeatures-master",
+  "started": 1797003204,
+  "created": 1797003168,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-alphafeatures-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-gce-cos-alphafeatures-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.TearDown",
+          "status": "FAIL",
+          "message": "error during ./hack/e2e-internal/e2e-down.sh (interrupted): signal: interrupt"
+        },
+        {
+          "test": "kubetest.Timeout",
+          "status": "FAIL",
+          "message": "kubetest --timeout triggered"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797010583,
+  "commits": {
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "job_version": "v1.39.0-alpha.0.55+b63bb470f728d1",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2131411887064092672",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2131411887064092672/build-log.txt",
+  "log": {
+    "bytes": 60493,
+    "md5": "ec4bb818c926e6e48cb1233b06535eba",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 12086,
+    "gcs": {
+      "generation": "1797010586273429",
+      "md5": "ec4bb818c926e6e48cb1233b06535eba",
+      "crc32c": "df022808",
+      "bytes": 60493,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 71643,
+    "md5": "616c48c8fa645b90c3a1e554efb85ded",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 10725,
+    "gcs": {
+      "generation": "1797010589116659",
+      "md5": "616c48c8fa645b90c3a1e554efb85ded",
+      "crc32c": "a906ebc6",
+      "bytes": 71643,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-12T004802Z",
+  "archived_at": 1797036482.0,
+  "settled": true,
+  "final": false
+}

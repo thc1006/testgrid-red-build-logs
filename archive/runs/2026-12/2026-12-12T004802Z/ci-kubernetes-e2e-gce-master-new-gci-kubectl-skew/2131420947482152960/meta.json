@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-gce-master-new-gci-kubectl-skew",
+  "build": "2131420947482152960",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-master-new-gci-kubectl-skew",
+  "started": 1797005329,
+  "created": 1797005328,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "skew-cluster-latest-kubectl-stable2-gce",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-gce-master-new-gci-kubectl-skew.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Up",
+          "status": "FAIL",
+          "message": "error during ./hack/e2e-internal/e2e-up.sh: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797005838,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.55+b63bb470f728d1",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-master-new-gci-kubectl-skew/2131420947482152960",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-master-new-gci-kubectl-skew/2131420947482152960/build-log.txt",
+  "log": {
+    "bytes": 40591,
+    "md5": "db741a6c7207c6d690162fd38407d363",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 9057,
+    "gcs": {
+      "generation": "1797005839207964",
+      "md5": "db741a6c7207c6d690162fd38407d363",
+      "crc32c": "f33c7f1f",
+      "bytes": 40591,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 87145,
+    "md5": "4b79cbe354011d742c611dd569ce91cc",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11736,
+    "gcs": {
+      "generation": "1797005841708412",
+      "md5": "4b79cbe354011d742c611dd569ce91cc",
+      "crc32c": "52452b85",
+      "bytes": 87145,
+      "encoding": "identity"
+    }
+  },
+  "artifacts": [],
+  "node_e2e": false,
+  "archived_by_run": "2026-12-12T004802Z",
+  "archived_at": 1797036482.0,
+  "settled": true,
+  "final": false
+}

@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-beta-features",
+  "build": "2131421956073852928",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features",
+  "started": 1797005877,
+  "created": 1797005568,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master-beta-features",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS with Single PV - PVC pairs create a PVC and a pre-bound PV: test write access",
+          "status": "FAIL",
+          "message": "[FAILED] pod \"pvc-tester-ddsnw\" did not exit with Success: pod \"pvc-te...tes/test/e2e/storage/persistent_volumes.go:63 @ 12/11/26 16:43:09.307\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-beta-features.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797007477,
+  "commits": {
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2131421956073852928",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2131421956073852928/build-log.txt",
+  "log": {
+    "bytes": 118862,
+    "md5": "2f55db2aecd3460559bae2ceb9c95844",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 19688,
+    "gcs": {
+      "generation": "1797007493250603",
+      "md5": "2f55db2aecd3460559bae2ceb9c95844",
+      "crc32c": "e5db607a",
+      "bytes": 118862,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 101342,
+    "md5": "dc5f93fe551e6996f0a2d82ada7ec2c3",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 13325,
+    "gcs": {
+      "generation": "1797007496726969",
+      "md5": "dc5f93fe551e6996f0a2d82ada7ec2c3",
+      "crc32c": "77693bf4",
+      "bytes": 101342,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-12T004802Z",
+  "archived_at": 1797036482.0,
+  "settled": true,
+  "final": false
+}
