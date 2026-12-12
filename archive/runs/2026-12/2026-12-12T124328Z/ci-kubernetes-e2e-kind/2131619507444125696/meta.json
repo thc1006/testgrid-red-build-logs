@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind",
+  "build": "2131619507444125696",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind",
+  "started": 1797052699,
+  "created": 1797052668,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs3] [Testpattern: Inline-volume (default fs)] volumes should allow exec of files on the volume",
+          "status": "FAIL",
+          "message": "[FAILED] expected pod \"exec-volume-test-inlinevolume-ssld\" success: Ti...s/test/e2e/framework/pod/output/output.go:263 @ 12/12/26 05:29:38.934\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797054342,
+  "commits": {
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2131619507444125696",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2131619507444125696/build-log.txt",
+  "log": {
+    "bytes": 148994,
+    "md5": "19e1d4c90f5f10e7be6298a653b3e84d",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 23577,
+    "gcs": {
+      "generation": "1797054357025660",
+      "md5": "19e1d4c90f5f10e7be6298a653b3e84d",
+      "crc32c": "efbc8b3a",
+      "bytes": 148994,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 105171,
+    "md5": "7762c8c2c006aa82a0e8b1e1e275ac97",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12954,
+    "gcs": {
+      "generation": "1797054361339651",
+      "md5": "7762c8c2c006aa82a0e8b1e1e275ac97",
+      "crc32c": "72e45327",
+      "bytes": 105171,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-12T124328Z",
+  "archived_at": 1797079408.0,
+  "settled": true,
+  "final": false
+}
