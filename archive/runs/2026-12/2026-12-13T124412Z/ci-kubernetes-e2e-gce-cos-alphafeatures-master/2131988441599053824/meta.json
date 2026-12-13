@@ -1,0 +1,77 @@
+{
+  "job": "ci-kubernetes-e2e-gce-cos-alphafeatures-master",
+  "build": "2131988441599053824",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-alphafeatures-master",
+  "started": 1797140661,
+  "created": 1797140629,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-alphafeatures-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-node] Pod InPlace Resize Container guaranteed qos - 1 container with resize policy [Feature:InPlacePodVerticalScaling] no restart + resize initContainers resizing cpu & mem in the same direction",
+          "status": "FAIL",
+          "message": "[INTERRUPTED] Interrupted by User\nIn [It] at: k8s.io/kubernetes/test/e...netes/test/e2e/common/node/pod_resize.go:1421 @ 12/13/26 07:44:36.054\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gce-cos-alphafeatures-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.focus=\\[Feature:(AdmissionW...r=/logs/artifacts --disable-log-dump=true (interrupted): exit status 1"
+        },
+        {
+          "test": "kubetest.Timeout",
+          "status": "FAIL",
+          "message": "kubetest --timeout triggered"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797148399,
+  "commits": {
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "job_version": "v1.39.0-alpha.0.55+b63bb470f728d1",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2131988441599053824",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2131988441599053824/build-log.txt",
+  "log": {
+    "bytes": 165579,
+    "md5": "902e80608c65dc756f0c5664b6a7b463",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 26033,
+    "gcs": {
+      "generation": "1797148401254577",
+      "md5": "902e80608c65dc756f0c5664b6a7b463",
+      "crc32c": "0a90f0e4",
+      "bytes": 165579,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 72727,
+    "md5": "99adf7e37efff2481d00d2fc232cc874",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 10893,
+    "gcs": {
+      "generation": "1797148403399781",
+      "md5": "99adf7e37efff2481d00d2fc232cc874",
+      "crc32c": "85d95029",
+      "bytes": 72727,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-13T124412Z",
+  "archived_at": 1797165852.0,
+  "settled": true,
+  "final": false
+}

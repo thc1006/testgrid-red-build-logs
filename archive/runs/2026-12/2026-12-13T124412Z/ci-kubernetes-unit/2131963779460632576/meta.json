@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-unit",
+  "build": "2131963779460632576",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-unit",
+  "started": 1797134781,
+  "created": 1797134749,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "ci-kubernetes-unit",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "[sig-scheduling] k8s.io/kubernetes/pkg/scheduler/framework.preemption",
+          "status": "FAIL",
+          "message": "Failed\n=== RUN   TestPreemptionExecutionDurationMetric/pod_preemptor,_...urationMetric\n--- FAIL: TestPreemptionExecutionDurationMetric (0.50s)\n"
+        },
+        {
+          "test": "ci-kubernetes-unit.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797136266,
+  "commits": {
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-unit/2131963779460632576",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-unit/2131963779460632576/build-log.txt",
+  "log": {
+    "bytes": 241258,
+    "md5": "865a781d305a6322c129d07145157bfd",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 34050,
+    "gcs": {
+      "generation": "1797136266431580",
+      "md5": "865a781d305a6322c129d07145157bfd",
+      "crc32c": "a931feb6",
+      "bytes": 241258,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 95776,
+    "md5": "ff6426b73f827bb6e593025171a2fc6e",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11926,
+    "gcs": {
+      "generation": "1797136268528535",
+      "md5": "ff6426b73f827bb6e593025171a2fc6e",
+      "crc32c": "6dbae2e3",
+      "bytes": 95776,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-13T124412Z",
+  "archived_at": 1797165852.0,
+  "settled": true,
+  "final": false
+}
