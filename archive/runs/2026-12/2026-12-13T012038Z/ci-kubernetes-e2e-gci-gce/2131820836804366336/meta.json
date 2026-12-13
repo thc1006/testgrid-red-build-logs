@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-gci-gce",
+  "build": "2131820836804366336",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce",
+  "started": 1797100670,
+  "created": 1797100669,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-master-default",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-api-machinery] Garbage collector should support orphan deletion of custom resources",
+          "status": "FAIL",
+          "message": "[FAILED] Told to stop trying after 0.007s.\nUnexpected final error whil...st/e2e/apimachinery/garbage_collector.go:1116 @ 12/12/26 19:00:06.387\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gci-gce.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797102889,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.55+b63bb470f728d1",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2131820836804366336",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2131820836804366336/build-log.txt",
+  "log": {
+    "bytes": 127280,
+    "md5": "7147fbf6396ed0d9f91ccb3632ff1b5f",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 21446,
+    "gcs": {
+      "generation": "1797102904200556",
+      "md5": "7147fbf6396ed0d9f91ccb3632ff1b5f",
+      "crc32c": "984a5d2f",
+      "bytes": 127280,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 91408,
+    "md5": "9bc9c5604a3feb37674c7720eaeb4da5",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12067,
+    "gcs": {
+      "generation": "1797102906340646",
+      "md5": "9bc9c5604a3feb37674c7720eaeb4da5",
+      "crc32c": "5f82b6b8",
+      "bytes": 91408,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-13T012038Z",
+  "archived_at": 1797124838.0,
+  "settled": true,
+  "final": false
+}

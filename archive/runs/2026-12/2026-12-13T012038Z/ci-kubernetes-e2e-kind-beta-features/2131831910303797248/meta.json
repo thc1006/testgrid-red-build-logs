@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-beta-features",
+  "build": "2131831910303797248",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features",
+  "started": 1797103431,
+  "created": 1797103309,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master-beta-features",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS when invoking the Recycle reclaim policy should test that a PV becomes Available and is clean after the PVC is deleted.",
+          "status": "FAIL",
+          "message": "[FAILED] Timed out after 300.001s.\nexpected pod to be Succeeded or Fai...es/test/e2e/storage/persistent_volumes.go:390 @ 12/12/26 19:35:29.337\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-beta-features.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797105146,
+  "commits": {
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2131831910303797248",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2131831910303797248/build-log.txt",
+  "log": {
+    "bytes": 133521,
+    "md5": "392c6361c3f33567d7b1842d51da07b6",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 21848,
+    "gcs": {
+      "generation": "1797105160051899",
+      "md5": "392c6361c3f33567d7b1842d51da07b6",
+      "crc32c": "bee093da",
+      "bytes": 133521,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 122444,
+    "md5": "f60b5dcd1cccebe9d4ce6f1227142e17",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 14322,
+    "gcs": {
+      "generation": "1797105162908644",
+      "md5": "f60b5dcd1cccebe9d4ce6f1227142e17",
+      "crc32c": "9b8a5697",
+      "bytes": 122444,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-13T012038Z",
+  "archived_at": 1797124838.0,
+  "settled": true,
+  "final": false
+}

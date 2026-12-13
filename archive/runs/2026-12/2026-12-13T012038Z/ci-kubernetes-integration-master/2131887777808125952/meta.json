@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-integration-master",
+  "build": "2131887777808125952",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-integration-master",
+  "started": 1797116666,
+  "created": 1797116629,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "integration-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "[sig-api-machinery] k8s.io/kubernetes/test/integration.examples",
+          "status": "FAIL",
+          "message": "Failed\n=== RUN   TestAggregatedAPIServer/WithoutWardleFeatureGateAtV1....  TestAggregatedAPIServer\n--- FAIL: TestAggregatedAPIServer (261.68s)\n"
+        },
+        {
+          "test": "ci-kubernetes-integration-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797119036,
+  "commits": {
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2131887777808125952",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2131887777808125952/build-log.txt",
+  "log": {
+    "bytes": 582736,
+    "md5": "60c38fbbb97bcac0e02998d132b1b4c0",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 69066,
+    "gcs": {
+      "generation": "1797119040520125",
+      "md5": "60c38fbbb97bcac0e02998d132b1b4c0",
+      "crc32c": "676a459d",
+      "bytes": 582736,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 101921,
+    "md5": "21ac4f31d5738daa024db4cd5a3c5b4b",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12797,
+    "gcs": {
+      "generation": "1797119042680773",
+      "md5": "21ac4f31d5738daa024db4cd5a3c5b4b",
+      "crc32c": "0ef4849a",
+      "bytes": 101921,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-13T012038Z",
+  "archived_at": 1797124838.0,
+  "settled": false,
+  "final": false
+}
