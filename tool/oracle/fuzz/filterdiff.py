@@ -50,6 +50,8 @@ EDGE_PATTERNS = [
     "[]", r"[\]]", r"[\\]", "[.]", "[$]", "[é-ÿ]", "(a", "a)", "((a)", "(a))", "(?:(?:a{20})b){60}",
     "(?:a{2}){3}", "(?:a*){5}", "(a{2}|b){3}", "(?:a{1}){1000}", ".", ".*", "\n", "a\nb", "a.b", "日本", "\U0001F600",
     r"[\x{41}-\x{5A}]", r"Monitor\scluster", r"^(kubetest\.Test|x\.Overall)$", "Overall$", "Volume|storage",
+    r"\p{Old_Italic}", r"\p{old italic}", r"\P{OLD-ITALIC}", r"[\p{canadian_aboriginal}]", r"\p{_greek}", r"\p{Lu_}",
+    r"\p{Garay}", r"\p{Tolong_Siki}", r"\p{Old_Itali}",
 ]
 
 
@@ -70,7 +72,7 @@ def plain_pattern(rng, depth=0):
         if r < 0.58:
             return rng.choice([r"\d", r"\D", r"\s", r"\S", r"\w", r"\W", r"\pL", r"\PL", r"\p{Greek}",
                                r"\p{^Greek}", r"\P{Lu}", r"\p{Letter}", r"\p{lu}", r"\p{Any}", r"\p{ASCII}", r"\pN",
-                               r"\p{Han}", r"\p{Assigned}"])
+                               r"\p{Han}", r"\p{Assigned}", r"\p{Old_Italic}", r"\p{old-italic}"])
         if r < 0.75:
             items = "".join(rng.choice(["a", "b-z", "0-9", r"\d", r"\s", r"\w", r"\]", r"\-", "_", "é", "K", ".",
                                         "$", "^x", " ", r"\t", "[:alpha:]", "[:^digit:]", r"\pL", r"\p{Greek}",

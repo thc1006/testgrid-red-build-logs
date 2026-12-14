@@ -15,6 +15,7 @@ import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fetch_red_logs as frl  # noqa: E402
+import goregexp  # noqa: E402
 import test_review_round4 as r4  # noqa: E402  (module import: its tests are not collected again here)
 import testgrid_config as tgc  # noqa: E402
 import testgrid_rule as tr  # noqa: E402
@@ -114,7 +115,7 @@ class GoRegexpSemantics(unittest.TestCase):
             self.assertEqual(self.matches(pattern, text), want, (pattern, text))
 
     def test_flags_unicode_classes_and_the_rest_of_gos_syntax(self):
-        cases = [  # (pattern, text, Go's answer: regexp.MatchString in Go 1.26.5)
+        cases = [  # (pattern, text, Go's answer: regexp.MatchString in Go 1.27.5)
             ('(?i)kubetest', 'KUBETEST.Test', True),
             ('(?i)kubetest', 'kubetest', True),
             ('(?i)k', '\u212a', True),
@@ -156,6 +157,10 @@ class GoRegexpSemantics(unittest.TestCase):
             ('\\p{ASCII}', 'e', True),
             ('\\p{Assigned}', 'a', True),
             ('\\p{Assigned}', '\U000e0080', False),
+            ('\\p{Old_Italic}', '\U00010300', True),  # (a script by its canonical name)
+            ('\\p{old italic}', '\U00010300', True),
+            ('\\p{OLD-ITALIC}', 'a', False),
+            ('\\P{olditalic}', '\U00010300', False),
             ('[[:alpha:]]+', 'abc', True),
             ('[[:alpha:]]+', '123', False),
             ('[[:^digit:]]', '1', False),
@@ -194,8 +199,14 @@ class GoRegexpSemantics(unittest.TestCase):
             with self.assertRaises(tgc.Broken, msg=pattern[:40]):
                 tgc.go_regexp(pattern)
 
+    def test_no_two_scripts_share_a_canonical_name(self):
+        # (if two did, Go's initAliases would keep one of them at random: it ranges over a map)
+        scripts = goregexp.unicode_tables()["scripts"]
+        self.assertEqual(len({goregexp.canonical_name(name) for name in scripts}), len(scripts))
+
     def test_what_go_accepts_is_applied(self):
-        for pattern in ("(?i)a", "(?s).", "(?P<n>a)", "(?<n>a)", r"\pL", r"\p{Greek}", r"\Q.\E", "[[:alpha:]]", "^*",
+        for pattern in ("(?i)a", "(?s).", "(?P<n>a)", "(?<n>a)", r"\pL", r"\p{Greek}", r"\p{Old_Italic}", r"\p{_greek}",
+                        r"\Q.\E", "[[:alpha:]]", "^*",
                         r"\b+", r"[\D]", r"\x{D800}", "a" * 5000, "(" * 999 + "a" + ")" * 999, "(?:" * 1000 + "a" + ")" * 1000):
             tgc.go_regexp(pattern)
 

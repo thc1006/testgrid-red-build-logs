@@ -142,6 +142,10 @@ def unicode_table(name):
     actual = aliases.get(name)
     if actual:
         return data["categories"].get(actual), data["fold_category"].get(actual), 1
+    scripts = {canonical_name(k): k for k in data["scripts"]}  # (aliases.scripts)
+    actual = scripts.get(name)
+    if actual:
+        return data["scripts"][actual], data["fold_script"].get(actual), 1
     return None, None, 0
 
 
