@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-ipv6",
+  "build": "2132239348697927680",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6",
+  "started": 1797200481,
+  "created": 1797200450,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-ipv6-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-cli] Kubectl client Simple pod should support inline execution and attach with websockets or fallback to spdy",
+          "status": "FAIL",
+          "message": "[INTERRUPTED] Interrupted by User\nIn [It] at: k8s.io/kubernetes/test/e...etes/test/e2e/framework/kubectl/builder.go:97 @ 12/13/26 23:21:23.345\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-ipv6.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797204147,
+  "commits": {
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2132239348697927680",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2132239348697927680/build-log.txt",
+  "log": {
+    "bytes": 147761,
+    "md5": "6cf328b6d0b1028f14f80fb43e065a2e",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 24161,
+    "gcs": {
+      "generation": "1797204160354107",
+      "md5": "6cf328b6d0b1028f14f80fb43e065a2e",
+      "crc32c": "96230704",
+      "bytes": 147761,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 73287,
+    "md5": "519c30e3590c4259adef5fee99bc51f7",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11237,
+    "gcs": {
+      "generation": "1797204164170380",
+      "md5": "519c30e3590c4259adef5fee99bc51f7",
+      "crc32c": "6509cd26",
+      "bytes": 73287,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-14T004447Z",
+  "archived_at": 1797209087.0,
+  "settled": false,
+  "final": false
+}

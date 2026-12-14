@@ -67,6 +67,200 @@
   "node_e2e": true,
   "archived_by_run": "2026-12-13T124412Z",
   "archived_at": 1797165852.0,
-  "settled": false,
-  "final": false
+  "settled": true,
+  "final": false,
+  "artifacts_asset": {
+    "name": "ci-node-crio-conformance_2132076524025679872.tar.xz",
+    "month": "2026-12",
+    "bytes": 9375712,
+    "sha256": "92fa8cc2d68fb5d02796251ac8562beb5d011953235093741d56b72ebeb69522",
+    "members": [
+      {
+        "path": "artifacts/build-log.txt",
+        "bytes": 1903095,
+        "md5": "e598dda15da33b6a3c35cc523a71e8e5",
+        "gcs": {
+          "generation": "1797163652097279",
+          "md5": "e598dda15da33b6a3c35cc523a71e8e5",
+          "crc32c": "d2b9d5f3",
+          "bytes": 1903095,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/junit_fedora01.xml",
+        "bytes": 497490,
+        "md5": "d2217a21eac9d7eca54253d9f59b0410",
+        "gcs": {
+          "generation": "1797163651686834",
+          "md5": "d2217a21eac9d7eca54253d9f59b0410",
+          "crc32c": "d60bffcd",
+          "bytes": 497490,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/junit_runner.xml",
+        "bytes": 254,
+        "md5": "830c8c88908f34fbae334303d31525d9",
+        "gcs": {
+          "generation": "1797163651548956",
+          "md5": "830c8c88908f34fbae334303d31525d9",
+          "crc32c": "0f25109a",
+          "bytes": 254,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/metadata.json",
+        "bytes": 133,
+        "md5": "6ad0143af82912fb345f20242d4e0691",
+        "gcs": {
+          "generation": "1797163651958708",
+          "md5": "6ad0143af82912fb345f20242d4e0691",
+          "crc32c": "9d5b200a",
+          "bytes": 133,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/test-fedora-coreos-45-20261118-3-1-gcp-x86-64-system.log",
+        "bytes": 80965708,
+        "md5": "df8430cf4a6607f35d2128dab9ef7715",
+        "gcs": {
+          "generation": "1797163652323222",
+          "md5": "df8430cf4a6607f35d2128dab9ef7715",
+          "crc32c": "183791b3",
+          "bytes": 80965708,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/test-fedora-coreos-45-20261118-3-1-gcp-x86-64/containerd-installation.log",
+        "bytes": 17,
+        "md5": "cdfc37141b925a27919a83355bf842dd",
+        "gcs": {
+          "generation": "1797163652161758",
+          "md5": "cdfc37141b925a27919a83355bf842dd",
+          "crc32c": "4cbc7ffc",
+          "bytes": 17,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/test-fedora-coreos-45-20261118-3-1-gcp-x86-64/containerd.log",
+        "bytes": 17,
+        "md5": "cdfc37141b925a27919a83355bf842dd",
+        "gcs": {
+          "generation": "1797163651750903",
+          "md5": "cdfc37141b925a27919a83355bf842dd",
+          "crc32c": "4cbc7ffc",
+          "bytes": 17,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/test-fedora-coreos-45-20261118-3-1-gcp-x86-64/crio.log",
+        "bytes": 75788973,
+        "md5": "7f64704a3b640fe6cd2ed49860a19fbf",
+        "gcs": {
+          "generation": "1797163652803949",
+          "md5": "7f64704a3b640fe6cd2ed49860a19fbf",
+          "crc32c": "315923c8",
+          "bytes": 75788973,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/test-fedora-coreos-45-20261118-3-1-gcp-x86-64/kern.log",
+        "bytes": 701772,
+        "md5": "a850e2d12c426cdef7bf8edd597cd365",
+        "gcs": {
+          "generation": "1797163651618453",
+          "md5": "a850e2d12c426cdef7bf8edd597cd365",
+          "crc32c": "9ae793d6",
+          "bytes": 701772,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/test-fedora-coreos-45-20261118-3-1-gcp-x86-64/kubelet.log",
+        "bytes": 40277949,
+        "md5": "ed29533504258d6484517990c6f4b7d5",
+        "gcs": {
+          "generation": "1797163652026187",
+          "md5": "ed29533504258d6484517990c6f4b7d5",
+          "crc32c": "2daac055",
+          "bytes": 40277949,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/test-fedora-coreos-45-20261118-3-1-gcp-x86-64/pods/container-probe-1040_test-grpc-d9cf999b-9702-404b-8c0e-c11c64489fef_c92aed7d-92e3-483d-98d5-c45e972286b3/5a176b718c7cf9df3dafccf1a083169208dc0464e8fd5c283ee908691e5325db.log",
+        "bytes": 83,
+        "md5": "b0b3aca4b074d696253ea807549950bc",
+        "gcs": {
+          "generation": "1797163651812617",
+          "md5": "b0b3aca4b074d696253ea807549950bc",
+          "crc32c": "1ddfd4a4",
+          "bytes": 83,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/test-fedora-coreos-45-20261118-3-1-gcp-x86-64/pods/container-probe-240_liveness-aaea9747-4789-4c06-87ef-62dd643b18a8_35e069a1-a00c-476b-9136-d47d6a2a5b18/5d8249a2621f66add10a4d108244c2cc043f55e268fe061f9b3bac48b207b198.log",
+        "bytes": 83,
+        "md5": "a11914cdce10c4baf94220fddb090cec",
+        "gcs": {
+          "generation": "1797163652095314",
+          "md5": "a11914cdce10c4baf94220fddb090cec",
+          "crc32c": "9200f549",
+          "bytes": 83,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/test-fedora-coreos-45-20261118-3-1-gcp-x86-64/serial-1.log",
+        "bytes": 260245,
+        "md5": "49eb63e2acb015137c8cdc2534227c28",
+        "gcs": {
+          "generation": "1797163651560125",
+          "md5": "49eb63e2acb015137c8cdc2534227c28",
+          "crc32c": "e0a0435a",
+          "bytes": 260245,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/test-fedora-coreos-45-20261118-3-1-gcp-x86-64/services.log",
+        "bytes": 27046500,
+        "md5": "ea300301b5ddc8306e81b1dc3c708edc",
+        "gcs": {
+          "generation": "1797163651893967",
+          "md5": "ea300301b5ddc8306e81b1dc3c708edc",
+          "crc32c": "bde91f10",
+          "bytes": 27046500,
+          "encoding": "identity"
+        }
+      },
+      {
+        "path": "artifacts/test-fedora-coreos-45-20261118-3-1-gcp-x86-64/test-fedora-coreos-45-20261118-3-1-gcp-x86-64-ginkgo.log",
+        "bytes": 938456,
+        "md5": "44f16d008d605f9b3c6ba4e1a48467ea",
+        "gcs": {
+          "generation": "1797163651883831",
+          "md5": "44f16d008d605f9b3c6ba4e1a48467ea",
+          "crc32c": "20897efe",
+          "bytes": 938456,
+          "encoding": "identity"
+        }
+      }
+    ],
+    "built_by_run": "2026-12-14T004447Z",
+    "pending_since": 1797209087.3945258,
+    "uploaded": {
+      "release": "node-logs-2026-12",
+      "url": "https://github.com/thc1006/testgrid-red-build-logs/releases/download/node-logs-2026-12/ci-node-crio-conformance_2132076524025679872.tar.xz"
+    }
+  }
 }
