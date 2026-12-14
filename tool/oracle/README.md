@@ -25,7 +25,7 @@ check the port against, and the fetch's reading of Prow's index links
 - `go/cmd/gocheck`: what Go's strconv, time.Parse, resource.ParseQuantity and
   fmt.Sprintf make of strings, the rows `filterGrid` keeps, and the builds
   `util/gcs`'s `ListBuilds` takes from an entry of Prow's index of a pull request
-  job.
+  job, in a given bucket.
 - `fuzz/`:
   - `edge.py`: about 290 cases, one Go behaviour each.
   - `gen.py` and `run.py`: random builds.
@@ -44,11 +44,12 @@ check the port against, and the fetch's reading of Prow's index links
     rows the port must keep the same ones; patterns of the syntax the port
     follows must be applied.
   - `linkdiff.py`: the fetch's `link_folder` against `ListBuilds`, for the link an
-    entry of Prow's index holds: about 100 edge cases, random links, and links a
-    few characters off ones Prow writes. Where TestGrid's listing fails the port
-    must fail it; where TestGrid takes a build the port must take the same one,
-    and read the files of exactly the builds the archive's own rule reads, where
-    TestGrid reads started.json.
+    entry of Prow's index holds, in the bucket the link names or another: about
+    100 edge cases in each of seven buckets (one of them empty), random links,
+    and links a few characters off ones Prow writes. Where TestGrid's listing
+    fails the port must fail it; where TestGrid takes a build the port must take
+    the same one, and read the files of exactly the builds the archive's own
+    rule reads, where TestGrid reads started.json.
 
 The workflow `.github/workflows/oracle.yml` runs daily, and on a change to the
 port. It does all of this:

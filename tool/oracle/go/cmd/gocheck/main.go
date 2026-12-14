@@ -3,7 +3,8 @@
 // options keep (TestGrid's tabulator, see pkg/tabulator/zz_oracle.go),
 // fmt.Sprintf of a format with string operands (a test name, as a test group's
 // test_name_config renders it), and the builds TestGrid's ListBuilds takes from an
-// entry of Prow's index with given metadata, one JSON line per input.
+// entry of Prow's index in a given bucket, with given metadata. It prints one JSON
+// line per input.
 package main
 
 import (
@@ -43,16 +44,16 @@ func (it *entryIterator) Next() (*storage.ObjectAttrs, error) {
 	return o, nil
 }
 
-// listEntry lists Prow's index of a pull request job, gs://bucket/pr-logs/directory/job/,
+// listEntry lists Prow's index of a pull request job, gs://<bucket>/pr-logs/directory/job/,
 // holding one entry, 1.txt, with metadata (key, value, key, value, ...), as TestGrid's
 // updater does (util/gcs ListBuilds): ok false if the listing fails, else each build it
 // takes and the object it opens for its started.json (Build.Started).
-func listEntry(metadata []string) map[string]any {
+func listEntry(bucket string, metadata []string) map[string]any {
 	md := map[string]string{}
 	for i := 0; i+1 < len(metadata); i += 2 {
 		md[metadata[i]] = metadata[i+1]
 	}
-	index, err := gcs.NewPath("gs://bucket/pr-logs/directory/job/")
+	index, err := gcs.NewPath("gs://" + bucket + "/pr-logs/directory/job/")
 	if err != nil {
 		panic(err)
 	}
@@ -106,7 +107,7 @@ func main() {
 			out.Encode(map[string]any{"kind": c.Kind, "s": c.S, "ok": true, "out": fmt.Sprintf(c.S, args...)})
 			continue
 		case "link":
-			out.Encode(listEntry(c.Names))
+			out.Encode(listEntry(c.S, c.Names))
 			continue
 		case "filter":
 			kept, err := tabulator.OracleFilter(c.S, c.Names)

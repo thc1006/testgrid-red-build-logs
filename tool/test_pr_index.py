@@ -46,61 +46,61 @@ class Links(unittest.TestCase):
     """An entry's link, read as TestGrid reads it."""
 
     def test_its_x_goog_meta_link_then_its_link(self):
-        self.assertEqual(frl.link_folder({"x-goog-meta-link": "gs://b/p/1", "link": "gs://b/q/2"}), ("1", "b/p/1"))
-        self.assertEqual(frl.link_folder({"link": "gs://b/q/2"}), ("2", "b/q/2"))
+        self.assertEqual(frl.link_folder({"x-goog-meta-link": "gs://b/p/1", "link": "gs://b/q/2"}, "b"), ("1", "b/p/1"))
+        self.assertEqual(frl.link_folder({"link": "gs://b/q/2"}, "b"), ("2", "b/q/2"))
 
     def test_an_empty_x_goog_meta_link_is_no_link_whatever_its_link(self):
         # (readLink returns it, and ListBuilds takes "" for an entry that links nothing)
-        self.assertIsNone(frl.link_folder({"x-goog-meta-link": "", "link": "gs://b/q/2"}))
+        self.assertIsNone(frl.link_folder({"x-goog-meta-link": "", "link": "gs://b/q/2"}, "b"))
 
     def test_none(self):
         for metadata in (None, {}, {"other": "gs://b/p/1"}, [], "gs://b/p/1"):
-            self.assertIsNone(frl.link_folder(metadata), metadata)
+            self.assertIsNone(frl.link_folder(metadata, "b"), metadata)
 
     def test_as_testgrid_reads_it(self):
-        """The build TestGrid's ListBuilds takes from a link (util/gcs/read.go, f15bfa4808a4) and where
-        it reads its files, as a Go program of its code and gcs.go's Path.SetURL, built with Go 1.26.5,
-        reads them: "fails" where its listing fails; (build, None) for one TestGrid reads outside GCS,
-        and one with a %XX, or a part that is empty, "." or "..", or not a letter, a digit or "_"
-        followed by letters, digits, ".", "_" and "-" (this archive reads none of them); else (build,
-        folder), where TestGrid reads folder/started.json."""
+        """What TestGrid's ListBuilds (util/gcs/read.go, 5c3c10b40350; run with Go 1.27.5) takes from a
+        link while it lists gs://b/: None where it skips the link; (build, None) where this archive does
+        not read the folder (see link_folder); else (build, folder), where it reads started.json."""
         for link, taken in (
-                ("gs://kubernetes-ci-logs/pr-logs/pull/140698/pull-kubernetes-linter-hints/2078641291377250304",
-                 ("2078641291377250304", "kubernetes-ci-logs/pr-logs/pull/140698/pull-kubernetes-linter-hints/"
-                                         "2078641291377250304")),
+                ("gs://b/pr-logs/pull/140698/pull-kubernetes-linter-hints/2078641291377250304",
+                 ("2078641291377250304", "b/pr-logs/pull/140698/pull-kubernetes-linter-hints/2078641291377250304")),
                 (" gs://b/pr-logs/pull/1/j/2/ \n", ("2", "b/pr-logs/pull/1/j/2")),  # (bootstrap.py's end in a space)
                 ("\u00a0gs://b/p/1\u3000", ("1", "b/p/1")), ("GS://b/p/1", ("1", "b/p/1")),
                 ("gs://b/p/1?", ("1", "b/p/1")), ("gs://b/p/1#", ("1", "b/p/1")),
-                ("  ", (".", None)), ("gs://b", (".", None)), ("gs://b/", (".", None)), ("gs:", (".", None)),
-                ("gs:///p/1", ("1", None)), ("file:///p/1", ("1", None)), ("/p/1", ("1", None)), ("p/1", ("1", None)),
-                ("//b/p/1", ("1", None)),
+                ("gs://b", (".", None)), ("gs://b/", (".", None)), ("gs://b//", (".", None)),
                 ("gs://b/p/1//", ("1", None)), ("gs://b//p/1", ("1", None)), ("gs://b/p//1", ("1", None)),  # (b/p/1//...)
                 ("gs://b/p/./1", ("1", None)), ("gs://b/p/../1", ("1", None)),  # (b/p/1/..., b/1/...)
                 ("gs://b/p/1%2F", ("1", None)), ("gs://b/p/%41/1", ("1", None)),  # (b/p/..., b/p/A/1/...)
                 ("gs://b/p/é/1", ("1", None)), ("gs://b/p/1\u200b", ("1\u200b", None)), ("gs://b/p/-1", ("-1", None)),
                 ("gs://b/p/kubernetes~x/9/j/1", ("1", None)),
-                ("https://b/p/1", "fails"), ("gs:b/p/1", "fails"), ("gs://b:80/p/1", "fails"), ("gs://u@b/p/1", "fails"),
-                ("gs://b/p/1?x=1", "fails"), ("gs://b/p/1#f", "fails"), ("gs://[::1]/p/1", "fails"),
-                ("gs://[x]/p/1", "fails"), ("gs://b/p/1\x1c", "fails"), ("gs://b/p/1\x7f", "fails"),
-                ("gs://b/p/%zz/1", "fails"), (":gs://b/p/1", "fails"), ("a:b/1", "fails"), ("1a:b/1", "fails"),
-                ("gs://b c/p/1", "fails"), ("gs://b%41/p/1", "fails"), ("gs://@b/p/1", "fails"),
-                ("///", ("/", None)), ("gs://b//", (".", None)),
-                ("\u200b", ("\udc80\udc8b", None))):  # (TestGrid's Object() drops the first byte of a path)
+                # (url.Parse takes it, but it names another host, or none, or another scheme)
+                ("gs://kubernetes-ci-logs/pr-logs/pull/140698/pull-kubernetes-linter-hints/2078641291377250304", None),
+                ("gs://B/p/1", None), ("gs://b_c/p/1", None), ("gs://b:80/p/1", None), ("gs://[::1]/p/1", None),
+                ("gs:///p/1", None), ("gs:", None), ("gs:b/p/1", None), ("file:///p/1", None), ("file://b/p/1", None),
+                ("https://b/p/1", None), ("a:b/1", None), ("//b/p/1", None), ("/p/1", None), ("p/1", None),
+                ("///", None), ("  ", None), ("\u200b", None),
+                # (url.Parse refuses it, or it is in gs://b/ but Path.SetURL refuses it)
+                ("gs://b c/p/1", None), ("gs://b%41/p/1", None), ("gs://[x]/p/1", None), ("gs://b/p/1\x1c", None),
+                ("gs://b/p/1\x7f", None), ("gs://b/p/%zz/1", None), (":gs://b/p/1", None), ("1a:b/1", None),
+                ("gs://u@b/p/1", None), ("gs://@b/p/1", None), ("gs://b/p/1?x=1", None), ("gs://b/p/1#f", None)):
             with self.subTest(link=link):
-                if taken == "fails":
-                    with self.assertRaises(frl.IntegrityError):
-                        frl.link_folder({"x-goog-meta-link": link})
-                else:
-                    self.assertEqual(frl.link_folder({"x-goog-meta-link": link}), taken)
+                self.assertEqual(frl.link_folder({"x-goog-meta-link": link}, "b"), taken)
+
+    def test_only_into_the_bucket_listed(self):
+        link = {"x-goog-meta-link": "gs://kubernetes-ci-logs/pr-logs/pull/1/j/2"}
+        self.assertEqual(frl.link_folder(link, "kubernetes-ci-logs"), ("2", "kubernetes-ci-logs/pr-logs/pull/1/j/2"))
+        self.assertIsNone(frl.link_folder(link, "kubernetes-jenkins"))
+        self.assertEqual(frl.link_folder({"x-goog-meta-link": "gs://B/p/1"}, "B"), ("1", "B/p/1"))  # (compared as written)
+        self.assertIsNone(frl.link_folder({"x-goog-meta-link": "gs:///p/1"}, ""))  # (an empty host matches none)
 
     def test_one_that_is_not_text_is_one_testgrid_cannot_list(self):
         with self.assertRaises(frl.IntegrityError):
-            frl.link_folder({"x-goog-meta-link": 7})
+            frl.link_folder({"x-goog-meta-link": 7}, "b")
 
     def test_a_lone_surrogate_escape_as_go_reads_it(self):
         # (json.loads keeps one as it is; Go's encoding/json, in GCS's client, reads U+FFFD)
         link = json.loads('"gs://b/p/1/2' + chr(92) + 'ud800"')
-        self.assertEqual(frl.link_folder({"x-goog-meta-link": link}), ("2" + chr(0xFFFD), None))
+        self.assertEqual(frl.link_folder({"x-goog-meta-link": link}, "b"), ("2" + chr(0xFFFD), None))
 
     def test_which_queries_are_an_index(self):
         for query, index in (("kubernetes-ci-logs/pr-logs/directory/pull-kubernetes-linter-hints", True),
@@ -153,11 +153,15 @@ class Folders(unittest.TestCase):
                        (200, {}, {"spec": {"decoration_config": {"timeout": "2h"}}}))
         self.assertEqual(frl.prow_job_hours(self.srv.url, f"bucket/{INDEX}", "5"), 2.25)
 
-    def test_a_record_s_folder_has_two_parts_or_more(self):
-        self.assertEqual(frl.stored_folder({"build": "5", "gcs_path": "bucket/5"}), "bucket/5")
+    def test_a_record_s_folder_has_two_parts_or_more_in_its_query_s_bucket(self):
+        query = f"bucket/{INDEX}"
+        self.assertEqual(frl.stored_folder({"build": "5", "gcs_path": "bucket/5", "query": query}), "bucket/5")
         for path in ("5", "bucket/6", "bucket//5", "bucket/../5", 5):
             with self.subTest(path=path):
-                self.assertIsNone(frl.stored_folder({"build": "5", "gcs_path": path}))
+                self.assertIsNone(frl.stored_folder({"build": "5", "gcs_path": path, "query": query}))
+        # (ListBuilds follows no link out of the bucket it lists)
+        self.assertIsNone(frl.stored_folder({"build": "5", "gcs_path": "other/5", "query": query}))  # fails: 'other/5'
+        self.assertIsNone(frl.stored_folder({"build": "5", "gcs_path": "bucket/5"}))  # fails: 'bucket/5'
 
     def test_each_read_of_a_build_this_archive_does_not_read_fails(self):
         # (one whose entry links another build: a second read fails too, and does not wait for the first)
@@ -235,7 +239,7 @@ class Folders(unittest.TestCase):
 
     def test_not_one_this_archive_does_not_read_nor_one_testgrid_cannot_list_once_a_run(self):
         self.entry("5", {"x-goog-meta-link": "gs://bucket/pr-logs/pull/9/pull-job//5"})
-        self.entry("6", {"x-goog-meta-link": "gs://bucket:1/pr-logs/pull/9/pull-job/6"})
+        self.entry("6", {"x-goog-meta-link": 7})
         for build in ("5", "6", "5", "6"):
             with self.subTest(build=build), self.assertRaises(frl.IntegrityError):
                 frl.build_folder(self.srv.url, f"bucket/{INDEX}", build)
@@ -268,8 +272,17 @@ class Folders(unittest.TestCase):
             frl.build_folder(self.srv.url, f"bucket/{INDEX}", c)
         self.assertEqual([self.srv.hits(entry_path(x)) for x in (a, b, c)], [0, 0, 0])  # (the listing said where)
 
+    def test_a_listing_skips_a_link_testgrid_skips(self):
+        # (1 to 4: another bucket, not gs://, a :port, a ?query)
+        items = [{"name": f"{INDEX}/{n}.txt", "metadata": {"x-goog-meta-link": link}}
+                 for n, link in ((1, "gs://other/pr-logs/pull/9/pull-job/1"), (2, "https://bucket/2"),
+                                 (3, "gs://bucket:1/pr-logs/pull/9/pull-job/3"), (4, "gs://bucket/pr-logs/pull/9/pull-job/4?x"),
+                                 (5, "gs://bucket/pr-logs/pull/9/pull-job/5"))]
+        self.assertEqual(frl.listed_builds({"items": items}, f"{INDEX}/", f"bucket/{INDEX}"),
+                         {"5": "bucket/pr-logs/pull/9/pull-job/5"})  # fails: IntegrityError
+
     def test_a_listing_with_a_link_testgrid_cannot_list_fails(self):  # (TestGrid's listing fails on it too)
-        listed = {"items": [{"name": f"{INDEX}/1.txt", "metadata": {"x-goog-meta-link": "https://bucket/1"}}]}
+        listed = {"items": [{"name": f"{INDEX}/1.txt", "metadata": {"x-goog-meta-link": 7}}]}
         self.srv.httpd.prefix_routes["/storage/v1/b/bucket/o?"] = listing(listed)
         with self.assertRaises(frl.IntegrityError):
             frl.list_build_ids(self.srv.url, f"bucket/{INDEX}", 0, time.time())
@@ -439,18 +452,17 @@ class PullRequestJob(r4.World):
                 self.assertEqual((self.runs()[-1]["outcomes"], self.read("build-log.txt")),
                                  ({"refreshed": [self.key]}, b"log %d\n" % i))
 
-    def test_one_in_another_bucket_is_read_there_by_later_runs(self):
+    def test_one_whose_entry_links_another_bucket_is_read_under_the_index(self):
+        # (ListBuilds skips the link, and lists the build's folder under the index)
         other = f"other/pr-logs/pull/9/pull-job/{self.build}"
         self.srv.route(entry_path(self.build), (200, {}, {"metadata": {"x-goog-meta-link": f"gs://{other}"}}))
-        self.srv.route(f"/{other}/finished.json", (200, {}, {"result": "FAILURE", "timestamp": int(self.now - 3 * HOUR)}))
-        self.srv.route(f"/{other}/build-log.txt", obj(b"log\n"))
+        for folder, log in ((other, b"log there\n"), (f"bucket/{INDEX}/{self.build}", b"log\n")):
+            self.srv.route(f"/{folder}/finished.json", (200, {}, {"result": "FAILURE", "timestamp": int(self.now - 3 * HOUR)}))
+            self.srv.route(f"/{folder}/build-log.txt", obj(log))
         self.assertEqual(self.fetch(), 0)
-        self.assertEqual(self.meta().get("gcs_path"), other)  # fails: None, read from the index's path
-        del self.srv.httpd.routes[entry_path(self.build)]
-        self.srv.route(f"/{other}/build-log.txt", obj(b"log, replaced\n", "2"))
-        self.assertEqual(self.fetch(), 0)
-        self.assertEqual((self.runs()[-1]["outcomes"], self.read("build-log.txt")),
-                         ({"refreshed": [self.key]}, b"log, replaced\n"))
+        self.assertEqual(self.read("build-log.txt"), b"log\n")  # fails: b"log there\n"
+        self.assertNotIn("gcs_path", self.meta())
+        self.assertEqual([p for p in self.srv.httpd.hits if p.startswith("/other/")], [])
 
     def test_its_folder_and_links_are_kept_when_the_comparison_then_fails(self):
         self.archived_from_under_the_index()

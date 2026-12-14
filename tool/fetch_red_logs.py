@@ -1117,65 +1117,61 @@ def go_unescape(s, host=False):
 
 
 def testgrid_link(link):
-    """How TestGrid's ListBuilds (util/gcs/read.go) takes a link of Prow's index (see readLink): None
-    for "" (no link); "fails" for one its listing fails on, as Go's url.Parse or TestGrid's
-    Path.SetURL (util/gcs/gcs.go) refuses it; else (scheme, bucket, path) of the folder it lists a
-    build at: path as url.Parse decodes it, ending in "/"."""
+    """A link of Prow's index as TestGrid's ListBuilds (util/gcs/read.go) parses it: None for "" (no
+    link), "refused" for one url.Parse or Path.SetURL (util/gcs/gcs.go) refuses, else (scheme, bucket,
+    path), with path decoded as url.Parse does and ending in "/"."""
     if link == "":
         return None
     link = link.strip(GO_SPACE)  # (strings.TrimSpace: "links created by bootstrap.py have a space")
     rest, _, fragment = link.partition("#")
     if fragment or any(ord(c) < 0x20 or ord(c) == 0x7F for c in link):
-        return "fails"  # (Path.SetURL takes no #fragment; url.Parse no control character)
+        return "refused"  # (Path.SetURL takes no #fragment; url.Parse no control character)
     m = re.match(r"([A-Za-z][A-Za-z0-9+.-]*):", rest)
     scheme, rest = (m[1].lower(), rest[m.end():]) if m else ("", rest)
     rest, _, query = rest.partition("?")
     if query or scheme not in ("gs", "file", ""):
-        return "fails"  # (Path.SetURL: no ?query, and gs://, file:// or a local path only)
+        return "refused"  # (Path.SetURL: no ?query, and gs://, file:// or a local path only)
     if not rest.startswith("/"):
         if scheme:  # (an opaque URL: Path.SetURL refuses it, unless it is empty)
-            return "fails" if rest else (scheme, "", "/")
+            return "refused" if rest else (scheme, "", "/")
         if ":" in rest.partition("/")[0]:  # (also one that starts with ":", a missing protocol scheme)
-            return "fails"  # (url.Parse: first path segment in URL cannot contain colon)
+            return "refused"  # (url.Parse: first path segment in URL cannot contain colon)
     bucket = ""
     if (scheme or not rest.startswith("///")) and rest.startswith("//"):
         authority, slash, path = rest[2:].partition("/")
         rest = slash + path
         bucket = go_unescape(authority, host=True) if ":" not in authority and "[" not in authority else None
         if bucket is None:  # (Path.SetURL takes no :port or [IPv6], nor user@, which go_unescape refuses)
-            return "fails"
+            return "refused"
     path = go_unescape(rest)
     if path is None:
-        return "fails"
+        return "refused"
     return scheme, bucket, path if path.endswith("/") else path + "/"
 
 
-def link_folder(metadata):
-    """The build an entry of Prow's index links, as TestGrid's ListBuilds reads its x-goog-meta-link
-    metadata, else its link (see testgrid_link): None for an entry that links nothing; else (build,
-    folder): the build TestGrid takes (the folder's last part), and its folder ("bucket/path"), or None
-    for one this archive does not read: one TestGrid reads outside GCS (not gs://, or no bucket), and
-    one with a %XX, or a part that is empty, "." or "..", or not a letter, a digit or "_" followed by
-    letters, digits, ".", "_" and "-" (TestGrid decodes a %XX and resolves "." and ".." away; this
-    archive reads a folder by its link as written, and puts no other character in a URL). Raises
-    IntegrityError for a link TestGrid's listing fails on."""
+def link_folder(metadata, bucket):
+    """The build an entry of Prow's index in gs://<bucket>/ links, as TestGrid's ListBuilds takes it
+    from x-goog-meta-link, else link: (build, folder), or None for no link and for one ListBuilds
+    skips (one testgrid_link refuses, or one outside gs://<bucket>/). folder is "bucket/path", or None
+    where this archive does not read it: a %XX, or a part LINK_PART_RE does not match (TestGrid decodes
+    a %XX and resolves "." and ".."; the archive reads only plain links, as written). Raises
+    IntegrityError for a link that is not text: GCS's client cannot decode it, so the listing fails."""
     if not isinstance(metadata, dict):
         return None
     link = metadata["x-goog-meta-link"] if "x-goog-meta-link" in metadata else metadata.get("link")
     if isinstance(link, str):  # (a lone surrogate escape in GCS's JSON: Go's encoding/json reads U+FFFD)
         link = SURROGATE_RE.sub(chr(0xFFFD), link)
-    taken = testgrid_link(link) if isinstance(link, str) else None if link is None else "fails"
-    if taken == "fails":
+    if link is not None and not isinstance(link, str):
         raise IntegrityError(f"a link in Prow's index that TestGrid cannot list: {str(link)[:200]!r}")
-    if taken is None:
-        return None
-    scheme, bucket, path = taken
+    taken = testgrid_link(link) if link is not None else None
+    if not isinstance(taken, tuple) or taken[0] != "gs" or not taken[1] or taken[1] != bucket:
+        return None  # (ListBuilds skips it)
+    path = taken[2]
     obj = path.encode("utf-8", "surrogateescape")[1:-1]  # (TestGrid's Build.object(), of Go's bytes)
     base = obj.rstrip(b"/").rsplit(b"/", 1)[-1] if obj.rstrip(b"/") else b"/" if obj else b"."  # (path.Base)
     build, obj = base.decode("utf-8", "surrogateescape"), obj.decode("utf-8", "surrogateescape")
     # (no %XX: TestGrid decodes it, and for a link that ends in "/" resolves started.json against it as it came)
-    readable = scheme == "gs" and "%" not in link and LINK_PART_RE.fullmatch(bucket) and path.startswith("/") \
-        and all(LINK_PART_RE.fullmatch(part) for part in obj.split("/"))
+    readable = "%" not in link and LINK_PART_RE.fullmatch(bucket) and all(LINK_PART_RE.fullmatch(p) for p in obj.split("/"))
     return build, f"{bucket}/{obj}" if readable else None
 
 
@@ -1188,16 +1184,16 @@ def remember_folder(gcs, query, build, folder, error=None):
 
 
 class NoSuchBuild(IntegrityError):
-    """GCS holds neither an entry <build>.txt of Prow's index that links a folder, nor a folder <build>/
-    under the index (see build_folder): for a build archived from there, GCS no longer has it, unless
-    another entry links it."""
+    """GCS holds neither an entry <build>.txt of Prow's index whose link ListBuilds follows, nor a
+    folder <build>/ under the index (see build_folder): for a build archived from there, GCS no longer
+    has it, unless another entry links it."""
 
 
 def build_folder(gcs, query, build):
     """Where a build of a TestGrid group (query: its GCS path) keeps its files, as "bucket/path":
     query/build, or, in Prow's index of a pull request job (see indexed), the folder its entry
     <build>.txt links (see link_folder), where TestGrid reads its files. Without an entry, or with one
-    that links nothing, query/build, where TestGrid lists a folder as a build too, if GCS holds one.
+    ListBuilds skips, query/build, where TestGrid lists a folder as a build too, if GCS holds one.
     Raises IntegrityError for an entry that links another build (TestGrid takes the build from the
     link: that column is not this build's), or a folder this archive does not read, or a link TestGrid
     cannot list, and NoSuchBuild for a build with neither (TestGrid takes it from another entry's link,
@@ -1214,7 +1210,7 @@ def build_folder(gcs, query, build):
         except NotFound:
             entry = None
         try:
-            linked = link_folder(entry.get("metadata") if isinstance(entry, dict) else None)
+            linked = link_folder(entry.get("metadata") if isinstance(entry, dict) else None, bucket)
             if linked and linked[0] != build:
                 raise IntegrityError(f"gs://{query}/{build}.txt links build {linked[0][:40]!r}, another build")
             if linked and linked[1] is None:
@@ -1246,11 +1242,12 @@ def holds_objects(gcs, bucket, folder):
 
 def stored_folder(meta):
     """The folder a build's meta.json records it was read from in Prow's index (gcs_path), if it is
-    one build_folder could give for that build; else None."""
-    path = meta.get("gcs_path") if isinstance(meta, dict) else None
+    one build_folder could give for that build, in its query's bucket; else None."""
+    path, query = (meta.get("gcs_path"), meta.get("query")) if isinstance(meta, dict) else (None, None)
     parts = path.split("/") if isinstance(path, str) else []
+    bucket = query.partition("/")[0] if isinstance(query, str) else None
     return path if len(parts) >= 2 and all(LINK_PART_RE.fullmatch(part) for part in parts) \
-        and parts[-1] == meta.get("build") else None
+        and parts[0] == bucket and parts[-1] == meta.get("build") else None
 
 
 def listed_builds(page, prefix, query):
@@ -1268,7 +1265,7 @@ def listed_builds(page, prefix, query):
         if build:
             out[build] = f"{bucket}/{prefix}{build}"
     for item in items if indexed(query) else ():
-        linked = link_folder(item.get("metadata") if isinstance(item, dict) else None)
+        linked = link_folder(item.get("metadata") if isinstance(item, dict) else None, bucket)
         if linked is not None:
             out[linked[0]] = linked[1]
     return out
