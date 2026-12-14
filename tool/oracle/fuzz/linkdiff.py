@@ -1,9 +1,11 @@
 """The builds TestGrid's ListBuilds takes from an entry of Prow's index (GOCHECK, its "link")
-against fetch_red_logs.link_folder: linkdiff.py SEED CASES. Where TestGrid's listing fails, the
-port must fail it; where TestGrid lists no build, the port must take none; where it lists one, the
-port must take the same build, and read its files from exactly the folders the archive's rule
-reads (see readable), where TestGrid reads started.json. The edge cases run first, then random
-links and links a few characters off ones Prow writes."""
+against fetch_red_logs.link_folder: linkdiff.py SEED CASES. Each entry is listed in the bucket its
+link names or in another, since ListBuilds follows a link only into the bucket it lists. Where
+TestGrid's listing fails, the port must fail it; where TestGrid lists no build, the port must
+take none; where it lists one, the port must take the same build, and read its files from exactly
+the folders the archive's rule reads (see readable), where TestGrid reads started.json. The edge
+cases run first, in each bucket of EDGE_BUCKETS, then random links and links a few characters off
+ones Prow writes."""
 import json
 import os
 import random
@@ -23,7 +25,7 @@ REAL = ["gs://kubernetes-ci-logs/pr-logs/pull/140698/pull-kubernetes-linter-hint
         "gs://b/pr-logs/pull/1/j/2", "gs://b_c.d-e/p_q/1.2/x-y/99", "GS://B/P/1"]
 EDGE = REAL + [
     " gs://b/pr-logs/pull/1/j/2/ \n", NBSP + "gs://b/p/1" + IDEO, "gs://b/p/1?", "gs://b/p/1#", "  ", "", "gs://b",
-    "gs://b/", "gs://b//", "gs:///p/1", "gs:", "gs://", "file:///p/1", "/p/1", "p/1", "//b/p/1", "///", "*",
+    "gs://b/", "gs://b//", "gs:///p/1", "gs:", "gs://", "file:///p/1", "file://b/p/1", "/p/1", "p/1", "//b/p/1", "///", "*",
     "gs://b/p/1//", "gs://b//p/1", "gs://b/p//1", "gs://b/p/./1", "gs://b/p/../1", "gs://b/p/1/./", "gs://b/p/1%2F",
     "gs://b/p/a%2Fb/1", "gs://b/p/%41/1", "gs://b/p/é/1", "gs://b/p/1" + ZWSP, ZWSP, ZWSP + "p/1", "gs://b/p/-1",
     "gs://b/p/~1/2", "gs://b/p/kubernetes~x/9/j/1", "gs://b/p/1;x", "gs://b/p/1 2", "gs://b/p/1 ",
@@ -31,7 +33,7 @@ EDGE = REAL + [
     "gs://b/p/1?x=1", "gs://b/p/1??", "gs://b/p/1#f", "gs://b/p/1#%zz", "gs://[::1]/p/1", "gs://[x]/p/1",
     "gs://[1.2.3.4]/p/1", "gs://b[/p/1", "gs://b]/p/1", "gs://[x/p/1", "gs://b/p/1" + chr(0x1C), "gs://b/p/1" + chr(0x7F),
     "gs://b/p/1" + chr(0), "gs://b/p/%zz/1", "gs://b/p/%4", "gs://b/p/%", ":gs://b/p/1", ":", "a:b/1", "1a:b/1",
-    "_x:1/2", "gs://b c/p/1", "gs://b%41/p/1", "gs://b%25/p/1", "gs://b%e9/p/1", "gs://bé/p/1", "gs://B/p/1",
+    "_x:1/2", "gs://b c/p/1", "gs://b%41/p/1", "gs://b%25/p/1", "gs://b%e9/p/1", "gs://bé/p/1", "gs://b%C3%A9/p/1", "gs://B/p/1",
     "gs://b_c/p/1", "gs://b~c/p/1", "gs://b!c/p/1", "gs://b{c/p/1", "gs://b|c/p/1", "gs://b\\c/p/1",
     EM + "gs://b/p/1", NEL + "gs://b/p/1", chr(0x1C) + "gs://b/p/1", "g1://b/p/1", "1gs://b/p/1", "gs.x://b/p/1",
     # (bytes that are not UTF-8, which Go's encoder writes one U+FFFD each for; a NEL inside, which it leaves as is)
@@ -39,11 +41,15 @@ EDGE = REAL + [
     # (a lone surrogate, which json.dumps writes as an escape: Go's encoding/json reads U+FFFD)
     "gs://b/p/1/2" + chr(0xD800), "gs://b/p/" + chr(0xDC80) + "/1",
 ]
+# (REAL's buckets, "bé", which gs://b%C3%A9/ names too, and none)
+EDGE_BUCKETS = ["b", "B", "kubernetes-ci-logs", "kubernetes-jenkins", "b_c.d-e", "bé", ""]
+# (EDGE_BUCKETS and more hosts gcs.NewPath takes)
+LISTED = EDGE_BUCKETS + ["b_c", "b.c", "b-c", "b~c"]
 SCHEMES = ["gs", "GS", "Gs", "file", "", "http", "g1", "g+.-", "1gs", "_gs", "gs.x"]
 SEPS = ["://", ":/", ":", "//", "///", ":///", "", "/"]
 HOSTS = ["b", "", "b:80", "b:", "b:x", "u@b", "@b", "u:p@b", "[::1]", "[x]", "[x", "b%41", "b%2", "b%e9", "b%25",
          "b c", "b_c", "B", "b.c", "b-c", "b~c", "b!c", "b$c", "b'c", "b(c", "b*c", "b+c", "b,c", "b;c", "b=c",
-         "b<c", "b\"c", "b{c", "b|c", "b\\c", "b^c", "b`c", "bé", "kubernetes-ci-logs"]
+         "b<c", "b\"c", "b{c", "b|c", "b\\c", "b^c", "b`c", "bé", "b%C3%A9", "kubernetes-ci-logs"]
 SEGS = ["p", "1", "2078641291377250304", "", ".", "..", "%41", "%2F", "%2f", "%zz", "%4", "%", "a b", "é", "~",
         "-1", "_1", "1;x", "a:b", "pr-logs", "pull", "j", "a.b", "A", "x%20y", "%e9", "+", "*", "a#b", "a?b"]
 ENDS = ["", "/", "//", "?", "??", "?x", "#", "#x", "#%zz", "/?", "/#", "?#"]
@@ -54,17 +60,21 @@ INSERTS = list(" \t\n/%.:@?#[]~-_+;,=*!$&'()\"<>{}|\\^`é0aZ") + [NBSP, EM, ZWSP
 
 
 def random_link(rng):
+    """A random link, and the host put in it, if any."""
     if rng.random() < 0.05:
-        return rng.choice(["", " ", "*", ":", "?", "#", "/", "//", "a:b", "gs:", "gs:x", "file:", "gs://"]) + rng.choice(ENDS)
+        return rng.choice(["", " ", "*", ":", "?", "#", "/", "//", "a:b", "gs:", "gs:x", "file:", "gs://"]) + \
+            rng.choice(ENDS), None
     path = "/".join(rng.choice(SEGS) for _ in range(rng.randint(0, 5)))
     lead = rng.choice(["", "/", "//"]) if rng.random() < 0.2 else "/"
-    return (rng.choice(SPACES) + rng.choice(SCHEMES) + rng.choice(SEPS) + rng.choice(HOSTS) + lead + path
-            + rng.choice(ENDS) + rng.choice(SPACES))
+    host = rng.choice(HOSTS)
+    return (rng.choice(SPACES) + rng.choice(SCHEMES) + rng.choice(SEPS) + host + lead + path
+            + rng.choice(ENDS) + rng.choice(SPACES)), host
 
 
 def near_link(rng):
-    """A link Prow writes, a few characters off."""
+    """A link Prow writes, a few characters off, and the bucket of the link it started from."""
     link = rng.choice(REAL)
+    host = link.split("/")[2]
     for _ in range(rng.choice([0, 1, 1, 1, 2, 3])):
         op, i = rng.random(), rng.randrange(len(link) + 1)
         if op < 0.5:
@@ -75,7 +85,12 @@ def near_link(rng):
             link += rng.choice(["/", "//", "///", " ", "?", "#", "\n"])
         else:
             link = rng.choice([" ", "\t", NBSP, IDEO, chr(0x1C), ""]) + link
-    return link
+    return link, host
+
+
+def listed_in(rng, host):
+    """The entry's bucket: often its link's, so that ListBuilds follows it."""
+    return host if host in LISTED and rng.random() < 0.6 else rng.choice(LISTED)
 
 
 def metadata(rng, link):
@@ -88,9 +103,9 @@ def metadata(rng, link):
     return {"x-goog-meta-link": rng.choice(["", link]), "link": rng.choice(REAL)}
 
 
-def port(md):
+def port(md, bucket):
     try:
-        return frl.link_folder(md)
+        return frl.link_folder(md, bucket)
     except frl.IntegrityError:
         return "fails"
 
@@ -111,14 +126,17 @@ def readable(md, b):
 
 
 def check(cases):
-    lines = "".join(json.dumps({"Kind": "link", "Names": [x for kv in md.items() for x in kv]}) + "\n" for md in cases)
+    """(bucket, metadata, Go's result, the port's) for each case (bucket, metadata) where they differ:
+    bucket is the one the index is listed in, metadata the entry's."""
+    lines = "".join(json.dumps({"Kind": "link", "S": bucket, "Names": [x for kv in md.items() for x in kv]}) + "\n"
+                    for bucket, md in cases)
     p = subprocess.run([GOCHECK], input=lines.encode(), capture_output=True, timeout=600)
     if p.returncode:
         raise RuntimeError(p.stderr.decode("utf-8", "replace")[-3000:])
     bad = []
     # (by "\n" only: Go's encoder leaves a U+0085 as it is, which str.splitlines() splits at)
-    for md, line in zip(cases, p.stdout.decode("utf-8").removesuffix("\n").split("\n"), strict=True):
-        go, got = json.loads(line), port(md)
+    for (bucket, md), line in zip(cases, p.stdout.decode("utf-8").removesuffix("\n").split("\n"), strict=True):
+        go, got = json.loads(line), port(md, bucket)
         if not go["ok"]:
             same = got == "fails"
         elif not go["builds"]:
@@ -129,19 +147,22 @@ def check(cases):
             same = isinstance(got, tuple) and as_go(got[0]) == b["build"] and got[1] == folder and (
                 folder is None or b["resolved"] and b["started"] == f"{folder}/started.json")
         if not same:
-            bad.append((md, go, got))
+            bad.append((bucket, md, go, got))
     return bad
 
 
 if __name__ == "__main__":
     seed, n = int(sys.argv[1]), int(sys.argv[2])
     rng = random.Random(seed)
-    cases = [{"x-goog-meta-link": link} for link in EDGE] + [{"link": link} for link in EDGE[:10]] + [
+    edge = [{"x-goog-meta-link": link} for link in EDGE] + [{"link": link} for link in EDGE[:10]] + [
         {"x-goog-meta-link": "", "link": REAL[0]}, {}, {"other": REAL[0]}]
-    cases += [metadata(rng, random_link(rng) if i % 2 else near_link(rng)) for i in range(n)]
+    cases = [(bucket, md) for bucket in EDGE_BUCKETS for md in edge]
+    for i in range(n):
+        link, host = random_link(rng) if i % 2 else near_link(rng)
+        cases.append((listed_in(rng, host), metadata(rng, link)))
     bad = check(cases)
-    for md, go, got in bad[:10]:
-        print("MISMATCH", ascii(md), "go:", ascii(go), "port:", ascii(got))
-    read = sum(1 for md in cases if isinstance(port(md), tuple) and port(md)[1])
+    for bucket, md, go, got in bad[:10]:
+        print("MISMATCH", ascii(bucket), ascii(md), "go:", ascii(go), "port:", ascii(got))
+    read = sum(1 for bucket, md in cases if isinstance(port(md, bucket), tuple) and port(md, bucket)[1])
     print(f"seed {seed}: {len(cases)} entries ({read} of folders the port reads), {len(bad)} mismatches")
     sys.exit(1 if bad else 0)
