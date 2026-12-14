@@ -1,9 +1,17 @@
 [
   {
+    "week": "2026-W51",
+    "from": "2026-12-14",
+    "to": "2026-12-20",
+    "builds": 10,
+    "page": "weeks/2026-W51.md",
+    "data": "weeks/2026-W51.json"
+  },
+  {
     "week": "2026-W50",
     "from": "2026-12-07",
     "to": "2026-12-13",
-    "builds": 120,
+    "builds": 122,
     "page": "weeks/2026-W50.md",
     "data": "weeks/2026-W50.json"
   },

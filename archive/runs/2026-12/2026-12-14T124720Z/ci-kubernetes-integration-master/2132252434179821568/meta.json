@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-integration-master",
+  "build": "2132252434179821568",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-integration-master",
+  "started": 1797203602,
+  "created": 1797203570,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "integration-master",
+      "tab_status": "PASSING",
+      "red_cells": [
+        {
+          "test": "[sig-api-machinery] k8s.io/kubernetes/test/integration.examples",
+          "status": "FAIL",
+          "message": "Failed\n=== RUN   TestAggregatedAPIServer/WithoutWardleFeatureGateAtV1....  TestAggregatedAPIServer\n--- FAIL: TestAggregatedAPIServer (262.51s)\n"
+        },
+        {
+          "test": "ci-kubernetes-integration-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797206043,
+  "commits": {
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2132252434179821568",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2132252434179821568/build-log.txt",
+  "log": {
+    "bytes": 579431,
+    "md5": "82f80b6f750c44686fb65bc5229faa81",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 67494,
+    "gcs": {
+      "generation": "1797206046864350",
+      "md5": "82f80b6f750c44686fb65bc5229faa81",
+      "crc32c": "329fe3d2",
+      "bytes": 579431,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 101614,
+    "md5": "e016530b4ba69a327455caff0817f50a",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12932,
+    "gcs": {
+      "generation": "1797206049533272",
+      "md5": "e016530b4ba69a327455caff0817f50a",
+      "crc32c": "6c4f4518",
+      "bytes": 101614,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-14T124720Z",
+  "archived_at": 1797252440.0,
+  "settled": true,
+  "final": false
+}
