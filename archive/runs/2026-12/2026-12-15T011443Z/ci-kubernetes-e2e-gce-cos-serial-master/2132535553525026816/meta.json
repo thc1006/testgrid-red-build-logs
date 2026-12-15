@@ -1,0 +1,72 @@
+{
+  "job": "ci-kubernetes-e2e-gce-cos-serial-master",
+  "build": "2132535553525026816",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-serial-master",
+  "started": 1797271104,
+  "created": 1797271071,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "gce-cos-serial-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-node] Pod InPlace Resize Container (deferred-resizes) pod-resize-retry-deferred-test-2 [Serial]",
+          "status": "FAIL",
+          "message": "[FAILED] Timed out after 300.000s.\nexpected pod to be display pod resi...o/kubernetes/test/e2e/node/pod_resize.go:1450 @ 12/14/26 21:55:16.972\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gce-cos-serial-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.focus=\\[Serial\\]|\\[Disrupti...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797286568,
+  "commits": {
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "job_version": "v1.39.0-alpha.0.55+b63bb470f728d1",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-serial-master/2132535553525026816",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-serial-master/2132535553525026816/build-log.txt",
+  "log": {
+    "bytes": 127851,
+    "md5": "7ae281117e672ccf39c14108bea2e38a",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 21846,
+    "gcs": {
+      "generation": "1797286592389900",
+      "md5": "7ae281117e672ccf39c14108bea2e38a",
+      "crc32c": "b6616d00",
+      "bytes": 127851,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 72612,
+    "md5": "2fba560fdd4e45f3316337e1af3bd015",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 10852,
+    "gcs": {
+      "generation": "1797286599422929",
+      "md5": "2fba560fdd4e45f3316337e1af3bd015",
+      "crc32c": "7cc58f43",
+      "bytes": 72612,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-15T011443Z",
+  "archived_at": 1797297283.0,
+  "settled": true,
+  "final": false
+}

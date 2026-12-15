@@ -1,0 +1,71 @@
+{
+  "job": "ci-kubernetes-e2e-kind-beta-enabled",
+  "build": "2132496546258751488",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled",
+  "started": 1797261802,
+  "created": 1797261771,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kind-master-beta-enabled",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-node] kubelet Clean up pods on node kubelet should be able to delete 10 pods per node in 1m0s.",
+          "status": "FAIL",
+          "message": "[FAILED] 8 containers failed which is more than allowed 1\nIn [It] at: ...k8s.io/kubernetes/test/e2e/node/kubelet.go:341 @ 12/14/26 15:32:32.54\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes-local [LocalVolumeType: dir-link] Two pods mounting a local volume one after the other should be able to write from pod1 and read from pod2",
+          "status": "FAIL",
+          "message": "[FAILED] unable to upgrade connection: error dialing backend: dial tcp...detected after the initial failure. These are visible in the timeline\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-beta-enabled.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797263414,
+  "commits": {
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled/2132496546258751488",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled/2132496546258751488/build-log.txt",
+  "log": {
+    "bytes": 234922,
+    "md5": "1b485e57eab444e287aa9a17df1efcb3",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 30244,
+    "gcs": {
+      "generation": "1797263430521080",
+      "md5": "1b485e57eab444e287aa9a17df1efcb3",
+      "crc32c": "f7adda4c",
+      "bytes": 234922,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 99007,
+    "md5": "1a72f00bb5f6ad18ae9deb89821b295a",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12915,
+    "gcs": {
+      "generation": "1797263432963643",
+      "md5": "1a72f00bb5f6ad18ae9deb89821b295a",
+      "crc32c": "f9f09c25",
+      "bytes": 99007,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-15T011443Z",
+  "archived_at": 1797297283.0,
+  "settled": true,
+  "final": false
+}

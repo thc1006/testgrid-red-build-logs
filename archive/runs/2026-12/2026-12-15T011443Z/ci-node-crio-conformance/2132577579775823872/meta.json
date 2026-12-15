@@ -1,0 +1,70 @@
+{
+  "job": "ci-node-crio-conformance",
+  "build": "2132577579775823872",
+  "query": "kubernetes-ci-logs/logs/ci-node-crio-conformance",
+  "started": 1797281123,
+  "created": 1797281091,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "ci-node-crio-conformance",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-node-crio-conformance.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest2.Test",
+          "status": "FAIL",
+          "message": "exit status 255"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797281393,
+  "commits": {
+    "kubernetes/test-infra": "cde9a1026a946512228b1cf1b20495c4e8db32a3",
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2132577579775823872",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-node-crio-conformance/2132577579775823872/build-log.txt",
+  "log": {
+    "bytes": 16794,
+    "md5": "4c4f658bd739953f93bba89788b790f4",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 6178,
+    "gcs": {
+      "generation": "1797281393943744",
+      "md5": "4c4f658bd739953f93bba89788b790f4",
+      "crc32c": "2fab90c5",
+      "bytes": 16794,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 102957,
+    "md5": "2cb7645cf1ba0306912e06f5f3387465",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 13098,
+    "gcs": {
+      "generation": "1797281396835603",
+      "md5": "2cb7645cf1ba0306912e06f5f3387465",
+      "crc32c": "0df4f681",
+      "bytes": 102957,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": true,
+  "archived_by_run": "2026-12-15T011443Z",
+  "archived_at": 1797297283.0,
+  "settled": true,
+  "final": false,
+  "artifacts_asset": {
+    "members": []
+  }
+}
