@@ -1,5 +1,191 @@
 [
   {
+    "time": 1797369321,
+    "job": "ci-kubernetes-e2e-gci-gce-serial",
+    "build": "2132947641628102656",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#gce-cos-master-serial"
+    ],
+    "red_tests": [
+      "kubetest.Up",
+      "ci-kubernetes-e2e-gci-gce-serial.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656",
+    "run": "2026-12-15T234608Z",
+    "files": [
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/build-log.txt.gz",
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/podinfo.json.gz",
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-master.containerd.log.gz",
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-master.etcd.log.gz",
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-master.kube-master-configuration.log.gz",
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-master.kube-master-installation.log.gz",
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-master.serial-1.log.gz",
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-minion-group-1sxm.kube-node-configuration.log.gz",
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-minion-group-1sxm.kube-node-installation.log.gz",
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-minion-group-7674.kube-node-configuration.log.gz",
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-minion-group-7674.kube-node-installation.log.gz",
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-minion-group-nq40.kube-node-configuration.log.gz",
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-minion-group-nq40.kube-node-installation.log.gz"
+    ],
+    "remote": [],
+    "bytes": 440322,
+    "settled": false,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "node_logs": true,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656"
+  },
+  {
+    "time": 1797360697,
+    "job": "ci-kubernetes-e2e-kind-beta-features",
+    "build": "2132911167398481920",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-master-beta-features"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-api-machinery] WebSocket streaming should exec over the WebSocket v5.channel.k8s.io subprotocol with stdin close and exit code [Conformance]",
+      "ci-kubernetes-e2e-kind-beta-features.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-kind-beta-features/2132911167398481920",
+    "run": "2026-12-15T234608Z",
+    "files": [
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-kind-beta-features/2132911167398481920/build-log.txt.gz",
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-kind-beta-features/2132911167398481920/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 228043,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2132911167398481920"
+  },
+  {
+    "time": 1797358615,
+    "job": "ci-kubernetes-e2e-gce-cos-alphafeatures-master",
+    "build": "2132902614801584128",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-cos-alphafeatures-master"
+    ],
+    "red_tests": [
+      "kubetest.TearDown",
+      "kubetest.Timeout",
+      "ci-kubernetes-e2e-gce-cos-alphafeatures-master.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2132902614801584128",
+    "run": "2026-12-15T234608Z",
+    "files": [
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2132902614801584128/build-log.txt.gz",
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2132902614801584128/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 141059,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2132902614801584128"
+  },
+  {
+    "time": 1797356391,
+    "job": "ci-kubernetes-e2e-kind-ipv6",
+    "build": "2132893282286440448",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-ipv6-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs3] [Testpattern: Inline-volume (default fs)] volumes should allow exec of files on the volume",
+      "ci-kubernetes-e2e-kind-ipv6.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-kind-ipv6/2132893282286440448",
+    "run": "2026-12-15T234608Z",
+    "files": [
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-kind-ipv6/2132893282286440448/build-log.txt.gz",
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-kind-ipv6/2132893282286440448/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 255125,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2132893282286440448"
+  },
+  {
+    "time": 1797355915,
+    "job": "ci-kubernetes-e2e-kind-beta-enabled",
+    "build": "2132891269213458432",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#kind-master-beta-enabled"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs3] [Testpattern: Inline-volume (default fs)] volumes should store data",
+      "ci-kubernetes-e2e-kind-beta-enabled.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-kind-beta-enabled/2132891269213458432",
+    "run": "2026-12-15T234608Z",
+    "files": [
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-kind-beta-enabled/2132891269213458432/build-log.txt.gz",
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-kind-beta-enabled/2132891269213458432/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 229205,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled/2132891269213458432"
+  },
+  {
+    "time": 1797351938,
+    "job": "ci-kubernetes-e2e-capz-master-windows",
+    "build": "2132874658695876608",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#capz-windows-master"
+    ],
+    "red_tests": [
+      "ci-kubernetes-e2e-capz-master-windows.Overall"
+    ],
+    "red_test_count": 1,
+    "dir": "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-capz-master-windows/2132874658695876608",
+    "run": "2026-12-15T234608Z",
+    "files": [
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-capz-master-windows/2132874658695876608/build-log.txt.gz",
+      "runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-capz-master-windows/2132874658695876608/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 2805852,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows/2132874658695876608"
+  },
+  {
     "time": 1797333771,
     "job": "ci-kubernetes-integration-master",
     "build": "2132798405167026176",
@@ -20,7 +206,7 @@
     ],
     "remote": [],
     "bytes": 366918,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,
@@ -50,7 +236,7 @@
     ],
     "remote": [],
     "bytes": 136801,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,

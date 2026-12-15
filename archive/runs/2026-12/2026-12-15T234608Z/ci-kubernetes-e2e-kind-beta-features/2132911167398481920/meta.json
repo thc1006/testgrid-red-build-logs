@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-beta-features",
+  "build": "2132911167398481920",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features",
+  "started": 1797360697,
+  "created": 1797360624,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master-beta-features",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-api-machinery] WebSocket streaming should exec over the WebSocket v5.channel.k8s.io subprotocol with stdin close and exit code [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] expected the command's exit code as a CodeExitError, got unab...test/e2e/apimachinery/websocket_streaming.go:99 @ 12/15/26 19:02:01.9\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-beta-features.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797362390,
+  "commits": {
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2132911167398481920",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2132911167398481920/build-log.txt",
+  "log": {
+    "bytes": 113631,
+    "md5": "d86473352eea80a0f0d82469cfd96b8c",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 18130,
+    "gcs": {
+      "generation": "1797362407942084",
+      "md5": "d86473352eea80a0f0d82469cfd96b8c",
+      "crc32c": "d6bbdcc6",
+      "bytes": 113631,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 114412,
+    "md5": "37741b6939b2f4c63789f1575b7c4ac6",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 13739,
+    "gcs": {
+      "generation": "1797362410556385",
+      "md5": "37741b6939b2f4c63789f1575b7c4ac6",
+      "crc32c": "d0d83f65",
+      "bytes": 114412,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-15T234608Z",
+  "archived_at": 1797378368.0,
+  "settled": true,
+  "final": false
+}
