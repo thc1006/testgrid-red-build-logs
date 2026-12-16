@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind",
+  "build": "2133032198402478080",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind",
+  "started": 1797389521,
+  "created": 1797389480,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS when invoking the Recycle reclaim policy should test that a PV becomes Available and is clean after the PVC is deleted.",
+          "status": "FAIL",
+          "message": "[FAILED] Timed out after 300.001s.\nexpected pod to be Succeeded or Fai...es/test/e2e/storage/persistent_volumes.go:390 @ 12/16/26 03:13:41.958\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797391540,
+  "commits": {
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2133032198402478080",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2133032198402478080/build-log.txt",
+  "log": {
+    "bytes": 136098,
+    "md5": "67cd53e9c5c24bb230de778c5071e103",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 21852,
+    "gcs": {
+      "generation": "1797391558590994",
+      "md5": "67cd53e9c5c24bb230de778c5071e103",
+      "crc32c": "51988aad",
+      "bytes": 136098,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 98818,
+    "md5": "574c93f811741f235ac1d7d4b9c409ad",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12753,
+    "gcs": {
+      "generation": "1797391560792899",
+      "md5": "574c93f811741f235ac1d7d4b9c409ad",
+      "crc32c": "7129689e",
+      "bytes": 98818,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-16T055621Z",
+  "archived_at": 1797400581.0,
+  "settled": true,
+  "final": false
+}

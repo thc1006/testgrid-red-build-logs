@@ -1,5 +1,129 @@
 [
   {
+    "time": 1797389521,
+    "job": "ci-kubernetes-e2e-kind",
+    "build": "2133032198402478080",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS when invoking the Recycle reclaim policy should test that a PV becomes Available and is clean after the PVC is deleted.",
+      "ci-kubernetes-e2e-kind.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-16T055621Z/ci-kubernetes-e2e-kind/2133032198402478080",
+    "run": "2026-12-16T055621Z",
+    "files": [
+      "runs/2026-12/2026-12-16T055621Z/ci-kubernetes-e2e-kind/2133032198402478080/build-log.txt.gz",
+      "runs/2026-12/2026-12-16T055621Z/ci-kubernetes-e2e-kind/2133032198402478080/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 234916,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2133032198402478080"
+  },
+  {
+    "time": 1797388199,
+    "job": "ci-kubernetes-integration-arm64-master",
+    "build": "2133026663573753856",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-arm64-master"
+    ],
+    "red_tests": [
+      "[sig-api-machinery] k8s.io/apiextensions-apiserver/test/integration.conversion",
+      "ci-kubernetes-integration-arm64-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-16T055621Z/ci-kubernetes-integration-arm64-master/2133026663573753856",
+    "run": "2026-12-16T055621Z",
+    "files": [
+      "runs/2026-12/2026-12-16T055621Z/ci-kubernetes-integration-arm64-master/2133026663573753856/build-log.txt.gz",
+      "runs/2026-12/2026-12-16T055621Z/ci-kubernetes-integration-arm64-master/2133026663573753856/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 1587553,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2133026663573753856"
+  },
+  {
+    "time": 1797386272,
+    "job": "ci-node-crio-conformance",
+    "build": "2133018608903655424",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#ci-node-crio-conformance"
+    ],
+    "red_tests": [
+      "E2eNode Suite.[It] [sig-node] MirrorPod (Pod Generation) mirror pod updates mirror pod: update container image [NodeConformance]",
+      "kubetest2.Test",
+      "ci-node-crio-conformance.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-16T055621Z/ci-node-crio-conformance/2133018608903655424",
+    "run": "2026-12-16T055621Z",
+    "files": [
+      "runs/2026-12/2026-12-16T055621Z/ci-node-crio-conformance/2133018608903655424/build-log.txt.gz",
+      "runs/2026-12/2026-12-16T055621Z/ci-node-crio-conformance/2133018608903655424/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 2017372,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "asset": {
+      "url": "https://github.com/thc1006/testgrid-red-build-logs/releases/download/node-logs-2026-12/ci-node-crio-conformance_2133018608903655424.tar.xz"
+    },
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2133018608903655424"
+  },
+  {
+    "time": 1797379072,
+    "job": "ci-node-crio-conformance",
+    "build": "2132988409591894016",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#ci-node-crio-conformance"
+    ],
+    "red_tests": [
+      "E2eNode Suite.[It] [sig-node] MirrorPod (Pod Generation) mirror pod updates mirror pod: update activeDeadlineSeconds [NodeConformance]",
+      "kubetest2.Test",
+      "ci-node-crio-conformance.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-16T055621Z/ci-node-crio-conformance/2132988409591894016",
+    "run": "2026-12-16T055621Z",
+    "files": [
+      "runs/2026-12/2026-12-16T055621Z/ci-node-crio-conformance/2132988409591894016/build-log.txt.gz",
+      "runs/2026-12/2026-12-16T055621Z/ci-node-crio-conformance/2132988409591894016/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 2028881,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "asset": {
+      "url": "https://github.com/thc1006/testgrid-red-build-logs/releases/download/node-logs-2026-12/ci-node-crio-conformance_2132988409591894016.tar.xz"
+    },
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2132988409591894016"
+  },
+  {
     "time": 1797369321,
     "job": "ci-kubernetes-e2e-gci-gce-serial",
     "build": "2132947641628102656",
@@ -31,7 +155,7 @@
     ],
     "remote": [],
     "bytes": 440322,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,
@@ -921,7 +1045,7 @@
     "remote": [],
     "bytes": 314780,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -950,7 +1074,7 @@
     "remote": [],
     "bytes": 330064,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -980,7 +1104,7 @@
     "remote": [],
     "bytes": 2022998,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1013,7 +1137,7 @@
     "remote": [],
     "bytes": 256768,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1042,7 +1166,7 @@
     "remote": [],
     "bytes": 231165,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
