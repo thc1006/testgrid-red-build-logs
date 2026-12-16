@@ -1,0 +1,72 @@
+{
+  "job": "ci-kubernetes-e2e-kubeadm-kinder-latest-on-1-38",
+  "build": "2133117511888015360",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-latest-on-1-38",
+  "started": 1797409864,
+  "created": 1797409820,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kubeadm-kinder-latest-on-1-38",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-api-machinery] Servers with support for API chunking should support continue listing from the last key if the original version has been compacted away, though the list is inconsistent [Conformance] [Slow]",
+          "status": "FAIL",
+          "message": "[FAILED] Expected\n    <int>: 440\nto be ==\n    <int>: 400\nIn [It] at: k...ernetes/test/e2e/apimachinery/chunking.go:202 @ 12/16/26 08:52:52.193\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kubeadm-kinder-latest-on-1-38.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "task-07-e2e",
+          "status": "FAIL",
+          "message": "exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797411237,
+  "commits": {
+    "kubernetes/kubeadm": "ee85b5e83d86ad3348c8e2ac05b13c1c47987a0c",
+    "kubernetes/kubernetes": "efbf8e6a128ee14e50f170bd2ac9dd93a4c7c503"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-latest-on-1-38/2133117511888015360",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-latest-on-1-38/2133117511888015360/build-log.txt",
+  "log": {
+    "bytes": 343378,
+    "md5": "554130e85426cf73e853b21d80df27c7",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 49943,
+    "gcs": {
+      "generation": "1797411240044229",
+      "md5": "554130e85426cf73e853b21d80df27c7",
+      "crc32c": "d956f429",
+      "bytes": 343378,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 81149,
+    "md5": "533546162cea781a0d2fbb2b7571aa00",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11455,
+    "gcs": {
+      "generation": "1797411241897617",
+      "md5": "533546162cea781a0d2fbb2b7571aa00",
+      "crc32c": "09cdd2cc",
+      "bytes": 81149,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-16T171431Z",
+  "archived_at": 1797441271.0,
+  "settled": true,
+  "final": false
+}

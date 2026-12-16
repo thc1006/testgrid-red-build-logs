@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-gci-gce-slow",
+  "build": "2133187725010931712",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow",
+  "started": 1797426561,
+  "created": 1797426561,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "gce-cos-master-slow",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-gci-gce-slow.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.TearDown",
+          "status": "FAIL",
+          "message": "error during ./hack/e2e-internal/e2e-down.sh: exit status 1"
+        },
+        {
+          "test": "kubetest.diffResources",
+          "status": "FAIL",
+          "message": "Error: 60 leaked resources\n+NAME                  ZONE           MACHI...S    1000      tcp,udp,icmp,esp,ah,sctp                          False"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797431985,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.55+b63bb470f728d1",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2133187725010931712",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2133187725010931712/build-log.txt",
+  "log": {
+    "bytes": 86351,
+    "md5": "c4e08d567287f34bf6de12a1fb659473",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 13133,
+    "gcs": {
+      "generation": "1797431993049551",
+      "md5": "c4e08d567287f34bf6de12a1fb659473",
+      "crc32c": "bc1f9d53",
+      "bytes": 86351,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 69140,
+    "md5": "09148817738a19ae23ecb641f3db5566",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 10379,
+    "gcs": {
+      "generation": "1797431994851269",
+      "md5": "09148817738a19ae23ecb641f3db5566",
+      "crc32c": "02c5becf",
+      "bytes": 69140,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-16T171431Z",
+  "archived_at": 1797441271.0,
+  "settled": true,
+  "final": false
+}

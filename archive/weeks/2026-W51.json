@@ -1,5 +1,153 @@
 [
   {
+    "time": 1797426561,
+    "job": "ci-kubernetes-e2e-gci-gce-slow",
+    "build": "2133187725010931712",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#gce-cos-master-slow"
+    ],
+    "red_tests": [
+      "kubetest.TearDown",
+      "kubetest.diffResources",
+      "ci-kubernetes-e2e-gci-gce-slow.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-16T171431Z/ci-kubernetes-e2e-gci-gce-slow/2133187725010931712",
+    "run": "2026-12-16T171431Z",
+    "files": [
+      "runs/2026-12/2026-12-16T171431Z/ci-kubernetes-e2e-gci-gce-slow/2133187725010931712/build-log.txt.gz",
+      "runs/2026-12/2026-12-16T171431Z/ci-kubernetes-e2e-gci-gce-slow/2133187725010931712/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 155491,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2133187725010931712"
+  },
+  {
+    "time": 1797413398,
+    "job": "ci-kubernetes-integration-arm64-master",
+    "build": "2133132359896141824",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-arm64-master"
+    ],
+    "red_tests": [
+      "[sig-api-machinery] k8s.io/apiextensions-apiserver/test/integration.conversion",
+      "ci-kubernetes-integration-arm64-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-16T171431Z/ci-kubernetes-integration-arm64-master/2133132359896141824",
+    "run": "2026-12-16T171431Z",
+    "files": [
+      "runs/2026-12/2026-12-16T171431Z/ci-kubernetes-integration-arm64-master/2133132359896141824/build-log.txt.gz",
+      "runs/2026-12/2026-12-16T171431Z/ci-kubernetes-integration-arm64-master/2133132359896141824/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 1589099,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2133132359896141824"
+  },
+  {
+    "time": 1797409864,
+    "job": "ci-kubernetes-e2e-kubeadm-kinder-latest-on-1-38",
+    "build": "2133117511888015360",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#kubeadm-kinder-latest-on-1-38"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-api-machinery] Servers with support for API chunking should support continue listing from the last key if the original version has been compacted away, though the list is inconsistent [Conformance] [Slow]",
+      "task-07-e2e",
+      "ci-kubernetes-e2e-kubeadm-kinder-latest-on-1-38.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-16T171431Z/ci-kubernetes-e2e-kubeadm-kinder-latest-on-1-38/2133117511888015360",
+    "run": "2026-12-16T171431Z",
+    "files": [
+      "runs/2026-12/2026-12-16T171431Z/ci-kubernetes-e2e-kubeadm-kinder-latest-on-1-38/2133117511888015360/build-log.txt.gz",
+      "runs/2026-12/2026-12-16T171431Z/ci-kubernetes-e2e-kubeadm-kinder-latest-on-1-38/2133117511888015360/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 424527,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-latest-on-1-38/2133117511888015360"
+  },
+  {
+    "time": 1797407531,
+    "job": "ci-kubernetes-e2e-kind-alpha-beta-enabled",
+    "build": "2133107698508500992",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#kind-master-alpha-beta-enabled"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] ConfigMap should be consumable from pods in volume with mappings as non-root with FSGroup [LinuxOnly] [NodeConformance]",
+      "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: local] [LocalVolumeType: tmpfs] [Testpattern: Pre-provisioned PV (default fs)] subPath should be able to unmount after the subpath directory is deleted [LinuxOnly]",
+      "ci-kubernetes-e2e-kind-alpha-beta-enabled.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-16T171431Z/ci-kubernetes-e2e-kind-alpha-beta-enabled/2133107698508500992",
+    "run": "2026-12-16T171431Z",
+    "files": [
+      "runs/2026-12/2026-12-16T171431Z/ci-kubernetes-e2e-kind-alpha-beta-enabled/2133107698508500992/build-log.txt.gz",
+      "runs/2026-12/2026-12-16T171431Z/ci-kubernetes-e2e-kind-alpha-beta-enabled/2133107698508500992/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 310075,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2133107698508500992"
+  },
+  {
+    "time": 1797400673,
+    "job": "ci-node-crio-conformance",
+    "build": "2133079007975968768",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#ci-node-crio-conformance"
+    ],
+    "red_tests": [
+      "kubetest2.Test",
+      "ci-node-crio-conformance.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-16T171431Z/ci-node-crio-conformance/2133079007975968768",
+    "run": "2026-12-16T171431Z",
+    "files": [
+      "runs/2026-12/2026-12-16T171431Z/ci-node-crio-conformance/2133079007975968768/build-log.txt.gz",
+      "runs/2026-12/2026-12-16T171431Z/ci-node-crio-conformance/2133079007975968768/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 119106,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2133079007975968768"
+  },
+  {
     "time": 1797389521,
     "job": "ci-kubernetes-e2e-kind",
     "build": "2133032198402478080",
@@ -843,7 +991,7 @@
     "remote": [],
     "bytes": 333929,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -871,7 +1019,7 @@
     "remote": [],
     "bytes": 494294,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -900,7 +1048,7 @@
     "remote": [],
     "bytes": 348433,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -929,7 +1077,7 @@
     "remote": [],
     "bytes": 673879,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -957,7 +1105,7 @@
     "remote": [],
     "bytes": 499197,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -987,7 +1135,7 @@
     "remote": [],
     "bytes": 244951,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1016,7 +1164,7 @@
     "remote": [],
     "bytes": 257945,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,

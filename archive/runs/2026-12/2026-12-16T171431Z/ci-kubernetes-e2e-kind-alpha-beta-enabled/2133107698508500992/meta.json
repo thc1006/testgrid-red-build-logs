@@ -1,0 +1,71 @@
+{
+  "job": "ci-kubernetes-e2e-kind-alpha-beta-enabled",
+  "build": "2133107698508500992",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled",
+  "started": 1797407531,
+  "created": 1797407481,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kind-master-alpha-beta-enabled",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] ConfigMap should be consumable from pods in volume with mappings as non-root with FSGroup [LinuxOnly] [NodeConformance]",
+          "status": "FAIL",
+          "message": "[FAILED] failed to get logs from pod-configmaps-7550f3cc-fb43-4f20-bd2...s/test/e2e/framework/pod/output/output.go:281 @ 12/16/26 08:07:11.658\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: local] [LocalVolumeType: tmpfs] [Testpattern: Pre-provisioned PV (default fs)] subPath should be able to unmount after the subpath directory is deleted [LinuxOnly]",
+          "status": "FAIL",
+          "message": "[FAILED] while waiting for pod to be running: Told to stop trying afte...tes/test/e2e/storage/testsuites/subpath.go:478 @ 12/16/26 08:07:14.65\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-alpha-beta-enabled.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797409157,
+  "commits": {
+    "kubernetes/kubernetes": "b63bb470f728d1215ebf2aa9c11c91ca3cdcd210"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2133107698508500992",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2133107698508500992/build-log.txt",
+  "log": {
+    "bytes": 207344,
+    "md5": "139a003653874b6609547c1cf8c694eb",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 28501,
+    "gcs": {
+      "generation": "1797409175755592",
+      "md5": "139a003653874b6609547c1cf8c694eb",
+      "crc32c": "e42b3b22",
+      "bytes": 207344,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 102731,
+    "md5": "1af6e8c9065b8eee836546b69a9b8756",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 13491,
+    "gcs": {
+      "generation": "1797409178482457",
+      "md5": "1af6e8c9065b8eee836546b69a9b8756",
+      "crc32c": "44b37090",
+      "bytes": 102731,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-16T171431Z",
+  "archived_at": 1797441271.0,
+  "settled": true,
+  "final": false
+}
