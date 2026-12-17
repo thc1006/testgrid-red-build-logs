@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-alpha-beta-enabled",
+  "build": "2133320098444742656",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled",
+  "started": 1797458152,
+  "created": 1797458121,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kind-master-alpha-beta-enabled",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS with Single PV - PVC pairs create a PVC and use it multiple times in a single pod",
+          "status": "FAIL",
+          "message": "[FAILED] pod \"pvc-tester-5nssj\" failed to reach Success: Timed out aft...es/test/e2e/storage/persistent_volumes.go:232 @ 12/16/26 22:18:16.862\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-alpha-beta-enabled.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797459818,
+  "commits": {
+    "kubernetes/kubernetes": "d366259ba4164ae082f22f67371dc8d38a281173"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2133320098444742656",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2133320098444742656/build-log.txt",
+  "log": {
+    "bytes": 148297,
+    "md5": "e3c50423c92dfb371a6765727084a277",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 22822,
+    "gcs": {
+      "generation": "1797459831730339",
+      "md5": "e3c50423c92dfb371a6765727084a277",
+      "crc32c": "5e725fe2",
+      "bytes": 148297,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 98619,
+    "md5": "b5b257bdb48cbcdf9d429140e29527c5",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12793,
+    "gcs": {
+      "generation": "1797459834554209",
+      "md5": "b5b257bdb48cbcdf9d429140e29527c5",
+      "crc32c": "b2010bd1",
+      "bytes": 98619,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-17T000522Z",
+  "archived_at": 1797465922.0,
+  "settled": false,
+  "final": false
+}

@@ -1,5 +1,121 @@
 [
   {
+    "time": 1797458152,
+    "job": "ci-kubernetes-e2e-kind-alpha-beta-enabled",
+    "build": "2133320098444742656",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#kind-master-alpha-beta-enabled"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS with Single PV - PVC pairs create a PVC and use it multiple times in a single pod",
+      "ci-kubernetes-e2e-kind-alpha-beta-enabled.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-17T000522Z/ci-kubernetes-e2e-kind-alpha-beta-enabled/2133320098444742656",
+    "run": "2026-12-17T000522Z",
+    "files": [
+      "runs/2026-12/2026-12-17T000522Z/ci-kubernetes-e2e-kind-alpha-beta-enabled/2133320098444742656/build-log.txt.gz",
+      "runs/2026-12/2026-12-17T000522Z/ci-kubernetes-e2e-kind-alpha-beta-enabled/2133320098444742656/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 246916,
+    "settled": false,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2133320098444742656"
+  },
+  {
+    "time": 1797446990,
+    "job": "ci-kubernetes-e2e-kind-ipv6",
+    "build": "2133273277743763456",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-ipv6-master"
+    ],
+    "red_tests": [
+      "ci-kubernetes-e2e-kind-ipv6.Overall"
+    ],
+    "red_test_count": 1,
+    "dir": "runs/2026-12/2026-12-17T000522Z/ci-kubernetes-e2e-kind-ipv6/2133273277743763456",
+    "run": "2026-12-17T000522Z",
+    "files": [
+      "runs/2026-12/2026-12-17T000522Z/ci-kubernetes-e2e-kind-ipv6/2133273277743763456/build-log.txt.gz",
+      "runs/2026-12/2026-12-17T000522Z/ci-kubernetes-e2e-kind-ipv6/2133273277743763456/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 126004,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2133273277743763456"
+  },
+  {
+    "time": 1797445734,
+    "job": "ci-kubernetes-e2e-gce-cos-alphafeatures-master",
+    "build": "2133268005797236736",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-cos-alphafeatures-master"
+    ],
+    "red_tests": [
+      "kubetest.TearDown",
+      "kubetest.Timeout",
+      "ci-kubernetes-e2e-gce-cos-alphafeatures-master.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-17T000522Z/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2133268005797236736",
+    "run": "2026-12-17T000522Z",
+    "files": [
+      "runs/2026-12/2026-12-17T000522Z/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2133268005797236736/build-log.txt.gz",
+      "runs/2026-12/2026-12-17T000522Z/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2133268005797236736/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 132236,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2133268005797236736"
+  },
+  {
+    "time": 1797442624,
+    "job": "ci-kubernetes-integration-arm64-master",
+    "build": "2133254918348214272",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-arm64-master"
+    ],
+    "red_tests": [
+      "[sig-api-machinery] k8s.io/apiextensions-apiserver/test.integration",
+      "ci-kubernetes-integration-arm64-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-17T000522Z/ci-kubernetes-integration-arm64-master/2133254918348214272",
+    "run": "2026-12-17T000522Z",
+    "files": [
+      "runs/2026-12/2026-12-17T000522Z/ci-kubernetes-integration-arm64-master/2133254918348214272/build-log.txt.gz",
+      "runs/2026-12/2026-12-17T000522Z/ci-kubernetes-integration-arm64-master/2133254918348214272/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 280062,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2133254918348214272"
+  },
+  {
     "time": 1797426561,
     "job": "ci-kubernetes-e2e-gci-gce-slow",
     "build": "2133187725010931712",
@@ -658,7 +774,7 @@
     "remote": [],
     "bytes": 329933,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -687,7 +803,7 @@
     "remote": [],
     "bytes": 325815,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -746,7 +862,7 @@
     "remote": [],
     "bytes": 119751,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -776,7 +892,7 @@
     "remote": [],
     "bytes": 210559,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -805,7 +921,7 @@
     "remote": [],
     "bytes": 331738,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -835,7 +951,7 @@
     "remote": [],
     "bytes": 235328,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -865,7 +981,7 @@
     "remote": [],
     "bytes": 2022362,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -898,7 +1014,7 @@
     "remote": [],
     "bytes": 196954,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -928,7 +1044,7 @@
     "remote": [],
     "bytes": 200463,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -958,7 +1074,7 @@
     "remote": [],
     "bytes": 2024772,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
