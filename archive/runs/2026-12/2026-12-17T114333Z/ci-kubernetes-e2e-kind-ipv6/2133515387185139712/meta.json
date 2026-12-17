@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-ipv6",
+  "build": "2133515387185139712",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6",
+  "started": 1797504724,
+  "created": 1797504681,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-ipv6-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] Volume metrics Ephemeral should create prometheus metrics for volume provisioning and attach/detach",
+          "status": "FAIL",
+          "message": "[FAILED] Unable to get updated metrics for plugin csi-hostpath-volume-...rnetes/test/e2e/storage/volume_metrics.go:624 @ 12/17/26 11:37:15.175\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-ipv6.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797507516,
+  "commits": {
+    "kubernetes/kubernetes": "0e29604183f53c11154cbe6d48b7a4ab79f06fd4"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2133515387185139712",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2133515387185139712/build-log.txt",
+  "log": {
+    "bytes": 161902,
+    "md5": "1fb6ca9256cd8a9bcf43e32e30ceec66",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 21992,
+    "gcs": {
+      "generation": "1797507532854794",
+      "md5": "1fb6ca9256cd8a9bcf43e32e30ceec66",
+      "crc32c": "2c2ec182",
+      "bytes": 161902,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 99077,
+    "md5": "beb8abbd5443ca8e3c85ff6032cf8bd7",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12919,
+    "gcs": {
+      "generation": "1797507535150279",
+      "md5": "beb8abbd5443ca8e3c85ff6032cf8bd7",
+      "crc32c": "4eb0e398",
+      "bytes": 99077,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-17T114333Z",
+  "archived_at": 1797507813.0,
+  "settled": false,
+  "final": false
+}

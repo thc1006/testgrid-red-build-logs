@@ -1,0 +1,68 @@
+{
+  "job": "ci-node-e2e-containerd-2-4-ubuntu-dra",
+  "build": "2133502049076121600",
+  "query": "kubernetes-ci-logs/logs/ci-node-e2e-containerd-2-4-ubuntu-dra",
+  "started": 1797501509,
+  "created": 1797501501,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "ci-node-e2e-containerd-2-4-ubuntu-dra",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-node-e2e-containerd-2-4-ubuntu-dra.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest2.Test",
+          "status": "FAIL",
+          "message": "exit status 255"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797501550,
+  "commits": {
+    "containerd/containerd": "5c22f1750fc9ac4cb8e00cf9c49b1619655a472a",
+    "kubernetes/test-infra": "d13bc37654d76f1be31f36f961b93371f98fa31e"
+  },
+  "job_version": "v1.39.0-alpha.0.255+0e29604183f53c",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-e2e-containerd-2-4-ubuntu-dra/2133502049076121600",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-node-e2e-containerd-2-4-ubuntu-dra/2133502049076121600/build-log.txt",
+  "log": {
+    "bytes": 52121,
+    "md5": "90ddac66c031184b876e255397c4843b",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 11190,
+    "gcs": {
+      "generation": "1797501550640738",
+      "md5": "90ddac66c031184b876e255397c4843b",
+      "crc32c": "4536eeb7",
+      "bytes": 52121,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 101960,
+    "md5": "6245e233e96fb4a744d5127a61a3d450",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 13116,
+    "gcs": {
+      "generation": "1797501552348019",
+      "md5": "6245e233e96fb4a744d5127a61a3d450",
+      "crc32c": "ad78d041",
+      "bytes": 101960,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": true,
+  "archived_by_run": "2026-12-17T114333Z",
+  "archived_at": 1797507813.0,
+  "settled": false,
+  "final": false
+}

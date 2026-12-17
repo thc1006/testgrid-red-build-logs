@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-unit",
+  "build": "2133513375009738752",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-unit",
+  "started": 1797504233,
+  "created": 1797504202,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "ci-kubernetes-unit",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "[sig-api-machinery] k8s.io/apimachinery/pkg/util.net",
+          "status": "FAIL",
+          "message": "Failed\n=== RUN   TestIsConnectionReset\n    util_test.go:199: expected ...ead: connection reset by peer\n--- FAIL: TestIsConnectionReset (1.02s)\n"
+        },
+        {
+          "test": "ci-kubernetes-unit.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797505705,
+  "commits": {
+    "kubernetes/kubernetes": "0e29604183f53c11154cbe6d48b7a4ab79f06fd4"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-unit/2133513375009738752",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-unit/2133513375009738752/build-log.txt",
+  "log": {
+    "bytes": 235284,
+    "md5": "33fce93b181f8805424124a0b01d7361",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 32704,
+    "gcs": {
+      "generation": "1797505705949044",
+      "md5": "33fce93b181f8805424124a0b01d7361",
+      "crc32c": "8c7c4b59",
+      "bytes": 235284,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 95473,
+    "md5": "2a990578e3560d27a33f4b8281f661ff",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11941,
+    "gcs": {
+      "generation": "1797505707946268",
+      "md5": "2a990578e3560d27a33f4b8281f661ff",
+      "crc32c": "ca6bca4f",
+      "bytes": 95473,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-17T114333Z",
+  "archived_at": 1797507813.0,
+  "settled": false,
+  "final": false
+}
