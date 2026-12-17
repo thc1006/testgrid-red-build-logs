@@ -63,6 +63,9 @@
   "node_e2e": true,
   "archived_by_run": "2026-12-17T114333Z",
   "archived_at": 1797507813.0,
-  "settled": false,
-  "final": false
+  "settled": true,
+  "final": false,
+  "artifacts_asset": {
+    "members": []
+  }
 }
