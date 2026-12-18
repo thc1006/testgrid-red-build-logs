@@ -1,0 +1,64 @@
+{
+  "job": "ci-kubernetes-e2e-kind-alpha-beta-enabled",
+  "build": "2134016947405197312",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled",
+  "started": 1797624338,
+  "created": 1797624263,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kind-master-alpha-beta-enabled",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-kind-alpha-beta-enabled.Overall",
+          "status": "FAIL",
+          "message": "Build failed outside of test results"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-alpha-beta-enabled.Pod",
+          "status": "FAIL",
+          "message": "pod could not initialize: containers with incomplete status: [initupload place-entrypoint]"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797624338,
+  "commits": {},
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2134016947405197312",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2134016947405197312/build-log.txt",
+  "log": {
+    "bytes": 1482,
+    "md5": "6ee6755f38e7f3e4377644c5b9dfd9ad",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 702,
+    "gcs": {
+      "generation": "1797624338470673",
+      "md5": "6ee6755f38e7f3e4377644c5b9dfd9ad",
+      "crc32c": "5cef4481",
+      "bytes": 1482,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 82171,
+    "md5": "b740747ac5f45778f1062d87789ff8ce",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11307,
+    "gcs": {
+      "generation": "1797624340944852",
+      "md5": "b740747ac5f45778f1062d87789ff8ce",
+      "crc32c": "2b244f6b",
+      "bytes": 82171,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-18T234448Z",
+  "archived_at": 1797637488.0,
+  "settled": true,
+  "final": false
+}

@@ -1,0 +1,64 @@
+{
+  "job": "ci-kubernetes-e2e-gce-cos-slow-master",
+  "build": "2134015690829467648",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-slow-master",
+  "started": 1797623996,
+  "created": 1797623963,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "gce-cos-slow-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-gce-cos-slow-master.Overall",
+          "status": "FAIL",
+          "message": "Build failed outside of test results"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gce-cos-slow-master.Pod",
+          "status": "FAIL",
+          "message": "pod could not initialize: containers with incomplete status: [initupload place-entrypoint]"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797623996,
+  "commits": {},
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-slow-master/2134015690829467648",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-slow-master/2134015690829467648/build-log.txt",
+  "log": {
+    "bytes": 77370,
+    "md5": "150d258ed303bb16563f27b822d1389a",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 8757,
+    "gcs": {
+      "generation": "1797623997128044",
+      "md5": "150d258ed303bb16563f27b822d1389a",
+      "crc32c": "e66dab19",
+      "bytes": 77370,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 83843,
+    "md5": "8a231629ce32416f689f48282a26c9cd",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11233,
+    "gcs": {
+      "generation": "1797623999403671",
+      "md5": "8a231629ce32416f689f48282a26c9cd",
+      "crc32c": "167baa2e",
+      "bytes": 83843,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-18T234448Z",
+  "archived_at": 1797637488.0,
+  "settled": true,
+  "final": false
+}

@@ -68,5 +68,5 @@
   "archived_by_run": "2026-12-17T000522Z",
   "archived_at": 1797465922.0,
   "settled": true,
-  "final": false
+  "final": true
 }

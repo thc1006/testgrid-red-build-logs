@@ -1,0 +1,64 @@
+{
+  "job": "ci-kubernetes-build-fast",
+  "build": "2134016947212259328",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-build-fast",
+  "started": 1797624345,
+  "created": 1797624262,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "build-master-fast",
+      "tab_status": "PASSING",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-build-fast.Overall",
+          "status": "FAIL",
+          "message": "Build failed outside of test results"
+        },
+        {
+          "test": "ci-kubernetes-build-fast.Pod",
+          "status": "FAIL",
+          "message": "pod could not initialize: containers with incomplete status: [initupload place-entrypoint]"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797624345,
+  "commits": {},
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-build-fast/2134016947212259328",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-build-fast/2134016947212259328/build-log.txt",
+  "log": {
+    "bytes": 1671,
+    "md5": "d90ad7d9ef39f8c77c3973c45d84a304",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 787,
+    "gcs": {
+      "generation": "1797624345324261",
+      "md5": "d90ad7d9ef39f8c77c3973c45d84a304",
+      "crc32c": "beb70459",
+      "bytes": 1671,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 83679,
+    "md5": "e7f0e93e9e3d8ccfbedf1f8d0b2eb06c",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11135,
+    "gcs": {
+      "generation": "1797624347647270",
+      "md5": "e7f0e93e9e3d8ccfbedf1f8d0b2eb06c",
+      "crc32c": "52b3f344",
+      "bytes": 83679,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-18T234448Z",
+  "archived_at": 1797637488.0,
+  "settled": true,
+  "final": false
+}

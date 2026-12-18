@@ -1,0 +1,64 @@
+{
+  "job": "ci-kubernetes-integration-arm64-master",
+  "build": "2134015186619600896",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master",
+  "started": 1797623926,
+  "created": 1797623843,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "integration-arm64-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-integration-arm64-master.Overall",
+          "status": "FAIL",
+          "message": "Build failed outside of test results"
+        },
+        {
+          "test": "ci-kubernetes-integration-arm64-master.Pod",
+          "status": "FAIL",
+          "message": "pod could not initialize: containers with incomplete status: [initupload place-entrypoint]"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797623926,
+  "commits": {},
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2134015186619600896",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2134015186619600896/build-log.txt",
+  "log": {
+    "bytes": 1630,
+    "md5": "dbce308bb84f43e3a756b1e31b811477",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 794,
+    "gcs": {
+      "generation": "1797623927319464",
+      "md5": "dbce308bb84f43e3a756b1e31b811477",
+      "crc32c": "1ccb830b",
+      "bytes": 1630,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 79475,
+    "md5": "30988c22181e36719b774d82521ef721",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 10899,
+    "gcs": {
+      "generation": "1797623929562463",
+      "md5": "30988c22181e36719b774d82521ef721",
+      "crc32c": "e780178a",
+      "bytes": 79475,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-18T234448Z",
+  "archived_at": 1797637488.0,
+  "settled": true,
+  "final": false
+}

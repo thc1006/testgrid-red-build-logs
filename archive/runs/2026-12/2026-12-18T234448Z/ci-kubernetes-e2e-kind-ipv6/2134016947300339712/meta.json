@@ -1,0 +1,64 @@
+{
+  "job": "ci-kubernetes-e2e-kind-ipv6",
+  "build": "2134016947300339712",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6",
+  "started": 1797624349,
+  "created": 1797624263,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-ipv6-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-kind-ipv6.Overall",
+          "status": "FAIL",
+          "message": "Build failed outside of test results"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-ipv6.Pod",
+          "status": "FAIL",
+          "message": "pod could not initialize: containers with incomplete status: [initupload place-entrypoint]"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797624349,
+  "commits": {},
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2134016947300339712",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2134016947300339712/build-log.txt",
+  "log": {
+    "bytes": 1629,
+    "md5": "3038e9506a7b7f45a2d9b16dc5c06e99",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 798,
+    "gcs": {
+      "generation": "1797624349715778",
+      "md5": "3038e9506a7b7f45a2d9b16dc5c06e99",
+      "crc32c": "82b2d4da",
+      "bytes": 1629,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 81056,
+    "md5": "cd324d95321cc28d4a9f7c23b54723ba",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11295,
+    "gcs": {
+      "generation": "1797624351918843",
+      "md5": "cd324d95321cc28d4a9f7c23b54723ba",
+      "crc32c": "e5459600",
+      "bytes": 81056,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-18T234448Z",
+  "archived_at": 1797637488.0,
+  "settled": true,
+  "final": false
+}

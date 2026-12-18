@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-ipv6",
+  "build": "2134047399352471552",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6",
+  "started": 1797631555,
+  "created": 1797631523,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-ipv6-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] CSI Mock volume expansion Expansion with recovery should allow recovery if controller expansion fails with final error",
+          "status": "FAIL",
+          "message": "[FAILED] While waiting for PV resize to finish: error while waiting fo...2e/storage/csimock/csi_volume_expansion.go:852 @ 12/18/26 22:22:00.18\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-ipv6.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797633289,
+  "commits": {
+    "kubernetes/kubernetes": "e7c1c2d0cb40dbb195d7cf5abed106b506b0e7ad"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2134047399352471552",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2134047399352471552/build-log.txt",
+  "log": {
+    "bytes": 212161,
+    "md5": "3441e23c7a66847b73c977f24612fa5b",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 27138,
+    "gcs": {
+      "generation": "1797633303999542",
+      "md5": "3441e23c7a66847b73c977f24612fa5b",
+      "crc32c": "a01cd6bf",
+      "bytes": 212161,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 99842,
+    "md5": "ee182ee7510234a3dc046b7f21c88183",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12761,
+    "gcs": {
+      "generation": "1797633305962561",
+      "md5": "ee182ee7510234a3dc046b7f21c88183",
+      "crc32c": "fc4ce31c",
+      "bytes": 99842,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-18T234448Z",
+  "archived_at": 1797637488.0,
+  "settled": false,
+  "final": false
+}

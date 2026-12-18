@@ -1,0 +1,67 @@
+{
+  "job": "ci-kubernetes-node-e2e-containerd",
+  "build": "2134014933531103232",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-node-e2e-containerd",
+  "started": 1797623863,
+  "created": 1797623782,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "ci-node-e2e",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-node-e2e-containerd.Overall",
+          "status": "FAIL",
+          "message": "Build failed outside of test results"
+        },
+        {
+          "test": "ci-kubernetes-node-e2e-containerd.Pod",
+          "status": "FAIL",
+          "message": "pod could not initialize: containers with incomplete status: [initupload place-entrypoint]"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797623863,
+  "commits": {},
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-node-e2e-containerd/2134014933531103232",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-node-e2e-containerd/2134014933531103232/build-log.txt",
+  "log": {
+    "bytes": 3431,
+    "md5": "449e247b3109e33d2f84630cb819d3f8",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 934,
+    "gcs": {
+      "generation": "1797623863507389",
+      "md5": "449e247b3109e33d2f84630cb819d3f8",
+      "crc32c": "26f04503",
+      "bytes": 3431,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 81397,
+    "md5": "440af3b72c7939b245af6559a9c54e91",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11071,
+    "gcs": {
+      "generation": "1797623865781890",
+      "md5": "440af3b72c7939b245af6559a9c54e91",
+      "crc32c": "eaa3b485",
+      "bytes": 81397,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": true,
+  "archived_by_run": "2026-12-18T234448Z",
+  "archived_at": 1797637488.0,
+  "settled": true,
+  "final": false,
+  "artifacts_asset": {
+    "members": []
+  }
+}
