@@ -1,0 +1,71 @@
+{
+  "job": "ci-node-e2e-containerd-2-4-cos-dra",
+  "build": "2133592648798179328",
+  "query": "kubernetes-ci-logs/logs/ci-node-e2e-containerd-2-4-cos-dra",
+  "started": 1797523111,
+  "created": 1797523102,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "ci-node-e2e-containerd-2-4-cos-dra",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-node-e2e-containerd-2-4-cos-dra.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest2.Test",
+          "status": "FAIL",
+          "message": "exit status 255"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797524385,
+  "commits": {
+    "containerd/containerd": "5c22f1750fc9ac4cb8e00cf9c49b1619655a472a",
+    "kubernetes/test-infra": "3ec31ec7bf1c4a40b6f83020a0bbb9b65e106d9a"
+  },
+  "job_version": "v1.39.0-alpha.0.263+c70ccf7c8f1927",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-e2e-containerd-2-4-cos-dra/2133592648798179328",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-node-e2e-containerd-2-4-cos-dra/2133592648798179328/build-log.txt",
+  "log": {
+    "bytes": 57513,
+    "md5": "e68c143148d5bf40b9ed7e2256f43356",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 9355,
+    "gcs": {
+      "generation": "1797524385519859",
+      "md5": "e68c143148d5bf40b9ed7e2256f43356",
+      "crc32c": "b4388e6f",
+      "bytes": 57513,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 103301,
+    "md5": "0723d65b0065fcb6e6b58e2845ed10ba",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12984,
+    "gcs": {
+      "generation": "1797524388082606",
+      "md5": "0723d65b0065fcb6e6b58e2845ed10ba",
+      "crc32c": "72edb0ce",
+      "bytes": 103301,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": true,
+  "archived_by_run": "2026-12-18T003547Z",
+  "archived_at": 1797554147.0,
+  "settled": true,
+  "final": false,
+  "artifacts_asset": {
+    "members": []
+  }
+}

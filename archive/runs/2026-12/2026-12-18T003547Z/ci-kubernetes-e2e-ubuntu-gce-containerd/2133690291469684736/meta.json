@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "build": "2133690291469684736",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "started": 1797546383,
+  "created": 1797546382,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-ubuntu-master-containerd",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-api-machinery] Garbage collector should support orphan deletion of custom resources",
+          "status": "FAIL",
+          "message": "[FAILED] Told to stop trying after 0.005s.\nUnexpected final error whil...st/e2e/apimachinery/garbage_collector.go:1116 @ 12/17/26 22:41:03.341\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797548626,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.289+6d33c9c23c41dd",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2133690291469684736",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2133690291469684736/build-log.txt",
+  "log": {
+    "bytes": 130878,
+    "md5": "c1a138d1c73e40b3cecce8516d300515",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 21880,
+    "gcs": {
+      "generation": "1797548638816994",
+      "md5": "c1a138d1c73e40b3cecce8516d300515",
+      "crc32c": "2d53ac59",
+      "bytes": 130878,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 91799,
+    "md5": "0fae2a3690cee70ecaea8fdb5dbc023d",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12261,
+    "gcs": {
+      "generation": "1797548641223758",
+      "md5": "0fae2a3690cee70ecaea8fdb5dbc023d",
+      "crc32c": "e6de60e0",
+      "bytes": 91799,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-18T003547Z",
+  "archived_at": 1797554147.0,
+  "settled": false,
+  "final": false
+}

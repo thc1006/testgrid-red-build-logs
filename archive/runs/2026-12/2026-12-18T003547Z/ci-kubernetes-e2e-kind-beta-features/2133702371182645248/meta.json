@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-beta-features",
+  "build": "2133702371182645248",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features",
+  "started": 1797549296,
+  "created": 1797549262,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master-beta-features",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-api-machinery] Garbage collector should support orphan deletion of custom resources",
+          "status": "FAIL",
+          "message": "[FAILED] Told to stop trying after 0.100s.\nUnexpected final error whil...st/e2e/apimachinery/garbage_collector.go:1116 @ 12/17/26 23:32:55.632\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-beta-features.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797550996,
+  "commits": {
+    "kubernetes/kubernetes": "6d33c9c23c41dd1e9dec5105076557087c7988fd"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2133702371182645248",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2133702371182645248/build-log.txt",
+  "log": {
+    "bytes": 117767,
+    "md5": "30594904ca7fdeb97f32f3a6af2f342b",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 18747,
+    "gcs": {
+      "generation": "1797551010453347",
+      "md5": "30594904ca7fdeb97f32f3a6af2f342b",
+      "crc32c": "aad1b30d",
+      "bytes": 117767,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 100708,
+    "md5": "58aeff2b6571d91ce50c503fb92edc00",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12882,
+    "gcs": {
+      "generation": "1797551013302229",
+      "md5": "58aeff2b6571d91ce50c503fb92edc00",
+      "crc32c": "9381a1aa",
+      "bytes": 100708,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-18T003547Z",
+  "archived_at": 1797554147.0,
+  "settled": false,
+  "final": false
+}
