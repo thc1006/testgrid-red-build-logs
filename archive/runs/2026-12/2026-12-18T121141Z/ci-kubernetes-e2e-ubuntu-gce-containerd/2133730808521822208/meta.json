@@ -1,0 +1,217 @@
+{
+  "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "build": "2133730808521822208",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "started": 1797556042,
+  "created": 1797556042,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-ubuntu-master-containerd",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Up",
+          "status": "FAIL",
+          "message": "error during ./hack/e2e-internal/e2e-up.sh: exit status 2"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797557004,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.291+241d4f5fce8a34",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2133730808521822208",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2133730808521822208/build-log.txt",
+  "log": {
+    "bytes": 42568,
+    "md5": "e200a0e7fb6c265f645a513d04226025",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 9346,
+    "gcs": {
+      "generation": "1797557005053746",
+      "md5": "e200a0e7fb6c265f645a513d04226025",
+      "crc32c": "de2ab5f9",
+      "bytes": 42568,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 87638,
+    "md5": "266c67b3683bcdba65c20d53d23ffda7",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11881,
+    "gcs": {
+      "generation": "1797557007113800",
+      "md5": "266c67b3683bcdba65c20d53d23ffda7",
+      "crc32c": "6ef18da0",
+      "bytes": 87638,
+      "encoding": "identity"
+    }
+  },
+  "artifacts": [
+    {
+      "path": "artifacts/bootstrap-e2e-master/containerd.log",
+      "bytes": 22542,
+      "md5": "1a77bb59708845da201c6a429eaa57da",
+      "verified": true,
+      "file": "bootstrap-e2e-master.containerd.log.gz",
+      "file_bytes": 3098,
+      "gcs": {
+        "generation": "1797557004835288",
+        "md5": "1a77bb59708845da201c6a429eaa57da",
+        "crc32c": "066fb25f",
+        "bytes": 22542,
+        "encoding": "identity"
+      }
+    },
+    {
+      "path": "artifacts/bootstrap-e2e-master/kube-master-configuration.log",
+      "bytes": 17,
+      "md5": "cdfc37141b925a27919a83355bf842dd",
+      "verified": true,
+      "file": "bootstrap-e2e-master.kube-master-configuration.log.gz",
+      "file_bytes": 88,
+      "gcs": {
+        "generation": "1797557004547593",
+        "md5": "cdfc37141b925a27919a83355bf842dd",
+        "crc32c": "4cbc7ffc",
+        "bytes": 17,
+        "encoding": "identity"
+      }
+    },
+    {
+      "path": "artifacts/bootstrap-e2e-master/kube-master-installation.log",
+      "bytes": 18557,
+      "md5": "52546057a73de1fa3801fc3781c6e87b",
+      "verified": true,
+      "file": "bootstrap-e2e-master.kube-master-installation.log.gz",
+      "file_bytes": 2243,
+      "gcs": {
+        "generation": "1797557004594167",
+        "md5": "52546057a73de1fa3801fc3781c6e87b",
+        "crc32c": "77402dfb",
+        "bytes": 18557,
+        "encoding": "identity"
+      }
+    },
+    {
+      "path": "artifacts/bootstrap-e2e-master/serial-1.log",
+      "bytes": 364695,
+      "md5": "6bd858eed7d503a012cae68b41e061ce",
+      "verified": true,
+      "file": "bootstrap-e2e-master.serial-1.log.gz",
+      "file_bytes": 66817,
+      "gcs": {
+        "generation": "1797557004416089",
+        "md5": "6bd858eed7d503a012cae68b41e061ce",
+        "crc32c": "ad2751db",
+        "bytes": 364695,
+        "encoding": "identity"
+      }
+    },
+    {
+      "path": "artifacts/bootstrap-e2e-minion-group-nt5l/kube-node-configuration.log",
+      "bytes": 23568,
+      "md5": "8c63ea44bbb53feb06697c3f16abd14a",
+      "verified": true,
+      "file": "bootstrap-e2e-minion-group-nt5l.kube-node-configuration.log.gz",
+      "file_bytes": 2206,
+      "gcs": {
+        "generation": "1797557004924770",
+        "md5": "8c63ea44bbb53feb06697c3f16abd14a",
+        "crc32c": "5d0a41ff",
+        "bytes": 23568,
+        "encoding": "identity"
+      }
+    },
+    {
+      "path": "artifacts/bootstrap-e2e-minion-group-nt5l/kube-node-installation.log",
+      "bytes": 24028,
+      "md5": "800e08a36ccf4a8c7ffaf388e4f67ab4",
+      "verified": true,
+      "file": "bootstrap-e2e-minion-group-nt5l.kube-node-installation.log.gz",
+      "file_bytes": 3426,
+      "gcs": {
+        "generation": "1797557004772161",
+        "md5": "800e08a36ccf4a8c7ffaf388e4f67ab4",
+        "crc32c": "24c22d15",
+        "bytes": 24028,
+        "encoding": "identity"
+      }
+    },
+    {
+      "path": "artifacts/bootstrap-e2e-minion-group-t66d/kube-node-configuration.log",
+      "bytes": 23567,
+      "md5": "7b840d8fdc8beefdcea834c3d224b4be",
+      "verified": true,
+      "file": "bootstrap-e2e-minion-group-t66d.kube-node-configuration.log.gz",
+      "file_bytes": 2206,
+      "gcs": {
+        "generation": "1797557004827200",
+        "md5": "7b840d8fdc8beefdcea834c3d224b4be",
+        "crc32c": "07ff31a5",
+        "bytes": 23567,
+        "encoding": "identity"
+      }
+    },
+    {
+      "path": "artifacts/bootstrap-e2e-minion-group-t66d/kube-node-installation.log",
+      "bytes": 24224,
+      "md5": "8b73dcd361bfad1c127bd72ad803791c",
+      "verified": true,
+      "file": "bootstrap-e2e-minion-group-t66d.kube-node-installation.log.gz",
+      "file_bytes": 3497,
+      "gcs": {
+        "generation": "1797557004715548",
+        "md5": "8b73dcd361bfad1c127bd72ad803791c",
+        "crc32c": "a5da2765",
+        "bytes": 24224,
+        "encoding": "identity"
+      }
+    },
+    {
+      "path": "artifacts/bootstrap-e2e-minion-group-v5j9/kube-node-configuration.log",
+      "bytes": 23572,
+      "md5": "0e374823359e840ffdd0aa50b6a108fb",
+      "verified": true,
+      "file": "bootstrap-e2e-minion-group-v5j9.kube-node-configuration.log.gz",
+      "file_bytes": 2187,
+      "gcs": {
+        "generation": "1797557004887283",
+        "md5": "0e374823359e840ffdd0aa50b6a108fb",
+        "crc32c": "afdc7037",
+        "bytes": 23572,
+        "encoding": "identity"
+      }
+    },
+    {
+      "path": "artifacts/bootstrap-e2e-minion-group-v5j9/kube-node-installation.log",
+      "bytes": 24030,
+      "md5": "ac85f53ec2caff82a106faefce2af912",
+      "verified": true,
+      "file": "bootstrap-e2e-minion-group-v5j9.kube-node-installation.log.gz",
+      "file_bytes": 3401,
+      "gcs": {
+        "generation": "1797557004458760",
+        "md5": "ac85f53ec2caff82a106faefce2af912",
+        "crc32c": "877fc856",
+        "bytes": 24030,
+        "encoding": "identity"
+      }
+    }
+  ],
+  "node_e2e": false,
+  "archived_by_run": "2026-12-18T121141Z",
+  "archived_at": 1797595901.0,
+  "settled": true,
+  "final": false
+}

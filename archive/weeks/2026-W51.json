@@ -1,5 +1,203 @@
 [
   {
+    "time": 1797584861,
+    "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+    "build": "2133851681337643008",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-ubuntu-master-containerd"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] Volume metrics PVC should create prometheus metrics for volume provisioning and attach/detach",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2133851681337643008",
+    "run": "2026-12-18T121141Z",
+    "files": [
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2133851681337643008/build-log.txt.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2133851681337643008/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 279186,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2133851681337643008"
+  },
+  {
+    "time": 1797566041,
+    "job": "ci-kubernetes-integration-arm64-master",
+    "build": "2133772584418807808",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-arm64-master"
+    ],
+    "red_tests": [
+      "[sig-node] k8s.io/kubernetes/test/integration/dra.preemption",
+      "ci-kubernetes-integration-arm64-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-integration-arm64-master/2133772584418807808",
+    "run": "2026-12-18T121141Z",
+    "files": [
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-integration-arm64-master/2133772584418807808/build-log.txt.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-integration-arm64-master/2133772584418807808/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 588640,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2133772584418807808"
+  },
+  {
+    "time": 1797565914,
+    "job": "ci-kubernetes-integration-master",
+    "build": "2133772080913584128",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-master"
+    ],
+    "red_tests": [
+      "[sig-api-machinery] k8s.io/kubernetes/test/integration.examples",
+      "ci-kubernetes-integration-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-integration-master/2133772080913584128",
+    "run": "2026-12-18T121141Z",
+    "files": [
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-integration-master/2133772080913584128/build-log.txt.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-integration-master/2133772080913584128/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 654110,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2133772080913584128"
+  },
+  {
+    "time": 1797562060,
+    "job": "ci-kubernetes-e2e-capz-master-windows",
+    "build": "2133755974719115264",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#capz-windows-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-apps] CronJob should delete failed finished jobs with limit of one job",
+      "Kubernetes e2e suite.[It] [sig-node] Probing restartable init container should *not* be restarted with a exec \"cat /tmp/health\" liveness probe [NodeConformance]",
+      "ci-kubernetes-e2e-capz-master-windows.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-capz-master-windows/2133755974719115264",
+    "run": "2026-12-18T121141Z",
+    "files": [
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-capz-master-windows/2133755974719115264/build-log.txt.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-capz-master-windows/2133755974719115264/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 448779,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows/2133755974719115264"
+  },
+  {
+    "time": 1797556042,
+    "job": "ci-kubernetes-e2e-gci-gce-alpha-features",
+    "build": "2133730808605708288",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#gce-cos-master-alpha-features"
+    ],
+    "red_tests": [
+      "kubetest.Up",
+      "ci-kubernetes-e2e-gci-gce-alpha-features.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-gci-gce-alpha-features/2133730808605708288",
+    "run": "2026-12-18T121141Z",
+    "files": [
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-gci-gce-alpha-features/2133730808605708288/build-log.txt.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-gci-gce-alpha-features/2133730808605708288/podinfo.json.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-gci-gce-alpha-features/2133730808605708288/bootstrap-e2e-master.containerd.log.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-gci-gce-alpha-features/2133730808605708288/bootstrap-e2e-master.kube-master-configuration.log.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-gci-gce-alpha-features/2133730808605708288/bootstrap-e2e-master.kube-master-installation.log.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-gci-gce-alpha-features/2133730808605708288/bootstrap-e2e-master.serial-1.log.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-gci-gce-alpha-features/2133730808605708288/bootstrap-e2e-minion-group-5qsz.kube-node-configuration.log.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-gci-gce-alpha-features/2133730808605708288/bootstrap-e2e-minion-group-5qsz.kube-node-installation.log.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-gci-gce-alpha-features/2133730808605708288/bootstrap-e2e-minion-group-92l6.kube-node-configuration.log.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-gci-gce-alpha-features/2133730808605708288/bootstrap-e2e-minion-group-92l6.kube-node-installation.log.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-gci-gce-alpha-features/2133730808605708288/bootstrap-e2e-minion-group-kzs6.kube-node-configuration.log.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-gci-gce-alpha-features/2133730808605708288/bootstrap-e2e-minion-group-kzs6.kube-node-installation.log.gz"
+    ],
+    "remote": [],
+    "bytes": 309678,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "node_logs": true,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-alpha-features/2133730808605708288"
+  },
+  {
+    "time": 1797556042,
+    "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+    "build": "2133730808521822208",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-ubuntu-master-containerd"
+    ],
+    "red_tests": [
+      "kubetest.Up",
+      "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2133730808521822208",
+    "run": "2026-12-18T121141Z",
+    "files": [
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2133730808521822208/build-log.txt.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2133730808521822208/podinfo.json.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2133730808521822208/bootstrap-e2e-master.containerd.log.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2133730808521822208/bootstrap-e2e-master.kube-master-configuration.log.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2133730808521822208/bootstrap-e2e-master.kube-master-installation.log.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2133730808521822208/bootstrap-e2e-master.serial-1.log.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2133730808521822208/bootstrap-e2e-minion-group-nt5l.kube-node-configuration.log.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2133730808521822208/bootstrap-e2e-minion-group-nt5l.kube-node-installation.log.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2133730808521822208/bootstrap-e2e-minion-group-t66d.kube-node-configuration.log.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2133730808521822208/bootstrap-e2e-minion-group-t66d.kube-node-installation.log.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2133730808521822208/bootstrap-e2e-minion-group-v5j9.kube-node-configuration.log.gz",
+      "runs/2026-12/2026-12-18T121141Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2133730808521822208/bootstrap-e2e-minion-group-v5j9.kube-node-installation.log.gz"
+    ],
+    "remote": [],
+    "bytes": 679006,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "node_logs": true,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2133730808521822208"
+  },
+  {
     "time": 1797549296,
     "job": "ci-kubernetes-e2e-kind-beta-features",
     "build": "2133702371182645248",
@@ -20,7 +218,7 @@
     ],
     "remote": [],
     "bytes": 218475,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,
@@ -49,7 +247,7 @@
     ],
     "remote": [],
     "bytes": 331971,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,
@@ -78,7 +276,7 @@
     ],
     "remote": [],
     "bytes": 330001,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,
@@ -108,7 +306,7 @@
     ],
     "remote": [],
     "bytes": 222677,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,
@@ -915,7 +1113,7 @@
     "remote": [],
     "bytes": 1589099,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -945,7 +1143,7 @@
     "remote": [],
     "bytes": 424527,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -975,7 +1173,7 @@
     "remote": [],
     "bytes": 310075,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1004,7 +1202,7 @@
     "remote": [],
     "bytes": 119106,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1033,7 +1231,7 @@
     "remote": [],
     "bytes": 234916,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1062,7 +1260,7 @@
     "remote": [],
     "bytes": 1587553,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1092,7 +1290,7 @@
     "remote": [],
     "bytes": 2017372,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,

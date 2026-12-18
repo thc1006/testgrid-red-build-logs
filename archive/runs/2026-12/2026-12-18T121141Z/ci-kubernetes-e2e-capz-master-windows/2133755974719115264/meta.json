@@ -1,0 +1,73 @@
+{
+  "job": "ci-kubernetes-e2e-capz-master-windows",
+  "build": "2133755974719115264",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows",
+  "started": 1797562060,
+  "created": 1797562042,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "capz-windows-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-apps] CronJob should delete failed finished jobs with limit of one job",
+          "status": "FAIL",
+          "message": "[TIMEDOUT] A grace period timeout occurred\nIn [It] at: k8s.io/kubernet...detected after the initial failure. These are visible in the timeline\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-node] Probing restartable init container should *not* be restarted with a exec \"cat /tmp/health\" liveness probe [NodeConformance]",
+          "status": "FAIL",
+          "message": "[TIMEDOUT] A grace period timeout occurred\nIn [It] at: k8s.io/kubernet...detected after the initial failure. These are visible in the timeline\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-capz-master-windows.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797567485,
+  "commits": {
+    "kubernetes-sigs/windows-testing": "f80b21e584fab8633c7b12e2eace859bcf66473f",
+    "kubernetes-sigs/cluster-api-provider-azure": "6301692d8dbebe03c43f0259c00f94a12217f81a",
+    "kubernetes-sigs/cloud-provider-azure": "04fe9bcb1345b3e00b6513405bd39120f12cd2d3"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows/2133755974719115264",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows/2133755974719115264/build-log.txt",
+  "log": {
+    "bytes": 385821,
+    "md5": "971e5342df41a2954433ffef355bb094",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 57029,
+    "gcs": {
+      "generation": "1797567493686278",
+      "md5": "971e5342df41a2954433ffef355bb094",
+      "crc32c": "d9d47854",
+      "bytes": 385821,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 62958,
+    "md5": "8d41219dfdc5ea745e5702595ec62166",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 10291,
+    "gcs": {
+      "generation": "1797567495970963",
+      "md5": "8d41219dfdc5ea745e5702595ec62166",
+      "crc32c": "dd4307c6",
+      "bytes": 62958,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-18T121141Z",
+  "archived_at": 1797595901.0,
+  "settled": true,
+  "final": false
+}

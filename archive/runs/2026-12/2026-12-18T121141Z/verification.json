@@ -1,0 +1,47 @@
+{
+  "run": "2026-12-18T121141Z",
+  "outcome": "ok",
+  "started": 1797595925.5021975,
+  "finished": 1797595962.3957384,
+  "tool": {
+    "commit": "b56fe065d5aad413e8cc9d79e4cf026503b8ff16",
+    "modified": false
+  },
+  "github": {
+    "repository": "thc1006/testgrid-red-build-logs",
+    "run_id": "50288158440",
+    "run_attempt": "1"
+  },
+  "scope": {
+    "window": {
+      "from": 1797423101.376663,
+      "to": 1797595901.376663
+    },
+    "tabs": 46,
+    "builds": 2476,
+    "compared_with_gcs": 394,
+    "sevenths": [
+      1
+    ],
+    "differ": 0,
+    "not_settled": 0,
+    "assets": {
+      "uploaded": 142,
+      "compared_with_gcs": 28,
+      "downloaded": 1
+    },
+    "red_on_testgrid": 28,
+    "red_not_settled": 0,
+    "gcs_builds": 1950,
+    "judged_by_rule": 49
+  },
+  "problem_count": 0,
+  "problems": [],
+  "note_count": 4,
+  "notes": [
+    "ci-kubernetes-build-fast/2133198836124880896: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-build-fast/2133244887603089408: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-build-fast/2133843318658830336: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-integration-arm64-master/2133300972338810880: ERROR, not listed on TestGrid (not archived)"
+  ]
+}
