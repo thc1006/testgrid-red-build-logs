@@ -64,7 +64,7 @@
   "archived_by_run": "2026-12-18T003547Z",
   "archived_at": 1797554147.0,
   "settled": true,
-  "final": false,
+  "final": true,
   "artifacts_asset": {
     "members": []
   }

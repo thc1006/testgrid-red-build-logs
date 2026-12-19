@@ -1,5 +1,124 @@
 [
   {
+    "time": 1797700977,
+    "job": "ci-kubernetes-e2e-kind",
+    "build": "2134338570507259904",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-network] Services should have session affinity timeout work for service with type clusterIP [LinuxOnly]",
+      "ci-kubernetes-e2e-kind.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-19T234332Z/ci-kubernetes-e2e-kind/2134338570507259904",
+    "run": "2026-12-19T234332Z",
+    "files": [
+      "runs/2026-12/2026-12-19T234332Z/ci-kubernetes-e2e-kind/2134338570507259904/build-log.txt.gz",
+      "runs/2026-12/2026-12-19T234332Z/ci-kubernetes-e2e-kind/2134338570507259904/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 231196,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2134338570507259904"
+  },
+  {
+    "time": 1797694299,
+    "job": "ci-kubernetes-e2e-kind-beta-features",
+    "build": "2134310536404275200",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-master-beta-features"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS with multiple PVs and PVCs all in same ns should create 3 PVs and 3 PVCs: test write access",
+      "ci-kubernetes-e2e-kind-beta-features.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-19T234332Z/ci-kubernetes-e2e-kind-beta-features/2134310536404275200",
+    "run": "2026-12-19T234332Z",
+    "files": [
+      "runs/2026-12/2026-12-19T234332Z/ci-kubernetes-e2e-kind-beta-features/2134310536404275200/build-log.txt.gz",
+      "runs/2026-12/2026-12-19T234332Z/ci-kubernetes-e2e-kind-beta-features/2134310536404275200/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 216092,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2134310536404275200"
+  },
+  {
+    "time": 1797685074,
+    "job": "ci-kubernetes-e2e-kind-alpha-beta-features",
+    "build": "2134271879991529472",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#kind-master-alpha-beta-features"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS with Single PV - PVC pairs create a PV and a pre-bound PVC: test phase transition timestamp is set",
+      "ci-kubernetes-e2e-kind-alpha-beta-features.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-19T234332Z/ci-kubernetes-e2e-kind-alpha-beta-features/2134271879991529472",
+    "run": "2026-12-19T234332Z",
+    "files": [
+      "runs/2026-12/2026-12-19T234332Z/ci-kubernetes-e2e-kind-alpha-beta-features/2134271879991529472/build-log.txt.gz",
+      "runs/2026-12/2026-12-19T234332Z/ci-kubernetes-e2e-kind-alpha-beta-features/2134271879991529472/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 231086,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2134271879991529472"
+  },
+  {
+    "time": 1797681597,
+    "job": "ci-kubernetes-node-e2e-containerd",
+    "build": "2134257283297710080",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#ci-node-e2e"
+    ],
+    "red_tests": [
+      "kubetest.Node Tests",
+      "ci-kubernetes-node-e2e-containerd.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-19T234332Z/ci-kubernetes-node-e2e-containerd/2134257283297710080",
+    "run": "2026-12-19T234332Z",
+    "files": [
+      "runs/2026-12/2026-12-19T234332Z/ci-kubernetes-node-e2e-containerd/2134257283297710080/build-log.txt.gz",
+      "runs/2026-12/2026-12-19T234332Z/ci-kubernetes-node-e2e-containerd/2134257283297710080/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 3139746,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "asset": {
+      "url": "https://github.com/thc1006/testgrid-red-build-logs/releases/download/node-logs-2026-12/ci-kubernetes-node-e2e-containerd_2134257283297710080.tar.xz"
+    },
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-node-e2e-containerd/2134257283297710080"
+  },
+  {
     "time": 1797674633,
     "job": "ci-kubernetes-e2e-gce-cos-slow-master",
     "build": "2134228090300141568",
@@ -21,7 +140,7 @@
     ],
     "remote": [],
     "bytes": 204221,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,
@@ -57,7 +176,7 @@
     ],
     "remote": [],
     "bytes": 624889,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,
@@ -928,7 +1047,7 @@
     "remote": [],
     "bytes": 218475,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -957,7 +1076,7 @@
     "remote": [],
     "bytes": 331971,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -986,7 +1105,7 @@
     "remote": [],
     "bytes": 330001,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1016,7 +1135,7 @@
     "remote": [],
     "bytes": 222677,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1045,7 +1164,7 @@
     "remote": [],
     "bytes": 259655,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1076,7 +1195,7 @@
     "remote": [],
     "bytes": 314521,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1105,7 +1224,7 @@
     "remote": [],
     "bytes": 3083831,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1137,7 +1256,7 @@
     "remote": [],
     "bytes": 160814,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1167,7 +1286,7 @@
     "remote": [],
     "bytes": 252025,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1196,7 +1315,7 @@
     "remote": [],
     "bytes": 119112,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
