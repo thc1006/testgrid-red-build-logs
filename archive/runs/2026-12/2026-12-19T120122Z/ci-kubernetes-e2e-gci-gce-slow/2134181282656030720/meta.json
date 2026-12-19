@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-gci-gce-slow",
+  "build": "2134181282656030720",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow",
+  "started": 1797663444,
+  "created": 1797663443,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "gce-cos-master-slow",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] CSI Volumes [Driver: csi-hostpath] [Testpattern: Dynamic PV (default fs)] provisioning should provision storage with pvc data source in parallel [Slow]",
+          "status": "FAIL",
+          "message": "[FAILED] error running /workspace/kubernetes/platforms/linux/amd64/kub...etes/test/e2e/framework/kubectl/builder.go:97 @ 12/19/26 07:17:49.474\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gci-gce-slow.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.focus=\\[Slow\\] --ginkgo.ski...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797666454,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.317+1218fe6f204864",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2134181282656030720",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2134181282656030720/build-log.txt",
+  "log": {
+    "bytes": 248182,
+    "md5": "fd8f6142a2b85601ec65428ac1399f5c",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 35576,
+    "gcs": {
+      "generation": "1797666460980093",
+      "md5": "fd8f6142a2b85601ec65428ac1399f5c",
+      "crc32c": "2251aff1",
+      "bytes": 248182,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 88023,
+    "md5": "6360e91ca64613de1a864cd1ffff377d",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12035,
+    "gcs": {
+      "generation": "1797666463022808",
+      "md5": "6360e91ca64613de1a864cd1ffff377d",
+      "crc32c": "d29e5420",
+      "bytes": 88023,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-19T120122Z",
+  "archived_at": 1797681682.0,
+  "settled": true,
+  "final": false
+}

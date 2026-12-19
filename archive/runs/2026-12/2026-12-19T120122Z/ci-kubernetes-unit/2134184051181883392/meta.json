@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-unit",
+  "build": "2134184051181883392",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-unit",
+  "started": 1797664135,
+  "created": 1797664103,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "ci-kubernetes-unit",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "[sig-api-machinery] k8s.io/apimachinery/pkg/util.net",
+          "status": "FAIL",
+          "message": "Failed\n=== RUN   TestIsConnectionReset\n    util_test.go:199: expected ...ead: connection reset by peer\n--- FAIL: TestIsConnectionReset (1.03s)\n"
+        },
+        {
+          "test": "ci-kubernetes-unit.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797665625,
+  "commits": {
+    "kubernetes/kubernetes": "1218fe6f204864a91b1ab0f6bf2bc542d9365518"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-unit/2134184051181883392",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-unit/2134184051181883392/build-log.txt",
+  "log": {
+    "bytes": 235293,
+    "md5": "d1294a7c728033809778595ef9e26489",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 32656,
+    "gcs": {
+      "generation": "1797665625618176",
+      "md5": "d1294a7c728033809778595ef9e26489",
+      "crc32c": "84376700",
+      "bytes": 235293,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 95344,
+    "md5": "50126c8eae2145d10d5acfeb28899355",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12023,
+    "gcs": {
+      "generation": "1797665627836254",
+      "md5": "50126c8eae2145d10d5acfeb28899355",
+      "crc32c": "c5326f14",
+      "bytes": 95344,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-19T120122Z",
+  "archived_at": 1797681682.0,
+  "settled": true,
+  "final": false
+}

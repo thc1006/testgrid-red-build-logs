@@ -1,0 +1,100 @@
+{
+  "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "build": "2134221297029222400",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "started": 1797672984,
+  "created": 1797672983,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-ubuntu-master-containerd",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-auth] Projected PodCertificate [FeatureGate:PodCertificateRequest] [FeatureGate:ClusterTrustBundle] [FeatureGate:ClusterTrustBundleProjection] should allow server and client pods to establish an mTLS connection [MinimumKubeletVersion:1.37] [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] Timed out after 37.418s.\nclient logs did not contain expected...test/e2e/auth/projected_podcertificate.go:126 @ 12/19/26 10:05:14.965\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-auth] [FeatureGate:ClusterTrustBundle] [FeatureGate:ClusterTrustBundleProjection] should be able to mount CTBs with user fields [LinuxOnly] [FeatureGate:AtomicWriteVolumeUserFields] [Beta]",
+          "status": "FAIL",
+          "message": "[FAILED] failed to get logs from pod-projected-ctb-d031951d-2086-414e-...s/test/e2e/framework/pod/output/output.go:281 @ 12/19/26 10:05:15.075\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-node] Pods Extended (pod generation) Pod Generation pod generation should start at 1 and increment per update [MinimumKubeletVersion:1.34] [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] Timed out after 20.000s.\nexpected pod generation to be 5, got...: k8s.io/kubernetes/test/e2e/node/pods.go:534 @ 12/19/26 10:07:52.891\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-node] Secrets should be consumable as environment variable names variable names with various prefixes [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] failed to get logs from pod-secret-4d437161-65f7-41f8-90fa-cf...s/test/e2e/framework/pod/output/output.go:263 @ 12/19/26 10:05:15.127\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] ConfigMap should be consumable from pods in volume as non-root with defaultUser set [LinuxOnly] [FeatureGate:AtomicWriteVolumeUserFields] [Beta]",
+          "status": "FAIL",
+          "message": "[FAILED] failed to get logs from pod-configmaps-5440087f-cdb6-48f4-b64...s/test/e2e/framework/pod/output/output.go:281 @ 12/19/26 10:05:15.127\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] ConfigMap should be consumable from pods in volume with mappings and Item mode set [LinuxOnly] [Conformance] [NodeConformance]",
+          "status": "FAIL",
+          "message": "[FAILED] failed to get logs from pod-configmaps-35123b20-474d-471c-9bb...s/test/e2e/framework/pod/output/output.go:281 @ 12/19/26 10:05:15.127\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs] [Testpattern: Dynamic PV (default fs)] volumes should allow exec of files on the volume",
+          "status": "FAIL",
+          "message": "[FAILED] failed to get logs from exec-volume-test-dynamicpv-2kcn for e...s/test/e2e/framework/pod/output/output.go:263 @ 12/19/26 10:05:15.126\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797675566,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.317+1218fe6f204864",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2134221297029222400",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2134221297029222400/build-log.txt",
+  "log": {
+    "bytes": 534552,
+    "md5": "35a4ec1955f2e810dd5009ab07b5ffd9",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 68090,
+    "gcs": {
+      "generation": "1797675581981493",
+      "md5": "35a4ec1955f2e810dd5009ab07b5ffd9",
+      "crc32c": "6bb966f6",
+      "bytes": 534552,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 90337,
+    "md5": "5c5a6c06ace9e753de1ee8749309d6a2",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12264,
+    "gcs": {
+      "generation": "1797675584080583",
+      "md5": "5c5a6c06ace9e753de1ee8749309d6a2",
+      "crc32c": "90e12157",
+      "bytes": 90337,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-19T120122Z",
+  "archived_at": 1797681682.0,
+  "settled": false,
+  "final": false
+}

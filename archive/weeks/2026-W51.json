@@ -1,5 +1,159 @@
 [
   {
+    "time": 1797674633,
+    "job": "ci-kubernetes-e2e-gce-cos-slow-master",
+    "build": "2134228090300141568",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#gce-cos-slow-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-network] LoadBalancers ExternalTrafficPolicy: Local [Feature:LoadBalancer] should work for type=LoadBalancer [Slow]",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gce-cos-slow-master.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-19T120122Z/ci-kubernetes-e2e-gce-cos-slow-master/2134228090300141568",
+    "run": "2026-12-19T120122Z",
+    "files": [
+      "runs/2026-12/2026-12-19T120122Z/ci-kubernetes-e2e-gce-cos-slow-master/2134228090300141568/build-log.txt.gz",
+      "runs/2026-12/2026-12-19T120122Z/ci-kubernetes-e2e-gce-cos-slow-master/2134228090300141568/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 204221,
+    "settled": false,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-slow-master/2134228090300141568"
+  },
+  {
+    "time": 1797672984,
+    "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+    "build": "2134221297029222400",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-ubuntu-master-containerd"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-auth] Projected PodCertificate [FeatureGate:PodCertificateRequest] [FeatureGate:ClusterTrustBundle] [FeatureGate:ClusterTrustBundleProjection] should allow server and client pods to establish an mTLS connection [MinimumKubeletVersion:1.37] [Conformance]",
+      "Kubernetes e2e suite.[It] [sig-auth] [FeatureGate:ClusterTrustBundle] [FeatureGate:ClusterTrustBundleProjection] should be able to mount CTBs with user fields [LinuxOnly] [FeatureGate:AtomicWriteVolumeUserFields] [Beta]",
+      "Kubernetes e2e suite.[It] [sig-node] Pods Extended (pod generation) Pod Generation pod generation should start at 1 and increment per update [MinimumKubeletVersion:1.34] [Conformance]",
+      "Kubernetes e2e suite.[It] [sig-node] Secrets should be consumable as environment variable names variable names with various prefixes [Conformance]",
+      "Kubernetes e2e suite.[It] [sig-storage] ConfigMap should be consumable from pods in volume as non-root with defaultUser set [LinuxOnly] [FeatureGate:AtomicWriteVolumeUserFields] [Beta]",
+      "Kubernetes e2e suite.[It] [sig-storage] ConfigMap should be consumable from pods in volume with mappings and Item mode set [LinuxOnly] [Conformance] [NodeConformance]",
+      "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs] [Testpattern: Dynamic PV (default fs)] volumes should allow exec of files on the volume",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall"
+    ],
+    "red_test_count": 9,
+    "dir": "runs/2026-12/2026-12-19T120122Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2134221297029222400",
+    "run": "2026-12-19T120122Z",
+    "files": [
+      "runs/2026-12/2026-12-19T120122Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2134221297029222400/build-log.txt.gz",
+      "runs/2026-12/2026-12-19T120122Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2134221297029222400/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 624889,
+    "settled": false,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2134221297029222400"
+  },
+  {
+    "time": 1797664135,
+    "job": "ci-kubernetes-unit",
+    "build": "2134184051181883392",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#ci-kubernetes-unit"
+    ],
+    "red_tests": [
+      "[sig-api-machinery] k8s.io/apimachinery/pkg/util.net",
+      "ci-kubernetes-unit.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-19T120122Z/ci-kubernetes-unit/2134184051181883392",
+    "run": "2026-12-19T120122Z",
+    "files": [
+      "runs/2026-12/2026-12-19T120122Z/ci-kubernetes-unit/2134184051181883392/build-log.txt.gz",
+      "runs/2026-12/2026-12-19T120122Z/ci-kubernetes-unit/2134184051181883392/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 330637,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-unit/2134184051181883392"
+  },
+  {
+    "time": 1797663444,
+    "job": "ci-kubernetes-e2e-gci-gce-slow",
+    "build": "2134181282656030720",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#gce-cos-master-slow"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] CSI Volumes [Driver: csi-hostpath] [Testpattern: Dynamic PV (default fs)] provisioning should provision storage with pvc data source in parallel [Slow]",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gci-gce-slow.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-19T120122Z/ci-kubernetes-e2e-gci-gce-slow/2134181282656030720",
+    "run": "2026-12-19T120122Z",
+    "files": [
+      "runs/2026-12/2026-12-19T120122Z/ci-kubernetes-e2e-gci-gce-slow/2134181282656030720/build-log.txt.gz",
+      "runs/2026-12/2026-12-19T120122Z/ci-kubernetes-e2e-gci-gce-slow/2134181282656030720/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 336205,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2134181282656030720"
+  },
+  {
+    "time": 1797661375,
+    "job": "ci-kubernetes-e2e-kind",
+    "build": "2134172473552277504",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs3] [Testpattern: Pre-provisioned PV (default fs)] volumes should allow exec of files on the volume",
+      "ci-kubernetes-e2e-kind.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-19T120122Z/ci-kubernetes-e2e-kind/2134172473552277504",
+    "run": "2026-12-19T120122Z",
+    "files": [
+      "runs/2026-12/2026-12-19T120122Z/ci-kubernetes-e2e-kind/2134172473552277504/build-log.txt.gz",
+      "runs/2026-12/2026-12-19T120122Z/ci-kubernetes-e2e-kind/2134172473552277504/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 247805,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2134172473552277504"
+  },
+  {
     "time": 1797648701,
     "job": "ci-kubernetes-e2e-capz-master-windows",
     "build": "2134119373017714688",
@@ -20,7 +174,7 @@
     ],
     "remote": [],
     "bytes": 338448,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,
@@ -1071,7 +1225,7 @@
     "remote": [],
     "bytes": 260979,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1100,7 +1254,7 @@
     "remote": [],
     "bytes": 593804,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1129,7 +1283,7 @@
     "remote": [],
     "bytes": 330757,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1158,7 +1312,7 @@
     "remote": [],
     "bytes": 154081,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1188,7 +1342,7 @@
     "remote": [],
     "bytes": 229806,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1218,7 +1372,7 @@
     "remote": [],
     "bytes": 240099,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1248,7 +1402,7 @@
     "remote": [],
     "bytes": 242384,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -1277,7 +1431,7 @@
     "remote": [],
     "bytes": 330019,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
