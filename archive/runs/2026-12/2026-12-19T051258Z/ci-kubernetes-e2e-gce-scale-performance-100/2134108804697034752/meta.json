@@ -1,0 +1,67 @@
+{
+  "job": "ci-kubernetes-e2e-gce-scale-performance-100",
+  "build": "2134108804697034752",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-scale-performance-100",
+  "started": 1797646465,
+  "created": 1797646163,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-master-scale-performance-100",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-gce-scale-performance-100.Overall",
+          "status": "FAIL",
+          "message": "Build failed outside of test results"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gce-scale-performance-100.Pod",
+          "status": "FAIL",
+          "message": "pod could not initialize: containers with incomplete status: [initupload place-entrypoint]"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797646465,
+  "commits": {
+    "kubernetes/kops": "0d9997f676ff4a1b4343e77d1abafaf0029a9d2c",
+    "kubernetes/kubernetes": "e7c1c2d0cb40dbb195d7cf5abed106b506b0e7ad"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-scale-performance-100/2134108804697034752",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-scale-performance-100/2134108804697034752/build-log.txt",
+  "log": {
+    "bytes": 98500,
+    "md5": "2c1073395a7b3f42964142254cd2af7b",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 12229,
+    "gcs": {
+      "generation": "1797646465792763",
+      "md5": "2c1073395a7b3f42964142254cd2af7b",
+      "crc32c": "3f7b54bc",
+      "bytes": 98500,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 87418,
+    "md5": "ac091a42dbe9f6f9c08fda719aef52d5",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11642,
+    "gcs": {
+      "generation": "1797646468395891",
+      "md5": "ac091a42dbe9f6f9c08fda719aef52d5",
+      "crc32c": "42dd1f4e",
+      "bytes": 87418,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-19T051258Z",
+  "archived_at": 1797657178.0,
+  "settled": true,
+  "final": false
+}
