@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-alpha-beta-enabled",
+  "build": "2134592495672102912",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled",
+  "started": 1797761515,
+  "created": 1797761484,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kind-master-alpha-beta-enabled",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] CSI Volumes [Driver: csi-hostpath] [Testpattern: Generic Ephemeral-volume (default fs) (immediate-binding)] ephemeral should support expansion of pvcs created for ephemeral pvcs",
+          "status": "FAIL",
+          "message": "[FAILED] waiting for pod with inline volume: Timed out after 900.001s..../test/e2e/storage/testsuites/ephemeral.go:427 @ 12/20/26 10:33:13.992\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-alpha-beta-enabled.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797763185,
+  "commits": {
+    "kubernetes/kubernetes": "5a0d3e2fd9a437f38c0243f8f8c0dc8c726d3086"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2134592495672102912",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2134592495672102912/build-log.txt",
+  "log": {
+    "bytes": 214434,
+    "md5": "2c047c0d8cfe4fa412a9fc7ad0367801",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 30133,
+    "gcs": {
+      "generation": "1797763200194933",
+      "md5": "2c047c0d8cfe4fa412a9fc7ad0367801",
+      "crc32c": "b3445440",
+      "bytes": 214434,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 99747,
+    "md5": "51bfc82a317c11551407febc6c4c5d6d",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12994,
+    "gcs": {
+      "generation": "1797763202429833",
+      "md5": "51bfc82a317c11551407febc6c4c5d6d",
+      "crc32c": "2b3bc90a",
+      "bytes": 99747,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-20T121149Z",
+  "archived_at": 1797768709.0,
+  "settled": false,
+  "final": false
+}

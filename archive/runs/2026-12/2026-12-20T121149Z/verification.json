@@ -1,0 +1,42 @@
+{
+  "run": "2026-12-20T121149Z",
+  "outcome": "ok",
+  "started": 1797768727.4178257,
+  "finished": 1797768744.9803123,
+  "tool": {
+    "commit": "90bb353b9b7f1e52436697ef02bf966f898b71a5",
+    "modified": false
+  },
+  "github": {
+    "repository": "thc1006/testgrid-red-build-logs",
+    "run_id": "50623393087",
+    "run_attempt": "1"
+  },
+  "scope": {
+    "window": {
+      "from": 1797595909.4519792,
+      "to": 1797768709.4519792
+    },
+    "tabs": 46,
+    "builds": 2505,
+    "compared_with_gcs": 366,
+    "sevenths": [
+      3
+    ],
+    "differ": 0,
+    "not_settled": 1,
+    "assets": {
+      "uploaded": 143,
+      "compared_with_gcs": 20,
+      "downloaded": 1
+    },
+    "red_on_testgrid": 27,
+    "red_not_settled": 0,
+    "gcs_builds": 1961,
+    "judged_by_rule": 21
+  },
+  "problem_count": 0,
+  "problems": [],
+  "note_count": 0,
+  "notes": []
+}
