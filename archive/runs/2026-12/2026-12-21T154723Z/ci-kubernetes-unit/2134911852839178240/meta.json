@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-unit",
+  "build": "2134911852839178240",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-unit",
+  "started": 1797837657,
+  "created": 1797837625,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "ci-kubernetes-unit",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "[sig-api-machinery] k8s.io/apiserver/pkg/storage.cacher",
+          "status": "FAIL",
+          "message": "Failed\n=== RUN   TestHistogramCacheReadWait/resourceVersion_is_non-zer...stHistogramCacheReadWait\n--- FAIL: TestHistogramCacheReadWait (0.01s)\n"
+        },
+        {
+          "test": "ci-kubernetes-unit.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797839146,
+  "commits": {
+    "kubernetes/kubernetes": "5a0d3e2fd9a437f38c0243f8f8c0dc8c726d3086"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-unit/2134911852839178240",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-unit/2134911852839178240/build-log.txt",
+  "log": {
+    "bytes": 238636,
+    "md5": "f73d20fc3f5e8f66bcdefa4cd7e7db20",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 33010,
+    "gcs": {
+      "generation": "1797839146754719",
+      "md5": "f73d20fc3f5e8f66bcdefa4cd7e7db20",
+      "crc32c": "c322507a",
+      "bytes": 238636,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 95389,
+    "md5": "e70756ef8986febb9863fda731846488",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12020,
+    "gcs": {
+      "generation": "1797839148809160",
+      "md5": "e70756ef8986febb9863fda731846488",
+      "crc32c": "2e3631c9",
+      "bytes": 95389,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-21T154723Z",
+  "archived_at": 1797868043.0,
+  "settled": true,
+  "final": false
+}
