@@ -11,7 +11,7 @@ TestGrid's config: test-infra dc521ce46165 of 2026-12-22T02:43:54Z, uploaded 202
 
 | Time | Tab | Build | Red tests | Files |
 |---|---|---|---|---|
-| 02:05 | blocking#ci-node-e2e | [ci-kubernetes-node-e2e-containerd 2135194971437797376](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-node-e2e-containerd/2135194971437797376) | kubetest.Node Tests (+1) | [build-log.txt.gz](../../../runs/2026-12/2026-12-22T034452Z/ci-kubernetes-node-e2e-containerd/2135194971437797376/build-log.txt.gz) [podinfo.json.gz](../../../runs/2026-12/2026-12-22T034452Z/ci-kubernetes-node-e2e-containerd/2135194971437797376/podinfo.json.gz) (provisional) |
+| 02:05 | blocking#ci-node-e2e | [ci-kubernetes-node-e2e-containerd 2135194971437797376](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-node-e2e-containerd/2135194971437797376) | kubetest.Node Tests (+1) | [build-log.txt.gz](../../../runs/2026-12/2026-12-22T034452Z/ci-kubernetes-node-e2e-containerd/2135194971437797376/build-log.txt.gz) [podinfo.json.gz](../../../runs/2026-12/2026-12-22T034452Z/ci-kubernetes-node-e2e-containerd/2135194971437797376/podinfo.json.gz) [artifacts/ as .tar.xz](https://github.com/thc1006/testgrid-red-build-logs/releases/download/node-logs-2026-12/ci-kubernetes-node-e2e-containerd_2135194971437797376.tar.xz) |
 
 ### 2026-12-21
 
