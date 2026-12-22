@@ -1,0 +1,68 @@
+{
+  "job": "ci-kubernetes-node-e2e-containerd",
+  "build": "2135194971437797376",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-node-e2e-containerd",
+  "started": 1797905159,
+  "created": 1797905125,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "ci-node-e2e",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-node-e2e-containerd.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Node Tests",
+          "status": "FAIL",
+          "message": "error during go run /home/prow/go/src/k8s.io/kubernetes/test/e2e_node/...o/test-infra/jobs/e2e_node/containerd/image-config.yaml: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797907260,
+  "commits": {
+    "kubernetes/test-infra": "2cf7770b497db1136181ea3c968ae370b56735ad",
+    "kubernetes/kubernetes": "6554a3ac262b52ce0a369cb8174d03077ce36c17"
+  },
+  "job_version": "v1.39.0-alpha.0.333+6554a3ac262b52",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-node-e2e-containerd/2135194971437797376",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-node-e2e-containerd/2135194971437797376/build-log.txt",
+  "log": {
+    "bytes": 3891725,
+    "md5": "86addad76b9a04924c45daffbc92e738",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 493589,
+    "gcs": {
+      "generation": "1797907262311853",
+      "md5": "86addad76b9a04924c45daffbc92e738",
+      "crc32c": "2a469f0b",
+      "bytes": 3891725,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 99428,
+    "md5": "62b0eea85a6eac03bccdf2f44f35e31d",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12821,
+    "gcs": {
+      "generation": "1797907307051104",
+      "md5": "62b0eea85a6eac03bccdf2f44f35e31d",
+      "crc32c": "3261b792",
+      "bytes": 99428,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": true,
+  "archived_by_run": "2026-12-22T034452Z",
+  "archived_at": 1797911092.0,
+  "settled": false,
+  "final": false
+}

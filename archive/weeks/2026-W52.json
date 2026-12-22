@@ -1,5 +1,126 @@
 [
   {
+    "time": 1797905159,
+    "job": "ci-kubernetes-node-e2e-containerd",
+    "build": "2135194971437797376",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#ci-node-e2e"
+    ],
+    "red_tests": [
+      "kubetest.Node Tests",
+      "ci-kubernetes-node-e2e-containerd.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-22T034452Z/ci-kubernetes-node-e2e-containerd/2135194971437797376",
+    "run": "2026-12-22T034452Z",
+    "files": [
+      "runs/2026-12/2026-12-22T034452Z/ci-kubernetes-node-e2e-containerd/2135194971437797376/build-log.txt.gz",
+      "runs/2026-12/2026-12-22T034452Z/ci-kubernetes-node-e2e-containerd/2135194971437797376/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 3991153,
+    "settled": false,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-node-e2e-containerd/2135194971437797376"
+  },
+  {
+    "time": 1797878278,
+    "job": "ci-kubernetes-e2e-kind",
+    "build": "2135082227107631104",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS with Single PV - PVC pairs create a PVC and a pre-bound PV: test write access",
+      "ci-kubernetes-e2e-kind.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-22T034452Z/ci-kubernetes-e2e-kind/2135082227107631104",
+    "run": "2026-12-22T034452Z",
+    "files": [
+      "runs/2026-12/2026-12-22T034452Z/ci-kubernetes-e2e-kind/2135082227107631104/build-log.txt.gz",
+      "runs/2026-12/2026-12-22T034452Z/ci-kubernetes-e2e-kind/2135082227107631104/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 226468,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2135082227107631104"
+  },
+  {
+    "time": 1797867963,
+    "job": "ci-node-crio-conformance",
+    "build": "2135038964178882560",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#ci-node-crio-conformance"
+    ],
+    "red_tests": [
+      "E2eNode Suite.[It] [sig-node] Device Plugin Failures: when GetDevicePluginOptions fails, device plugin will not be used [NodeConformance]",
+      "kubetest2.Test",
+      "ci-node-crio-conformance.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-22T034452Z/ci-node-crio-conformance/2135038964178882560",
+    "run": "2026-12-22T034452Z",
+    "files": [
+      "runs/2026-12/2026-12-22T034452Z/ci-node-crio-conformance/2135038964178882560/build-log.txt.gz",
+      "runs/2026-12/2026-12-22T034452Z/ci-node-crio-conformance/2135038964178882560/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 2052592,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "asset": {
+      "url": "https://github.com/thc1006/testgrid-red-build-logs/releases/download/node-logs-2026-12/ci-node-crio-conformance_2135038964178882560.tar.xz"
+    },
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2135038964178882560"
+  },
+  {
+    "time": 1797865885,
+    "job": "ci-kubernetes-e2e-gci-gce-serial",
+    "build": "2135030384952348672",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#gce-cos-master-serial"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: local] [LocalVolumeType: dir] [Testpattern: Pre-provisioned PV (filesystem volmode)] disruptive [LinuxOnly] [Provider:gce,aws,local,azure] Should test that pv written before kubelet restart is readable after restart. [Disruptive]",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gci-gce-serial.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-22T034452Z/ci-kubernetes-e2e-gci-gce-serial/2135030384952348672",
+    "run": "2026-12-22T034452Z",
+    "files": [
+      "runs/2026-12/2026-12-22T034452Z/ci-kubernetes-e2e-gci-gce-serial/2135030384952348672/build-log.txt.gz",
+      "runs/2026-12/2026-12-22T034452Z/ci-kubernetes-e2e-gci-gce-serial/2135030384952348672/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 183368,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-serial/2135030384952348672"
+  },
+  {
     "time": 1797861566,
     "job": "ci-kubernetes-e2e-gci-gce",
     "build": "2135012266142076928",
@@ -21,7 +142,7 @@
     ],
     "remote": [],
     "bytes": 254150,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,

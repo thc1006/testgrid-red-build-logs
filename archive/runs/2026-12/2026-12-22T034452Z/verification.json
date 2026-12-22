@@ -1,0 +1,45 @@
+{
+  "run": "2026-12-22T034452Z",
+  "outcome": "ok",
+  "started": 1797911163.777564,
+  "finished": 1797911197.1321073,
+  "tool": {
+    "commit": "35166b5e54919a7442ad02b8b3fc3d42b792a21e",
+    "modified": false
+  },
+  "github": {
+    "repository": "thc1006/testgrid-red-build-logs",
+    "run_id": "50965556383",
+    "run_attempt": "1"
+  },
+  "scope": {
+    "window": {
+      "from": 1797738292.2773478,
+      "to": 1797911092.2773478
+    },
+    "tabs": 46,
+    "builds": 2523,
+    "compared_with_gcs": 378,
+    "sevenths": [
+      5
+    ],
+    "differ": 0,
+    "not_settled": 1,
+    "assets": {
+      "uploaded": 144,
+      "compared_with_gcs": 22,
+      "downloaded": 1
+    },
+    "red_on_testgrid": 18,
+    "red_not_settled": 0,
+    "gcs_builds": 1984,
+    "judged_by_rule": 47
+  },
+  "problem_count": 0,
+  "problems": [],
+  "note_count": 2,
+  "notes": [
+    "ci-kubernetes-build-fast/2134845918950723584: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-build-fast/2135126771081678848: ERROR, not listed on TestGrid (not archived)"
+  ]
+}
