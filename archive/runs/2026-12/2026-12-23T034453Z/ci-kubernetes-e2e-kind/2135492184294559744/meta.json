@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind",
+  "build": "2135492184294559744",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind",
+  "started": 1797976022,
+  "created": 1797975986,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-api-machinery] CustomResourcePublishOpenAPI [Privileged:ClusterAdmin] works for multiple CRDs of same group and version but different kinds [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] failed to delete CustomResourceDefinition(e2e-test-crd-publis....io/kubernetes/test/utils/crd/crd_util.go:107 @ 12/22/26 21:53:38.491\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797977658,
+  "commits": {
+    "kubernetes/kubernetes": "be76cbd32f695f73cd87d6a281b454be1706d056"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2135492184294559744",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2135492184294559744/build-log.txt",
+  "log": {
+    "bytes": 112713,
+    "md5": "ebab31da8bf68f18e2cc32ca0ed3c92e",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 17798,
+    "gcs": {
+      "generation": "1797977672332898",
+      "md5": "ebab31da8bf68f18e2cc32ca0ed3c92e",
+      "crc32c": "8f8e1261",
+      "bytes": 112713,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 98740,
+    "md5": "d026b6ff0a1846814be2ecb1df642fc0",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12870,
+    "gcs": {
+      "generation": "1797977674973642",
+      "md5": "d026b6ff0a1846814be2ecb1df642fc0",
+      "crc32c": "f1dbe775",
+      "bytes": 98740,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-23T034453Z",
+  "archived_at": 1797997493.0,
+  "settled": true,
+  "final": false
+}

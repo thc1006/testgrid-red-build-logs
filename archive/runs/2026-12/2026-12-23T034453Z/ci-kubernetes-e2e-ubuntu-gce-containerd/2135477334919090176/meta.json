@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "build": "2135477334919090176",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "started": 1797972447,
+  "created": 1797972446,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-ubuntu-master-containerd",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[ReportAfterSuite] [Invariant] Metrics",
+          "status": "FAIL",
+          "message": "[FAILED] Invariant check failed: failed to scrape metrics: context dea.../kubernetes/test/e2e/invariants/metrics.go:79 @ 12/22/26 21:21:11.681\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1797974963,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.352+be76cbd32f695f",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2135477334919090176",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2135477334919090176/build-log.txt",
+  "log": {
+    "bytes": 62104,
+    "md5": "90534f7d1021a85e0c5737fd9ed6f0d7",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 11594,
+    "gcs": {
+      "generation": "1797974975168341",
+      "md5": "90534f7d1021a85e0c5737fd9ed6f0d7",
+      "crc32c": "0133fb88",
+      "bytes": 62104,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 87588,
+    "md5": "3fc7c692f60fdd6695dc899162d072dc",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11969,
+    "gcs": {
+      "generation": "1797974978274137",
+      "md5": "3fc7c692f60fdd6695dc899162d072dc",
+      "crc32c": "de9e2181",
+      "bytes": 87588,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-23T034453Z",
+  "archived_at": 1797997493.0,
+  "settled": true,
+  "final": false
+}
