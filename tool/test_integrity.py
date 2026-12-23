@@ -1556,6 +1556,19 @@ class RenderingTest(unittest.TestCase):
                         ("gce (alpha)", "gce (alpha)"), ("", ""), ("  ", "")):
             self.assertEqual(frl.md_cell(s), want)
 
+    def test_markdown_cells_link_nothing(self):
+        # (GitHub links a URL, a www. address or an e-mail address in plain text, as in a TestGrid message)
+        import cmarkgfm
+        for s in ('[FAILED] Get "https://10.0.0.1/x": EOF', "ftp://x.y/z", "see www.example.com/x", "mail a.b@example.com",
+                  "HTTP://X.Y", "WWW.EXAMPLE.COM", "<https://x.y>"):
+            with self.subTest(s=s):
+                out = frl.md_cell(s)
+                self.assertEqual(report.md_cell(s), out)
+                for markdown in (out, f"| {out} |\n|---|\n"):
+                    html = cmarkgfm.github_flavored_markdown_to_html(markdown)
+                    self.assertNotIn("<a ", html, markdown)  # fails: '<a ' unexpectedly found
+        self.assertEqual(frl.md_cell("k8s.io/kubernetes a@ b"), "k8s.io/kubernetes a@ b")  # (nothing to link)
+
     def test_svg_stays_well_formed_with_control_characters(self):
         with tempfile.TemporaryDirectory() as root:
             now = time.time()
