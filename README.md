@@ -25,8 +25,9 @@ archive can miss, and when a build taken from GCS may never have shown red.
 ## Finding a log
 
 [archive/INDEX.md](archive/INDEX.md) lists the runs and red builds of the last
-14 days, and links a page for each week. To find the builds where a test or job
-was red,
+14 days, up to 10 failures that more than one of those builds shared across
+tests or tabs, and links a page for each week. To find the builds where a test
+or job was red,
 [search the `meta.json` files](https://github.com/search?q=repo%3Athc1006%2Ftestgrid-red-build-logs+path%3Ameta.json&type=code)
 for its name in quotes. GitHub shows at most 100 results; for more, search a
 clone of this repository.

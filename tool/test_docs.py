@@ -388,6 +388,7 @@ class ReadmeNumbers(unittest.TestCase):
                 f"been unlisted for {frl.UNLISTED_DAYS} days", f"is searched only {days} days back",
                 f"log is over {frl.MAX_DOWNLOAD_BYTES / (1 << 30):g} GiB", f"given up on {days} days after the first run",
                 f"lists it for at least {frl.GIVEN_UP_KEEP_DAYS} days more",
+                f"up to {frl.RECURRING_ROWS} failures",
                 f"the part of the gap in the last {days} days and {days} days more in the run that finds it, then "
                 f"{days} days more in each later run",
                 f"until {frl.RECHECK_HOURS} hours after it finished", f"compared until {days} days after it was archived",
