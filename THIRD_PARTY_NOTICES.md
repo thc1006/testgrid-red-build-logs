@@ -94,7 +94,10 @@ The Kubernetes Authors` (K8s), with the year shown, but the protos
   `pkg/tabulator/tabstate.go` and `cmd/tabulator/main.go` (TG 2022). It reads
   the links of Prow's index as `readLink`, `ListBuilds` and `Build` in
   `util/gcs/read.go` (K8s 2019) and `Path.SetURL` and `Path.Object` in
-  `util/gcs/gcs.go` (K8s 2018) do, rewritten in Python.
+  `util/gcs/gcs.go` (K8s 2018) do, rewritten in Python. It reads the message
+  of a red cell as `Result.Message` in `metadata/junit/junit.go` (K8s 2019),
+  `truncate` in `pkg/updater/updater.go` and `MergeCells` in
+  `pkg/updater/gcs.go` write it.
 - `tool/oracle/go/pkg/updater/zz_oracle.go`: adapted from `readResult` and
   `readColumns` in `pkg/updater/read.go` (TG 2020). The four reads run one after
   another and every error is kept, so the oracle can compare each one with the

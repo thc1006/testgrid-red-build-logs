@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-# Parts of this file follow TestGrid's cmd/updater, pkg/updater, util/gcs, util/queue, config, config/snapshot,
-# cmd/config_merger, pkg/merger, pkg/tabulator and cmd/tabulator (5c3c10b40350; Copyright The Kubernetes Authors and
-# The TestGrid Authors), the GCS client's reading of a gzip-encoded object (cloud.google.com/go/storage v1.56.0;
-# Copyright Google LLC) and go-retry's retries (github.com/sethvargo/go-retry v0.2.4), Apache License 2.0
+# Parts of this file follow TestGrid's cmd/updater, pkg/updater, metadata/junit, util/gcs, util/queue, config,
+# config/snapshot, cmd/config_merger, pkg/merger, pkg/tabulator and cmd/tabulator (5c3c10b40350; Copyright The
+# Kubernetes Authors and The TestGrid Authors), the GCS client's reading of a gzip-encoded object
+# (cloud.google.com/go/storage v1.56.0; Copyright Google LLC) and go-retry's retries (github.com/sethvargo/go-retry
+# v0.2.4), Apache License 2.0
 # (LICENSE), Go's net/url, strings, path and encoding/json (1.27.5; Copyright The Go Authors), BSD 3-Clause
 # license in third_party/go/LICENSE, and Unicode's White_Space characters (17.0.0; Copyright Unicode, Inc.),
 # Unicode License in third_party/unicode/LICENSE. THIRD_PARTY_NOTICES.md lists what was ported.
@@ -63,7 +64,8 @@ under --archive:
     <job>/<build>/<file>.000, ...   a file larger than --max-file-mb, in numbered parts
     <job>/<build>/meta.json         tabs, red cells, TestGrid messages, result, GCS identity
   charts/*.svg                      trend charts shown in INDEX.md
-  INDEX.md                          charts, builds still missing, recent runs and builds
+  INDEX.md                          charts, builds still missing, recent runs, failures on more than one
+                                    test or tab, recent builds
   weeks/<ISO week>.md, .json        every archived build, one page per ISO week (UTC)
   index.json                        the list of weekly pages
   state.json                        per-tab last scan, builds to retry or given up on
@@ -5091,6 +5093,179 @@ def build_rows(entries, files=True, prefix=""):
     return lines
 
 
+RECURRING_ROWS = 10  # failures INDEX.md lists as seen on more than one test or tab
+TESTGRID_MESSAGE = 140  # TestGrid keeps a longer message as its first and last 70 bytes around "..."
+UUID = r"[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}"
+# What differs between builds that failed the same way: a UUID, a name with the suffix Kubernetes generates
+# (its utilrand alphabet: "pvc-tester-sp446"; not one that runs into a UUID) or a number ("job-7426", an e2e
+# namespace), a number (not part of a word, such as e2e, v1beta1 or HTTP2).
+VARIABLE = re.compile(rf"(?P<uuid>{UUID})"
+                      rf"|(?P<name>\b(?!{UUID})[a-z0-9](?:(?!{UUID})[a-z0-9.-])*"
+                      r"-(?:[bcdfghjklmnpqrstvwxz2456789]{4,5}|\d+(?![.\d]))\b)"
+                      r"|(?P<number>(?<![\w.])\d+(?:\.\d+)*)")
+GO_FILE = re.compile(r"([\w-][\w.-]*\.go):\d+")
+# What comes before the failure in a message: TestGrid's count of the runs it merged into the cell
+# (MergeCells), its JUnit parser's note that the cut message was not valid UTF-8, terminal colors
+# (their ESC sometimes stored as U+FFFD) and klog lines.
+MESSAGE_PREFIX = re.compile(r"^(?:\d+/\d+ runs passed(?:: |$))?(?:invalid utf8: )?")
+COLOR = re.compile("[\x1b\ufffd]\\[[0-9;]*m")
+KLOG = re.compile(r"[IWEF]\d{4} \d\d:\d\d:\d\d\.\d+ +\d+ [\w.-]+:\d+\] ")
+MARKER = re.compile(r"\[[A-Z]+\][.,:;]*")  # ("[FAILED]", "[PANICKED]:")
+GINKGO_MORE = "These are visible in the timeline"  # (the end of Ginkgo's note on failures after the first)
+
+
+class Key(tuple):
+    """failure_key's (start, Go file). narrow: the start is too short to tell other tests' failures apart."""
+    narrow = False
+
+
+def testgrid_cut(message):
+    """(start, end) of a message TestGrid cut: truncate in its updater.go keeps the first and last 70 bytes
+    around "..." (less a character cut in two), and cuts again each time it builds the grid again, so it
+    stores 143 bytes. A message cut once may have one side up to 3 bytes shorter. Else None."""
+    raw, half = message.encode("utf-8"), TESTGRID_MESSAGE // 2
+    for at in range(half, half - 4, -1):
+        if raw[at:at + 3] == b"..." and half - 3 <= len(raw) - at - 3 <= half:
+            return raw[:at].decode("utf-8", "replace"), raw[at + 3:].decode("utf-8", "replace")
+    return None
+
+
+def blank(line):
+    """line with UUIDs and generated names as … and numbers as N."""
+    return VARIABLE.sub(lambda m: "N" if m.group("number") else "…", line)
+
+
+def wordy(words):
+    """Whether words hold a word: one with a letter, not a marker nor one with a UUID, name or number."""
+    return any(re.search("[A-Za-z]", w) and not MARKER.fullmatch(w) and not VARIABLE.search(w) for w in words)
+
+
+def failure_key(message):
+    """What red cells that failed the same way share: the first line of TestGrid's message that is the
+    failure's (not a klog line nor a Go test's "Failed"; see blank and MESSAGE_PREFIX), if it has a word
+    (see wordy), and the last Go file it names whole. A Go test's "=== RUN" line is kept as it is: it names
+    the test. TestGrid keeps the start of a long message up to a fixed byte, so how much of a line follows
+    a UUID, name or number depends on its length: a line cut there keeps the words up to the first with
+    one of them, or before one that may be cut short, then "…". Narrow: a line cut short with two words
+    or fewer, and a Go test's line with no file."""
+    cut = testgrid_cut(message)
+    start = COLOR.sub("", MESSAGE_PREFIX.sub("", cut[0] if cut else message, count=1))
+    lines = start.split("\n")
+    i = next((i for i, text in enumerate(lines)
+              if (line := " ".join(text.split())) and line != "Failed" and not KLOG.match(line)), None)
+    if i is None:
+        return Key(("", ""))
+    text, words = lines[i], lines[i].split()
+    cut_here = cut and i == len(lines) - 1
+    # (several errors print as "[err1, err2]": where TestGrid cut the first, it keys as that error alone)
+    aggregate = words[0] == "[FAILED]" and len(words) > 1 and words[1].startswith("[")
+    if aggregate:
+        words[1] = words[1][1:]
+    narrow = False
+    if words[0] == "===" and words[1:2] == ["RUN"]:
+        head = " ".join(words).rstrip(" .,:;") + " …" if cut_here else " ".join(words)
+    elif cut_here:
+        # (an aggregate's "[" took a byte TestGrid kept: read as far as one's goes, where it kept them all)
+        if not aggregate and len(cut[0].encode()) == TESTGRID_MESSAGE // 2:
+            text = text[:-1]
+            words = text.split()
+        whole = max(len(words) - (not text[-1:].isspace()), 0)
+        n = next((n for n, word in enumerate(words[:whole]) if VARIABLE.search(word)), None)
+        kept = words[:n + 1] if n is not None else words[:whole]
+        head = " ".join(kept[:-1] + [blank(kept[-1])] if n is not None else kept).rstrip(" .,:;") + " …" \
+            if wordy(kept) else ""
+        narrow = n is None and sum(not MARKER.fullmatch(w) for w in kept) <= 2
+    else:
+        head = blank(" ".join(words)) if wordy(words) else ""
+    head = head if head.endswith(" …") else head.rstrip(" .,:;")
+    if cut:  # (a file name at the very start of the end may be cut short)
+        files = GO_FILE.findall(start.replace("...", "\n"))
+        files += [m.group(1) for m in GO_FILE.finditer(cut[1].replace("...", "\n")) if m.start()]
+    else:
+        files = GO_FILE.findall(message.replace("...", "\n"))
+    key = Key((head, files[-1] if files else ""))
+    key.narrow = narrow or (head.startswith("=== RUN ") and not key[1])
+    return key
+
+
+def red_cells(meta):
+    """(tab, test, message) of each red cell a meta.json lists, skipping malformed ones."""
+    tabs = meta.get("tabs") if isinstance(meta, dict) else None
+    for tab in tabs if isinstance(tabs, list) else []:
+        cells = tab.get("red_cells") if isinstance(tab, dict) else None
+        for cell in cells if isinstance(cells, list) else []:
+            if isinstance(cell, dict) and is_text(cell.get("test")) and is_text(cell.get("message")):
+                yield f"{tab.get('dashboard')}#{tab.get('tab')}", cell["test"], cell["message"]
+
+
+def recurring_failures(root, entries):
+    """The failures (see failure_key) that entries' builds were red with on more than one test or tab, in more
+    than one build: {"key" (start, Go file, and the test for a narrow one), "builds", "tests" (builds per
+    test), "tabs", "newest" entry}, most builds first, then the newest. Entries come newest first, as
+    load_index gives them. Not counted: rows of the job (such as .Overall), kubetest's and kubetest2's steps,
+    a cell with no start or one that names no Go file (unless its line is a Go test's "=== RUN", and so not
+    the Overall row of a build TestGrid could not read), and builds with more red tests than an entry lists
+    or with red cells left out (a mass failure). A message that ends with Ginkgo's note on later failures
+    has no room left for the file: it counts with the one failure of the same test that starts the same, if
+    there is one."""
+    groups, noted = {}, []
+
+    def count(key, e, tab, test):
+        g = groups.setdefault(key, {"key": key, "builds": set(), "tests": {}, "tabs": set(), "newest": e})
+        build = (e["job"], e["build"])
+        g["tests"].setdefault(test, set()).add(build)
+        g["builds"].add(build)
+        g["tabs"].add(tab)
+        if e["time"] > g["newest"]["time"]:  # (a noted cell is counted after every entry)
+            g["newest"] = e
+
+    for e in entries:
+        if not e.get("dir") or e.get("red_test_count", 0) > INDEX_TESTS or e.get("red_cells_omitted"):
+            continue
+        try:
+            meta = read_json(os.path.join(root, e["dir"], "meta.json"))
+        except (ValueError, OSError):
+            continue  # (load_index reports it)
+        for tab, test, message in red_cells(meta):
+            key = failure_key(message)
+            if not key[0] or test.startswith((f"{e['job']}.", "kubetest.", "kubetest2.")):
+                continue
+            # (without a file, a start such as "[FAILED] Timed out after Ns" is shared by unrelated failures)
+            if key[1] or key[0].startswith("=== RUN "):
+                count((*key, test if key.narrow else None), e, tab, test)
+            elif message.rstrip().endswith(GINKGO_MORE):
+                noted.append((key[0], e, tab, test))
+    for head, e, tab, test in noted:
+        same = [g for g in groups.values() if g["key"][0] == head and test in g["tests"]]
+        if len(same) == 1:
+            count(same[0]["key"], e, tab, test)
+    shared = [g for g in groups.values() if len(g["builds"]) > 1 and (len(g["tests"]) > 1 or len(g["tabs"]) > 1)]
+    return sorted(shared, key=lambda g: (-len(g["builds"]), -g["newest"]["time"], g["key"][:2], g["key"][2] or ""))
+
+
+def short_text(text, width):
+    """text, or its start and end around "…" if it is longer than width."""
+    return text if len(text) <= width else text[:width // 2 - 1] + "…" + text[-(width - width // 2):]
+
+
+def recurring_rows(groups):
+    """INDEX.md's table of the failures seen on more than one test or tab (see recurring_failures)."""
+    lines = ["| Builds | Red tests | Tabs | Failure | Newest (UTC) |", "|---:|---|---|---|---|"]
+    for g in groups[:RECURRING_ROWS]:
+        e = g["newest"]
+        newest = (e["job"], e["build"])
+        # (one that failed in the build the row links, else the one in the most builds)
+        test = max(g["tests"], key=lambda t: (newest in g["tests"][t], len(g["tests"][t]), t))
+        name = test.split("[It] ", 1)[1] if "[It] " in test else test  # (not the e2e suite's name)
+        tests = md_cell(short_text(name, 90)) + (f" (+{len(g['tests']) - 1})" if len(g["tests"]) > 1 else "")
+        tabs = "<br>".join(md_cell(t.replace("sig-release-master-", "")) for t in sorted(g["tabs"]))
+        head, go_file = g["key"][:2]
+        failure = md_cell(short_text(head, 120)) + (f" ({md_cell(go_file)})" if go_file else "")
+        lines.append(f"| {len(g['builds'])} | {tests} | {tabs} | {failure} | "
+                     f"{iso(e['time'])[:16].replace('T', ' ')} [{e['job']} {e['build']}]({e['prow_url']}) |")
+    return lines
+
+
 def week_of(t):
     year, week, _ = dt.datetime.fromtimestamp(t, dt.UTC).isocalendar()
     return f"{year}-W{week:02d}"
@@ -5414,6 +5589,27 @@ def write_index(root, now, current_run=None, missing=(), known=None):
               "verified, or none could be written); and unreadable when the file is damaged.", "",
               "| Run (UTC) | New builds | Updated | Collection result | Verification |", "|---|---:|---:|---|---|"]
     lines += run_rows(root, first_day, current_run) + [""]
+    shared = recurring_failures(root, recent)
+    if shared:
+        lines += ["## Failures on more than one test or tab", "",
+                  "Failures seen in more than one of the builds below, on more than one test or tab. Two red cells "
+                  "have the same failure when the first line of the failure in TestGrid's message for them is the "
+                  "same and the last Go file the message names whole has the same name; for a Go test, that line is "
+                  "its \"=== RUN\" line, and the file may be missing. UUIDs and generated names count as the same "
+                  "(shown as …), and so do numbers (N). Where TestGrid cut the line, only the words up to the first "
+                  "with one of these, or before one it may have cut short, count; … marks the rest. A line cut "
+                  "short to two words or fewer, and a Go test's line with no file, count only for the same test.", "",
+                  "Not counted: rows of the job (such as .Overall) and of kubetest's and kubetest2's steps; cells "
+                  "whose message is empty (as in a build taken from GCS) or has no line with a word left in it "
+                  "(such as \"[FAILED] 404\", or klog lines only), or names no Go file and is not a Go test's; "
+                  f"builds with more than {INDEX_TESTS} red tests or with red cells left out. A message that ends "
+                  "with Ginkgo's "
+                  "note on later failures has no room left for the file: it counts with the one failure of the same "
+                  "test that starts the same, if there is one. "
+                  + (f"{count_text(len(shared), 'failure')} in all; the {RECURRING_ROWS} in the most builds are "
+                     "listed" if len(shared) > RECURRING_ROWS else "Most builds first")
+                  + ", the newest first among equals.", ""]
+        lines += recurring_rows(shared) + [""]
     lines += [f"## Builds from the last {report.HEAT_DAYS} days", "",
               f"{count_text(len(recent), 'archived build')} that started since {first_day.isoformat()} (UTC), newest first."]
     lines += build_rows(recent) + [""] + holdings(entries, waiting, current_run) + ["", "## Every week", ""]
