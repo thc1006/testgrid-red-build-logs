@@ -213,6 +213,15 @@ class FailureKey(unittest.TestCase):
         self.assertEqual(frl.failure_key("[FAILED] FATAL ERROR" + loc)[0], "[FAILED] FATAL ERROR")
         self.assertEqual(frl.failure_key("[FAILED] 30s elapsed waiting" + loc)[0], "[FAILED] Ns elapsed waiting")
 
+    def test_a_control_character_keeps_testgrids_cut_where_it_was(self):
+        # (one of U+0080 to U+009F takes two bytes: as one space, it would move the "..." off byte 70)
+        message = tg('[FAILED] pod "pod-xjzjw" logs: ' + chr(0x85) * 4 + "error reading /var/log/pods/x, retrying "
+                     + "r" * 60 + chr(0x85) * 4 + "\nIn [It] at: k8s.io/kubernetes/test/e2e/node/pods.go:123 @ t\n")
+        stored = frl.clean_text(message, 1 << 20)
+        self.assertEqual(len(stored.encode()), len(message.encode()))
+        self.assertIsNotNone(frl.testgrid_cut(stored))  # fails: unexpectedly None
+        self.assertEqual(frl.failure_key(stored), ('[FAILED] pod "…" …', "pods.go"))
+
     def test_a_message_with_nothing_to_key_has_an_empty_start(self):
         klog = "W1029 12:34:51.163928   27792 prune.go:71] Deprecated: kubectl apply will no longer prune " + "p" * 200
         for message in ("", "Failed", "\n\n", "3/3 runs passed", tg(klog), tg("Failed" + "\n" * 64 + "y" * 100 + "\nx.go:1"),

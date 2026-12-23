@@ -778,8 +778,9 @@ _SURROGATE = re.compile("[" + chr(0xD800) + "-" + chr(0xDFFF) + "]")
 
 def clean_text(v, limit):
     """A string from TestGrid as is_text wants it: control characters (such as a test
-    output's carriage returns) become spaces, lone surrogates U+FFFD, cut at limit."""
-    return CONTROL_RE.sub(" ", _SURROGATE.sub(chr(0xFFFD), v[:limit]))
+    output's carriage returns) become as many spaces as they take bytes, so TestGrid's
+    cut of a message stays at its byte, lone surrogates U+FFFD, cut at limit."""
+    return CONTROL_RE.sub(lambda m: " " * len(m.group().encode()), _SURROGATE.sub(chr(0xFFFD), v[:limit]))
 
 
 # RLE lets a few bytes claim millions of cells: past this many red cells in one

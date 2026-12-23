@@ -66,7 +66,7 @@ class Unit(unittest.TestCase):
 
     def test_T02_messages_and_names_are_made_clean_text(self):
         for bad, clean in (("bad" + chr(0xD800), "bad" + chr(0xFFFD)), ("nul\x00", "nul "), ("a\r\nb", "a \nb"),
-                           ("\x1b[31mred", " [31mred"), ("c1\x85", "c1 ")):
+                           ("\x1b[31mred", " [31mred"), ("c1\x85", "c1  ")):
             with self.subTest(bad):
                 cells = frl.red_columns(table("b/logs/j", ["1"], {bad: ([12], [bad])}))[0]
                 self.assertEqual((cells[0]["test"], cells[0]["message"]), (clean, clean))
