@@ -5054,6 +5054,9 @@ MD_INLINE = re.compile(r"([\\`*_\[\]<>|!~])")
 def md_cell(s):
     """Text safe inside a Markdown table cell or list item: one line, no markup, links, images or HTML."""
     s = MD_INLINE.sub(r"\\\1", re.sub(r"[\x00-\x1f\x7f-\x9f\u2028\u2029]+", " ", str(s)).strip())
+    # (GitHub links a URL, a www. address or an e-mail address on its own: a backslash before the ":" of "://"
+    # or the "." of "www.", and a word joiner after the "@", keep them text)
+    s = re.sub(r"@(?=[\w.-])", "@" + chr(0x2060), re.sub(r"(?i)\b(www)\.", r"\1\\.", re.sub(r"(?<=[A-Za-z])://", r"\\://", s)))
     if s and s[0] in "#+-=":
         return "\\" + s
     return re.sub(r"^([0-9]+)([.)])", r"\1\\\2", s)
