@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-beta-enabled",
+  "build": "2135676721117007872",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled",
+  "started": 1798020018,
+  "created": 1798019983,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kind-master-beta-enabled",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] CSI Mock volume expansion Expansion with recovery should allow recovery if controller expansion fails with final error",
+          "status": "FAIL",
+          "message": "[FAILED] While waiting for PV resize to finish: error while waiting fo...e/storage/csimock/csi_volume_expansion.go:852 @ 12/23/26 10:19:20.039\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-beta-enabled.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798021609,
+  "commits": {
+    "kubernetes/kubernetes": "be76cbd32f695f73cd87d6a281b454be1706d056"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled/2135676721117007872",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled/2135676721117007872/build-log.txt",
+  "log": {
+    "bytes": 211192,
+    "md5": "1a55e1ffe399ff26e31c1452c2a7956d",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 27765,
+    "gcs": {
+      "generation": "1798021626540234",
+      "md5": "1a55e1ffe399ff26e31c1452c2a7956d",
+      "crc32c": "4c537f7a",
+      "bytes": 211192,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 98635,
+    "md5": "5b47d76982c683df790a7e89a7c98bcd",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12890,
+    "gcs": {
+      "generation": "1798021629517617",
+      "md5": "5b47d76982c683df790a7e89a7c98bcd",
+      "crc32c": "17e105cf",
+      "bytes": 98635,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-23T134946Z",
+  "archived_at": 1798033786.0,
+  "settled": true,
+  "final": false
+}

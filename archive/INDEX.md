@@ -1,15 +1,15 @@
 # Red TestGrid builds
 
-Updated 2026-12-23T03:45:13Z. The builds with a red cell on sig-release-master-blocking and sig-release-master-informing that the runs found: seen red on TestGrid, or taken from GCS by TestGrid's rule ([what that can miss or add](../README.md#limits)); times are UTC. Each archived build is in the folder of the run that first archived it, under [runs/](runs/). A file marked provisional may have been taken before Prow finished uploading; it is compared with GCS on every run and fetched again if GCS changes.
+Updated 2026-12-23T13:50:06Z. The builds with a red cell on sig-release-master-blocking and sig-release-master-informing that the runs found: seen red on TestGrid, or taken from GCS by TestGrid's rule ([what that can miss or add](../README.md#limits)); times are UTC. Each archived build is in the folder of the run that first archived it, under [runs/](runs/). A file marked provisional may have been taken before Prow finished uploading; it is compared with GCS on every run and fetched again if GCS changes.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/trend-dark.svg">
-  <img alt="Red builds per day, data to Dec 23 03:45 UTC. Blocking: last 7 full days 71 · -19% vs previous 7 (88); Informing: last 7 full days 28 · -20% vs previous 7 (35)" src="charts/trend-light.svg">
+  <img alt="Red builds per day, data to Dec 23 13:50 UTC. Blocking: last 7 full days 67 · -24% vs previous 7 (88); Informing: last 7 full days 27 · -18% vs previous 7 (33)" src="charts/trend-light.svg">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/tabs-dark.svg">
-  <img alt="Red builds per tab, 14 days to Dec 23 03:45 UTC. Busiest over the last 7 of them: gce-ubuntu-master-containerd 12, ci-kubernetes-unit 8, gce-cos-master-slow 7, integration-arm64-master 6, kind-ipv6-master 5." src="charts/tabs-light.svg">
+  <img alt="Red builds per tab, 14 days to Dec 23 13:50 UTC. Busiest over the last 7 of them: gce-ubuntu-master-containerd 12, ci-kubernetes-unit 8, gce-cos-master-slow 7, integration-arm64-master 6, kind-ipv6-master 5." src="charts/tabs-light.svg">
 </picture>
 
 <details><summary>Red builds per tab (table)</summary>
@@ -25,8 +25,8 @@ Updated 2026-12-23T03:45:13Z. The builds with a red cell on sig-release-master-b
 | Blocking | ci-node-e2e | 4 | 4 |
 | Blocking | ci-node-crio-conformance | 3 | 25 |
 | Blocking | gce-cos-master-default | 3 | 10 |
+| Blocking | gce-cos-default-master | 3 | 6 |
 | Blocking | build-master-fast | 3 | 3 |
-| Blocking | gce-cos-default-master | 2 | 5 |
 | Blocking | gce-master-scale-performance-100 | 2 | 2 |
 | Blocking | integration-master | 1 | 7 |
 | Blocking | sig-network-kind, loadbalancer | 1 | 2 |
@@ -38,13 +38,14 @@ Updated 2026-12-23T03:45:13Z. The builds with a red cell on sig-release-master-b
 | Informing | gce-cos-slow-master | 4 | 7 |
 | Informing | gce-cos-master-alpha-features | 3 | 3 |
 | Informing | capz-windows-master | 2 | 15 |
+| Informing | kind-master-beta-enabled | 2 | 6 |
 | Informing | gce-cos-master-serial | 2 | 4 |
 | Informing | kind-master-alpha-beta-enabled | 2 | 4 |
-| Informing | kind-master-beta-enabled | 1 | 5 |
 | Informing | kind-master-alpha-beta-features | 1 | 3 |
 | Informing | ci-node-e2e-containerd-2-4-cos-dra | 1 | 1 |
 | Informing | ci-node-e2e-containerd-2-4-ubuntu-dra | 1 | 1 |
 | Informing | kind-master-beta-enabled-conformance | 1 | 1 |
+| Informing | kubeadm-kinder-upgrade-1-38-latest | 1 | 1 |
 | Informing | gce-cos-serial-master | 0 | 1 |
 | Informing | kubeadm-kinder-latest-on-1-38 | 0 | 1 |
 
@@ -54,8 +55,8 @@ Updated 2026-12-23T03:45:13Z. The builds with a red cell on sig-release-master-b
 
 | Day (UTC) | Blocking | Informing |
 |---|---:|---:|
-| 2026-12-23 | 0 (so far, to 03:45 UTC) | 2 (so far, to 03:45 UTC) |
-| 2026-12-22 | 5 (partial) | 3 (partial) |
+| 2026-12-23 | 1 (so far, to 13:50 UTC) | 4 (so far, to 13:50 UTC) |
+| 2026-12-22 | 5 | 3 |
 | 2026-12-21 | 10 | 3 |
 | 2026-12-20 | 2 | 3 |
 | 2026-12-19 | 8 | 4 |
@@ -95,6 +96,7 @@ Verification is the outcome that verification recorded in the run's verification
 
 | Run (UTC) | New builds | Updated | Collection result | Verification |
 |---|---:|---:|---|---|
+| [2026-12-23 13:49:46](runs/2026-12/2026-12-23T134946Z/) | 3 | 0 | ok | [ok](runs/2026-12/2026-12-23T134946Z/verification.json) |
 | [2026-12-23 03:44:53](runs/2026-12/2026-12-23T034453Z/) | 5 | 0 | ok | [ok](runs/2026-12/2026-12-23T034453Z/verification.json) |
 | [2026-12-22 15:44:46](runs/2026-12/2026-12-22T154446Z/) | 4 | 0 | ok | [ok](runs/2026-12/2026-12-22T154446Z/verification.json) |
 | [2026-12-22 03:44:52](runs/2026-12/2026-12-22T034452Z/) | 4 | 0 | ok | [ok](runs/2026-12/2026-12-22T034452Z/verification.json) |
@@ -130,13 +132,16 @@ Verification is the outcome that verification recorded in the run's verification
 
 ## Builds from the last 14 days
 
-204 archived builds that started since 2026-12-10 (UTC), newest first.
+207 archived builds that started since 2026-12-10 (UTC), newest first.
 
 ### 2026-12-23
 
 | Time | Tab | Build | Red tests | Files |
 |---|---|---|---|---|
-| 02:12 | informing#gce-cos-slow-master | [ci-kubernetes-e2e-gce-cos-slow-master 2135558874122424320](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-slow-master/2135558874122424320) | Kubernetes e2e suite.\[It\] \[sig-network\] LoadBalancers ExternalTrafficPolicy: Local \[Featur (+2) | [build-log.txt.gz](runs/2026-12/2026-12-23T034453Z/ci-kubernetes-e2e-gce-cos-slow-master/2135558874122424320/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-23T034453Z/ci-kubernetes-e2e-gce-cos-slow-master/2135558874122424320/podinfo.json.gz) (provisional) |
+| 10:00 | informing#kind-master-beta-enabled | [ci-kubernetes-e2e-kind-beta-enabled 2135676721117007872](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled/2135676721117007872) | Kubernetes e2e suite.\[It\] \[sig-storage\] CSI Mock volume expansion Expansion with recovery (+1) | [build-log.txt.gz](runs/2026-12/2026-12-23T134946Z/ci-kubernetes-e2e-kind-beta-enabled/2135676721117007872/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-23T134946Z/ci-kubernetes-e2e-kind-beta-enabled/2135676721117007872/podinfo.json.gz) |
+| 08:41 | blocking#gce-cos-default-master | [ci-kubernetes-e2e-gce-cos-default-master 2135656770494795776](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2135656770494795776) | Kubernetes e2e suite.\[It\] \[sig-storage\] PersistentVolumes NFS with Single PV - PVC pairs c (+2) | [build-log.txt.gz](runs/2026-12/2026-12-23T134946Z/ci-kubernetes-e2e-gce-cos-default-master/2135656770494795776/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-23T134946Z/ci-kubernetes-e2e-gce-cos-default-master/2135656770494795776/podinfo.json.gz) |
+| 06:59 | informing#kubeadm-kinder-upgrade-1-38-latest | [ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-38-latest 2135631099550765056](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-38-latest/2135631099550765056) | Kubernetes e2e suite.\[It\] \[sig-api-machinery\] WebSocket streaming port forwarding over the (+2) | [build-log.txt.gz](runs/2026-12/2026-12-23T134946Z/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-38-latest/2135631099550765056/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-23T134946Z/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-38-latest/2135631099550765056/podinfo.json.gz) |
+| 02:12 | informing#gce-cos-slow-master | [ci-kubernetes-e2e-gce-cos-slow-master 2135558874122424320](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-slow-master/2135558874122424320) | Kubernetes e2e suite.\[It\] \[sig-network\] LoadBalancers ExternalTrafficPolicy: Local \[Featur (+2) | [build-log.txt.gz](runs/2026-12/2026-12-23T034453Z/ci-kubernetes-e2e-gce-cos-slow-master/2135558874122424320/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-23T034453Z/ci-kubernetes-e2e-gce-cos-slow-master/2135558874122424320/podinfo.json.gz) |
 | 00:44 | informing#gce-cos-master-slow | [ci-kubernetes-e2e-gci-gce-slow 2135536979910070272](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2135536979910070272) | Kubernetes e2e suite.\[It\] \[sig-network\] LoadBalancers ExternalTrafficPolicy: Local \[Featur (+2) | [build-log.txt.gz](runs/2026-12/2026-12-23T034453Z/ci-kubernetes-e2e-gci-gce-slow/2135536979910070272/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-23T034453Z/ci-kubernetes-e2e-gci-gce-slow/2135536979910070272/podinfo.json.gz) |
 
 ### 2026-12-22
@@ -410,16 +415,16 @@ Verification is the outcome that verification recorded in the run's verification
 
 | | Builds |
 |---|---:|
-| Archived builds | 2532 |
-| … with a log | 2520 |
+| Archived builds | 2535 |
+| … with a log | 2523 |
 | … with only podinfo.json (the pod never ran) | 12 |
 | … without a file (GCS had none) | 0 |
 | … with a file stored in parts (too large for one file in git) | 0 |
 | … with control-plane or node logs (its cluster did not come up) | 45 |
 | … with its artifacts/ in a release (a node e2e build) | 145 |
 | … whose artifacts/ are pending upload | 0 |
-| … provisional (perhaps taken before Prow finished uploading) | 1 |
-| … still compared with GCS on every run | 23 |
+| … provisional (perhaps taken before Prow finished uploading) | 0 |
+| … still compared with GCS on every run | 17 |
 | … given up on after failed comparisons with GCS (still compared at least once a week) | 0 |
 | … taken from GCS, judged by TestGrid's rule | 0 |
 | Red builds waiting to be archived | 0 |
@@ -429,7 +434,7 @@ Verification is the outcome that verification recorded in the run's verification
 
 ## Every week
 
-- [2026-W52](weeks/2026-W52.md): Dec 21 – Dec 27, 23 builds
+- [2026-W52](weeks/2026-W52.md): Dec 21 – Dec 27, 26 builds
 - [2026-W51](weeks/2026-W51.md): Dec 14 – Dec 20, 109 builds
 - [2026-W50](weeks/2026-W50.md): Dec 7 – Dec 13, 122 builds
 - [2026-W49](weeks/2026-W49.md): Nov 30 – Dec 6, 113 builds

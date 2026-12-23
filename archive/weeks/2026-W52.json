@@ -1,5 +1,94 @@
 [
   {
+    "time": 1798020018,
+    "job": "ci-kubernetes-e2e-kind-beta-enabled",
+    "build": "2135676721117007872",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#kind-master-beta-enabled"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] CSI Mock volume expansion Expansion with recovery should allow recovery if controller expansion fails with final error",
+      "ci-kubernetes-e2e-kind-beta-enabled.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-23T134946Z/ci-kubernetes-e2e-kind-beta-enabled/2135676721117007872",
+    "run": "2026-12-23T134946Z",
+    "files": [
+      "runs/2026-12/2026-12-23T134946Z/ci-kubernetes-e2e-kind-beta-enabled/2135676721117007872/build-log.txt.gz",
+      "runs/2026-12/2026-12-23T134946Z/ci-kubernetes-e2e-kind-beta-enabled/2135676721117007872/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 309827,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled/2135676721117007872"
+  },
+  {
+    "time": 1798015263,
+    "job": "ci-kubernetes-e2e-gce-cos-default-master",
+    "build": "2135656770494795776",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-cos-default-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS with Single PV - PVC pairs create a PVC and a pre-bound PV: test write access",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gce-cos-default-master.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-23T134946Z/ci-kubernetes-e2e-gce-cos-default-master/2135656770494795776",
+    "run": "2026-12-23T134946Z",
+    "files": [
+      "runs/2026-12/2026-12-23T134946Z/ci-kubernetes-e2e-gce-cos-default-master/2135656770494795776/build-log.txt.gz",
+      "runs/2026-12/2026-12-23T134946Z/ci-kubernetes-e2e-gce-cos-default-master/2135656770494795776/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 228207,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2135656770494795776"
+  },
+  {
+    "time": 1798009151,
+    "job": "ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-38-latest",
+    "build": "2135631099550765056",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#kubeadm-kinder-upgrade-1-38-latest"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-api-machinery] WebSocket streaming port forwarding over the WebSocket tunnel should forward to a server listening on 0.0.0.0 [Conformance]",
+      "task-09-e2e-after",
+      "ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-38-latest.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-23T134946Z/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-38-latest/2135631099550765056",
+    "run": "2026-12-23T134946Z",
+    "files": [
+      "runs/2026-12/2026-12-23T134946Z/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-38-latest/2135631099550765056/build-log.txt.gz",
+      "runs/2026-12/2026-12-23T134946Z/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-38-latest/2135631099550765056/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 809719,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-38-latest/2135631099550765056"
+  },
+  {
     "time": 1797991927,
     "job": "ci-kubernetes-e2e-gce-cos-slow-master",
     "build": "2135558874122424320",
@@ -21,7 +110,7 @@
     ],
     "remote": [],
     "bytes": 241343,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,
@@ -444,7 +533,7 @@
     "remote": [],
     "bytes": 256923,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -473,7 +562,7 @@
     "remote": [],
     "bytes": 318490,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -502,7 +591,7 @@
     "remote": [],
     "bytes": 111127,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -531,7 +620,7 @@
     "remote": [],
     "bytes": 120913,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -560,7 +649,7 @@
     "remote": [],
     "bytes": 334025,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -589,7 +678,7 @@
     "remote": [],
     "bytes": 1879861,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -618,7 +707,7 @@
     "remote": [],
     "bytes": 252752,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -648,7 +737,7 @@
     "remote": [],
     "bytes": 230174,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -677,7 +766,7 @@
     "remote": [],
     "bytes": 248359,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,

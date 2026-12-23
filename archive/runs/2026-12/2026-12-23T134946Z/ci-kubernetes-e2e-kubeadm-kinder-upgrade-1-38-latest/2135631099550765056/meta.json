@@ -1,0 +1,72 @@
+{
+  "job": "ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-38-latest",
+  "build": "2135631099550765056",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-38-latest",
+  "started": 1798009151,
+  "created": 1798009106,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kubeadm-kinder-upgrade-1-38-latest",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-api-machinery] WebSocket streaming port forwarding over the WebSocket tunnel should forward to a server listening on 0.0.0.0 [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] waiting for the pod to be ready: Timed out after 300.001s.\nex...t/e2e/apimachinery/websocket_streaming.go:237 @ 12/23/26 07:22:49.655\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-38-latest.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "task-09-e2e-after",
+          "status": "FAIL",
+          "message": "exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798010868,
+  "commits": {
+    "kubernetes/kubeadm": "ee85b5e83d86ad3348c8e2ac05b13c1c47987a0c",
+    "kubernetes/kubernetes": "be76cbd32f695f73cd87d6a281b454be1706d056"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-38-latest/2135631099550765056",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-38-latest/2135631099550765056/build-log.txt",
+  "log": {
+    "bytes": 729150,
+    "md5": "be739357880ee30d65c35f893ae28b2d",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 85320,
+    "gcs": {
+      "generation": "1798010871819792",
+      "md5": "be739357880ee30d65c35f893ae28b2d",
+      "crc32c": "b9bb58d2",
+      "bytes": 729150,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 80569,
+    "md5": "91e4adc1d4ee66ed49cb93e197ce85fe",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11290,
+    "gcs": {
+      "generation": "1798010873347483",
+      "md5": "91e4adc1d4ee66ed49cb93e197ce85fe",
+      "crc32c": "ed41c524",
+      "bytes": 80569,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-23T134946Z",
+  "archived_at": 1798033786.0,
+  "settled": true,
+  "final": false
+}
