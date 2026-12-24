@@ -1,0 +1,18 @@
+# Run 2026-12-24 12:44:31 UTC
+
+46 tabs read (0 failed), 165 red builds on TestGrid. This run archived 5 new builds.
+TestGrid's config: test-infra f549628e00e9 of 2026-12-24T03:58:04Z, uploaded 2026-12-24T03:58:20Z, read by this run.
+
+[run.json](run.json) has the details; [INDEX.md](../../../INDEX.md) lists the archived builds of the last 14 days, and links a page for each week. A file marked provisional may have been taken before Prow finished uploading; it is compared with GCS on every run and fetched again if GCS changes.
+
+## Builds archived by this run (5)
+
+### 2026-12-24
+
+| Time | Tab | Build | Red tests | Files |
+|---|---|---|---|---|
+| 11:52 | blocking#sig-network-kind, loadbalancer | [ci-kubernetes-kind-cloud-provider-loadbalancer 2136067227974111232](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-kind-cloud-provider-loadbalancer/2136067227974111232) | Kubernetes e2e suite.\[It\] \[sig-network\] Networking Granular Checks: Services should update (+1) | [build-log.txt.gz](../../../runs/2026-12/2026-12-24T124431Z/ci-kubernetes-kind-cloud-provider-loadbalancer/2136067227974111232/build-log.txt.gz) [podinfo.json.gz](../../../runs/2026-12/2026-12-24T124431Z/ci-kubernetes-kind-cloud-provider-loadbalancer/2136067227974111232/podinfo.json.gz) (provisional) |
+| 07:43 | blocking#kind-ipv6-master | [ci-kubernetes-e2e-kind-ipv6 2136004816822865920](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2136004816822865920) | Kubernetes e2e suite.\[It\] \[sig-storage\] Volume metrics Ephemeral should create prometheus (+1) | [build-log.txt.gz](../../../runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-kind-ipv6/2136004816822865920/build-log.txt.gz) [podinfo.json.gz](../../../runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-kind-ipv6/2136004816822865920/podinfo.json.gz) |
+| 05:25 | informing#gce-cos-master-slow | [ci-kubernetes-e2e-gci-gce-slow 2135970086635180032](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2135970086635180032) | Kubernetes e2e suite.\[It\] \[sig-network\] LoadBalancers ExternalTrafficPolicy: Local \[Featur (+3) | [build-log.txt.gz](../../../runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-gci-gce-slow/2135970086635180032/build-log.txt.gz) [podinfo.json.gz](../../../runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-gci-gce-slow/2135970086635180032/podinfo.json.gz) |
+| 02:25 | informing#kind-master-alpha-beta-enabled | [ci-kubernetes-e2e-kind-alpha-beta-enabled 2135924032732663808](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2135924032732663808) | Kubernetes e2e suite.\[It\] \[sig-storage\] Volume metrics PVC should create prometheus metric (+1) | [build-log.txt.gz](../../../runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-kind-alpha-beta-enabled/2135924032732663808/build-log.txt.gz) [podinfo.json.gz](../../../runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-kind-alpha-beta-enabled/2135924032732663808/podinfo.json.gz) |
+| 00:43 | blocking#gce-cos-default-master | [ci-kubernetes-e2e-gce-cos-default-master 2135899118663372800](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2135899118663372800) | Kubernetes e2e suite.\[It\] \[sig-storage\] CSI Mock volume expansion Expansion with recovery (+2) | [build-log.txt.gz](../../../runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-gce-cos-default-master/2135899118663372800/build-log.txt.gz) [podinfo.json.gz](../../../runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-gce-cos-default-master/2135899118663372800/podinfo.json.gz) |

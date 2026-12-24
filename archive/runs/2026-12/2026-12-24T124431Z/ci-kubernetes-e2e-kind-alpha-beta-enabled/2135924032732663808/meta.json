@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-alpha-beta-enabled",
+  "build": "2135924032732663808",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled",
+  "started": 1798079106,
+  "created": 1798078947,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kind-master-alpha-beta-enabled",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] Volume metrics PVC should create prometheus metrics for volume provisioning and attach/detach",
+          "status": "FAIL",
+          "message": "[FAILED] Unable to get updated metrics for plugin csi-hostpath-volume-...rnetes/test/e2e/storage/volume_metrics.go:624 @ 12/24/26 03:16:10.993\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-alpha-beta-enabled.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798082255,
+  "commits": {
+    "kubernetes/kubernetes": "f5597849039484551ac478246d165f7dacd77bc2"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2135924032732663808",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2135924032732663808/build-log.txt",
+  "log": {
+    "bytes": 170709,
+    "md5": "af85ef919acc3f7f3a9c9a4da15aa032",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 22201,
+    "gcs": {
+      "generation": "1798082270042658",
+      "md5": "af85ef919acc3f7f3a9c9a4da15aa032",
+      "crc32c": "b9f28d16",
+      "bytes": 170709,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 112573,
+    "md5": "9823fab9fb9e59be17978a340e0c2cf8",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 14035,
+    "gcs": {
+      "generation": "1798082272632751",
+      "md5": "9823fab9fb9e59be17978a340e0c2cf8",
+      "crc32c": "c45d63dd",
+      "bytes": 112573,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-24T124431Z",
+  "archived_at": 1798116271.0,
+  "settled": true,
+  "final": false
+}

@@ -1,5 +1,153 @@
 [
   {
+    "time": 1798113137,
+    "job": "ci-kubernetes-kind-cloud-provider-loadbalancer",
+    "build": "2136067227974111232",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#sig-network-kind, loadbalancer"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-network] Networking Granular Checks: Services should update nodePort: udp [Slow]",
+      "ci-kubernetes-kind-cloud-provider-loadbalancer.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-24T124431Z/ci-kubernetes-kind-cloud-provider-loadbalancer/2136067227974111232",
+    "run": "2026-12-24T124431Z",
+    "files": [
+      "runs/2026-12/2026-12-24T124431Z/ci-kubernetes-kind-cloud-provider-loadbalancer/2136067227974111232/build-log.txt.gz",
+      "runs/2026-12/2026-12-24T124431Z/ci-kubernetes-kind-cloud-provider-loadbalancer/2136067227974111232/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 292977,
+    "settled": false,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-kind-cloud-provider-loadbalancer/2136067227974111232"
+  },
+  {
+    "time": 1798098239,
+    "job": "ci-kubernetes-e2e-kind-ipv6",
+    "build": "2136004816822865920",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-ipv6-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] Volume metrics Ephemeral should create prometheus metrics for volume provisioning and attach/detach",
+      "ci-kubernetes-e2e-kind-ipv6.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-kind-ipv6/2136004816822865920",
+    "run": "2026-12-24T124431Z",
+    "files": [
+      "runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-kind-ipv6/2136004816822865920/build-log.txt.gz",
+      "runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-kind-ipv6/2136004816822865920/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 260788,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2136004816822865920"
+  },
+  {
+    "time": 1798089928,
+    "job": "ci-kubernetes-e2e-gci-gce-slow",
+    "build": "2135970086635180032",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#gce-cos-master-slow"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-network] LoadBalancers ExternalTrafficPolicy: Local [Feature:LoadBalancer] should only target nodes with endpoints [Slow]",
+      "Kubernetes e2e suite.[It] [sig-network] LoadBalancers [Feature:LoadBalancer] should be able to change the type and ports of a UDP service [Slow]",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gci-gce-slow.Overall"
+    ],
+    "red_test_count": 4,
+    "dir": "runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-gci-gce-slow/2135970086635180032",
+    "run": "2026-12-24T124431Z",
+    "files": [
+      "runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-gci-gce-slow/2135970086635180032/build-log.txt.gz",
+      "runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-gci-gce-slow/2135970086635180032/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 315071,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2135970086635180032"
+  },
+  {
+    "time": 1798079106,
+    "job": "ci-kubernetes-e2e-kind-alpha-beta-enabled",
+    "build": "2135924032732663808",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#kind-master-alpha-beta-enabled"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] Volume metrics PVC should create prometheus metrics for volume provisioning and attach/detach",
+      "ci-kubernetes-e2e-kind-alpha-beta-enabled.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-kind-alpha-beta-enabled/2135924032732663808",
+    "run": "2026-12-24T124431Z",
+    "files": [
+      "runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-kind-alpha-beta-enabled/2135924032732663808/build-log.txt.gz",
+      "runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-kind-alpha-beta-enabled/2135924032732663808/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 283282,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2135924032732663808"
+  },
+  {
+    "time": 1798073038,
+    "job": "ci-kubernetes-e2e-gce-cos-default-master",
+    "build": "2135899118663372800",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-cos-default-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] CSI Mock volume expansion Expansion with recovery should allow recovery if controller expansion fails with final error",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gce-cos-default-master.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-gce-cos-default-master/2135899118663372800",
+    "run": "2026-12-24T124431Z",
+    "files": [
+      "runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-gce-cos-default-master/2135899118663372800/build-log.txt.gz",
+      "runs/2026-12/2026-12-24T124431Z/ci-kubernetes-e2e-gce-cos-default-master/2135899118663372800/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 318713,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2135899118663372800"
+  },
+  {
     "time": 1798064100,
     "job": "ci-kubernetes-node-e2e-containerd",
     "build": "2135861621480755200",
@@ -379,7 +527,7 @@
     "remote": [],
     "bytes": 340396,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -438,7 +586,7 @@
     "remote": [],
     "bytes": 202669,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -468,7 +616,7 @@
     "remote": [],
     "bytes": 234443,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -497,7 +645,7 @@
     "remote": [],
     "bytes": 3991153,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
