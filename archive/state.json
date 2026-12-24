@@ -1,13 +1,13 @@
 {
   "tabs": {
     "sig-release-master-blocking#Conformance - GCE - master": {
-      "scan": 1798033786.993082,
-      "oldest": 1796742820,
+      "scan": 1798075731.236128,
+      "oldest": 1796786019,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-gce-conformance-latest",
       "current_job_hours": 3.0,
       "job_hours": {
-        "3": 1798044586.993082
+        "3": 1798086531.236128
       },
       "rows": {
         "overall": true,
@@ -15,13 +15,13 @@
       }
     },
     "sig-release-master-blocking#build-master": {
-      "scan": 1798033786.993082,
-      "oldest": 1796737243,
+      "scan": 1798075731.236128,
+      "oldest": 1796777203,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-build",
       "current_job_hours": 2.5,
       "job_hours": {
-        "2.5": 1798042786.993082
+        "2.5": 1798084731.236128
       },
       "rows": {
         "overall": true,
@@ -29,13 +29,13 @@
       }
     },
     "sig-release-master-blocking#build-master-fast": {
-      "scan": 1798033786.993082,
-      "oldest": 1796737238,
+      "scan": 1798075731.236128,
+      "oldest": 1796776904,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-build-fast",
       "current_job_hours": 2.5,
       "job_hours": {
-        "2.5": 1798042786.993082
+        "2.5": 1798084731.236128
       },
       "rows": {
         "overall": true,
@@ -43,13 +43,13 @@
       }
     },
     "sig-release-master-blocking#ci-kubernetes-unit": {
-      "scan": 1798033786.993082,
-      "oldest": 1797946585,
+      "scan": 1798075731.236128,
+      "oldest": 1797986039,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-unit",
       "current_job_hours": 2.5,
       "job_hours": {
-        "2.5": 1798042786.993082
+        "2.5": 1798084731.236128
       },
       "rows": {
         "overall": true,
@@ -57,13 +57,13 @@
       }
     },
     "sig-release-master-blocking#ci-node-crio-conformance": {
-      "scan": 1798033786.993082,
-      "oldest": 1796735141,
+      "scan": 1798075731.236128,
+      "oldest": 1796778313,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-node-crio-conformance",
       "current_job_hours": 1.5,
       "job_hours": {
-        "1.5": 1798039186.993082
+        "1.5": 1798081131.236128
       },
       "rows": {
         "overall": true,
@@ -71,13 +71,13 @@
       }
     },
     "sig-release-master-blocking#ci-node-e2e": {
-      "scan": 1798033786.993082,
-      "oldest": 1796735432,
+      "scan": 1798075731.236128,
+      "oldest": 1796778759,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-node-e2e-containerd",
       "current_job_hours": 2.0,
       "job_hours": {
-        "2": 1798040986.993082
+        "2": 1798082931.236128
       },
       "rows": {
         "overall": true,
@@ -85,13 +85,13 @@
       }
     },
     "sig-release-master-blocking#cmd-master": {
-      "scan": 1798033786.993082,
-      "oldest": 1796735805,
+      "scan": 1798075731.236128,
+      "oldest": 1796779062,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-cmd-master",
       "current_job_hours": 2.5,
       "job_hours": {
-        "2.5": 1798042786.993082
+        "2.5": 1798084731.236128
       },
       "rows": {
         "overall": true,
@@ -99,13 +99,13 @@
       }
     },
     "sig-release-master-blocking#conformance-ga-only": {
-      "scan": 1798033786.993082,
-      "oldest": 1796740099,
+      "scan": 1798075731.236128,
+      "oldest": 1796783258,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-conformance-kind-ga-only",
       "current_job_hours": 3.0,
       "job_hours": {
-        "3": 1798044586.993082
+        "3": 1798086531.236128
       },
       "rows": {
         "overall": true,
@@ -113,13 +113,13 @@
       }
     },
     "sig-release-master-blocking#gce-cos-alphafeatures-master": {
-      "scan": 1798033786.993082,
-      "oldest": 1796741559,
+      "scan": 1798075731.236128,
+      "oldest": 1796777621,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-alphafeatures-master",
       "current_job_hours": 2.83,
       "job_hours": {
-        "2.83": 1798043974.993082
+        "2.83": 1798085919.236128
       },
       "rows": {
         "overall": true,
@@ -127,13 +127,13 @@
       }
     },
     "sig-release-master-blocking#gce-cos-default-master": {
-      "scan": 1798033786.993082,
+      "scan": 1798075731.236128,
       "oldest": 1797647454,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master",
       "current_job_hours": 2.83,
       "job_hours": {
-        "2.83": 1798043974.993082
+        "2.83": 1798085919.236128
       },
       "rows": {
         "overall": true,
@@ -141,13 +141,13 @@
       }
     },
     "sig-release-master-blocking#gce-cos-master-default": {
-      "scan": 1798033786.993082,
+      "scan": 1798075731.236128,
       "oldest": 1797798330,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce",
       "current_job_hours": 2.83,
       "job_hours": {
-        "2.83": 1798043974.993082
+        "2.83": 1798085919.236128
       },
       "rows": {
         "overall": true,
@@ -155,13 +155,13 @@
       }
     },
     "sig-release-master-blocking#gce-device-plugin-gpu-master": {
-      "scan": 1798033786.993082,
-      "oldest": 1796736640,
+      "scan": 1798075731.236128,
+      "oldest": 1796779840,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-device-plugin-gpu",
       "current_job_hours": 1.83,
       "job_hours": {
-        "1.83": 1798040374.993082
+        "1.83": 1798082319.236128
       },
       "rows": {
         "overall": true,
@@ -169,13 +169,13 @@
       }
     },
     "sig-release-master-blocking#gce-master-scale-performance-100": {
-      "scan": 1798033786.993082,
-      "oldest": 1796737842,
+      "scan": 1798075731.236128,
+      "oldest": 1796776960,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-scale-performance-100",
       "current_job_hours": 1.5,
       "job_hours": {
-        "1.5": 1798039186.993082
+        "1.5": 1798081131.236128
       },
       "rows": {
         "overall": true,
@@ -183,13 +183,13 @@
       }
     },
     "sig-release-master-blocking#gce-ubuntu-master-containerd": {
-      "scan": 1798033786.993082,
+      "scan": 1798075731.236128,
       "oldest": 1797740904,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd",
       "current_job_hours": 2.25,
       "job_hours": {
-        "2.25": 1798041886.993082
+        "2.25": 1798083831.236128
       },
       "rows": {
         "overall": true,
@@ -197,13 +197,13 @@
       }
     },
     "sig-release-master-blocking#integration-arm64-master": {
-      "scan": 1798033786.993082,
-      "oldest": 1796736226,
+      "scan": 1798075731.236128,
+      "oldest": 1796779531,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master",
       "current_job_hours": 2.5,
       "job_hours": {
-        "2.5": 1798042786.993082
+        "2.5": 1798084731.236128
       },
       "rows": {
         "overall": true,
@@ -211,13 +211,13 @@
       }
     },
     "sig-release-master-blocking#integration-master": {
-      "scan": 1798033786.993082,
-      "oldest": 1796736223,
+      "scan": 1798075731.236128,
+      "oldest": 1796779621,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-integration-master",
       "current_job_hours": 2.5,
       "job_hours": {
-        "2.5": 1798042786.993082
+        "2.5": 1798084731.236128
       },
       "rows": {
         "overall": true,
@@ -225,13 +225,13 @@
       }
     },
     "sig-release-master-blocking#kind-ipv6-master": {
-      "scan": 1798033786.993082,
+      "scan": 1798075731.236128,
       "oldest": 1797794516,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6",
       "current_job_hours": 1.5,
       "job_hours": {
-        "1.5": 1798039186.993082
+        "1.5": 1798081131.236128
       },
       "rows": {
         "overall": true,
@@ -239,13 +239,13 @@
       }
     },
     "sig-release-master-blocking#kind-master": {
-      "scan": 1798033786.993082,
+      "scan": 1798075731.236128,
       "oldest": 1797722635,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind",
       "current_job_hours": 1.5,
       "job_hours": {
-        "1.5": 1798039186.993082
+        "1.5": 1798081131.236128
       },
       "rows": {
         "overall": true,
@@ -253,13 +253,13 @@
       }
     },
     "sig-release-master-blocking#kind-master-beta-features": {
-      "scan": 1798033786.993082,
+      "scan": 1798075731.236128,
       "oldest": 1797708654,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features",
       "current_job_hours": 1.5,
       "job_hours": {
-        "1.5": 1798039186.993082
+        "1.5": 1798081131.236128
       },
       "rows": {
         "overall": true,
@@ -267,13 +267,13 @@
       }
     },
     "sig-release-master-blocking#sig-network-kind, loadbalancer": {
-      "scan": 1798033786.993082,
-      "oldest": 1796735439,
+      "scan": 1798075731.236128,
+      "oldest": 1796778819,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-kind-cloud-provider-loadbalancer",
       "current_job_hours": 1.0,
       "job_hours": {
-        "1": 1798037386.993082
+        "1": 1798079331.236128
       },
       "rows": {
         "overall": true,
@@ -281,13 +281,13 @@
       }
     },
     "sig-release-master-blocking#skew-cluster-latest-kubectl-stable2-gce": {
-      "scan": 1798033786.993082,
-      "oldest": 1796746030,
+      "scan": 1798075731.236128,
+      "oldest": 1796789230,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-master-new-gci-kubectl-skew",
       "current_job_hours": 2.83,
       "job_hours": {
-        "2.83": 1798043974.993082
+        "2.83": 1798085919.236128
       },
       "rows": {
         "overall": true,
@@ -295,13 +295,13 @@
       }
     },
     "sig-release-master-blocking#verify-master": {
-      "scan": 1798033786.993082,
-      "oldest": 1796738020,
+      "scan": 1798075731.236128,
+      "oldest": 1796781459,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-verify-master",
       "current_job_hours": 2.5,
       "job_hours": {
-        "2.5": 1798042786.993082
+        "2.5": 1798084731.236128
       },
       "rows": {
         "overall": true,
@@ -309,13 +309,13 @@
       }
     },
     "sig-release-master-informing#Conformance - EC2 - arm64 - master": {
-      "scan": 1798033786.993082,
-      "oldest": 1796748583,
+      "scan": 1798075731.236128,
+      "oldest": 1796791783,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-ec2-arm64-conformance-latest",
       "current_job_hours": 4.5,
       "job_hours": {
-        "4.5": 1798049986.993082
+        "4.5": 1798091931.236128
       },
       "rows": {
         "overall": true,
@@ -323,13 +323,13 @@
       }
     },
     "sig-release-master-informing#Conformance - EC2 - master": {
-      "scan": 1798033786.993082,
-      "oldest": 1796739588,
+      "scan": 1798075731.236128,
+      "oldest": 1796782784,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-ec2-conformance-latest",
       "current_job_hours": 4.5,
       "job_hours": {
-        "4.5": 1798049986.993082
+        "4.5": 1798091931.236128
       },
       "rows": {
         "overall": true,
@@ -337,13 +337,13 @@
       }
     },
     "sig-release-master-informing#capz-windows-master": {
-      "scan": 1798033786.993082,
-      "oldest": 1796739316,
+      "scan": 1798075731.236128,
+      "oldest": 1796782577,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows",
       "current_job_hours": 4.5,
       "job_hours": {
-        "4.5": 1798049986.993082
+        "4.5": 1798091931.236128
       },
       "rows": {
         "overall": true,
@@ -351,13 +351,13 @@
       }
     },
     "sig-release-master-informing#ci-kind-dra": {
-      "scan": 1798033786.993082,
-      "oldest": 1796744950,
+      "scan": 1798075731.236128,
+      "oldest": 1796788150,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kind-dra",
       "current_job_hours": 2.0,
       "job_hours": {
-        "2": 1798040986.993082
+        "2": 1798082931.236128
       },
       "rows": {
         "overall": true,
@@ -365,13 +365,13 @@
       }
     },
     "sig-release-master-informing#ci-node-crio-dra": {
-      "scan": 1798033786.993082,
-      "oldest": 1796742376,
+      "scan": 1798075731.236128,
+      "oldest": 1796785577,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-node-crio-dra",
       "current_job_hours": 2.0,
       "job_hours": {
-        "2": 1798040986.993082
+        "2": 1798082931.236128
       },
       "rows": {
         "overall": true,
@@ -379,13 +379,13 @@
       }
     },
     "sig-release-master-informing#ci-node-e2e-containerd-2-4-cos-dra": {
-      "scan": 1798033786.993082,
-      "oldest": 1796745138,
+      "scan": 1798075731.236128,
+      "oldest": 1796788339,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-node-e2e-containerd-2-4-cos-dra",
       "current_job_hours": 2.0,
       "job_hours": {
-        "2": 1798040986.993082
+        "2": 1798082931.236128
       },
       "rows": {
         "overall": true,
@@ -393,13 +393,13 @@
       }
     },
     "sig-release-master-informing#ci-node-e2e-containerd-2-4-ubuntu-dra": {
-      "scan": 1798033786.993082,
-      "oldest": 1796745138,
+      "scan": 1798075731.236128,
+      "oldest": 1796788339,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-node-e2e-containerd-2-4-ubuntu-dra",
       "current_job_hours": 2.0,
       "job_hours": {
-        "2": 1798040986.993082
+        "2": 1798082931.236128
       },
       "rows": {
         "overall": true,
@@ -407,13 +407,13 @@
       }
     },
     "sig-release-master-informing#ec2-master-scale-performance-5000": {
-      "scan": 1798033786.993082,
+      "scan": 1798075731.236128,
       "oldest": 1792911731,
       "margin": 8.5,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-ec2-scale-performance-5000",
       "current_job_hours": 8.5,
       "job_hours": {
-        "8.5": 1798064386.993082
+        "8.5": 1798106331.236128
       },
       "rows": {
         "overall": true,
@@ -421,13 +421,13 @@
       }
     },
     "sig-release-master-informing#gce-cos-master-alpha-features": {
-      "scan": 1798033786.993082,
-      "oldest": 1796739250,
+      "scan": 1798075731.236128,
+      "oldest": 1796774170,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-alpha-features",
       "current_job_hours": 3.83,
       "job_hours": {
-        "3.83": 1798047574.993082
+        "3.83": 1798089519.236128
       },
       "rows": {
         "overall": true,
@@ -435,13 +435,13 @@
       }
     },
     "sig-release-master-informing#gce-cos-master-serial": {
-      "scan": 1798033786.993082,
-      "oldest": 1796747411,
+      "scan": 1798075731.236128,
+      "oldest": 1796779510,
       "margin": 9.17,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-serial",
       "current_job_hours": 9.17,
       "job_hours": {
-        "9.17": 1798066798.993082
+        "9.17": 1798108743.236128
       },
       "rows": {
         "overall": true,
@@ -449,13 +449,13 @@
       }
     },
     "sig-release-master-informing#gce-cos-master-slow": {
-      "scan": 1798033786.993082,
-      "oldest": 1796736671,
+      "scan": 1798075731.236128,
+      "oldest": 1796777830,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow",
       "current_job_hours": 3.33,
       "job_hours": {
-        "3.33": 1798045774.993082
+        "3.33": 1798087719.236128
       },
       "rows": {
         "overall": true,
@@ -463,13 +463,13 @@
       }
     },
     "sig-release-master-informing#gce-cos-serial-master": {
-      "scan": 1798033786.993082,
-      "oldest": 1796740721,
+      "scan": 1798075731.236128,
+      "oldest": 1796786684,
       "margin": 11.83,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-serial-master",
       "current_job_hours": 11.83,
       "job_hours": {
-        "11.83": 1798076374.993082
+        "11.83": 1798118319.236128
       },
       "rows": {
         "overall": true,
@@ -477,13 +477,13 @@
       }
     },
     "sig-release-master-informing#gce-cos-slow-master": {
-      "scan": 1798033786.993082,
-      "oldest": 1796736104,
+      "scan": 1798075731.236128,
+      "oldest": 1796779305,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-slow-master",
       "current_job_hours": 3.33,
       "job_hours": {
-        "3.33": 1798045774.993082
+        "3.33": 1798087719.236128
       },
       "rows": {
         "overall": true,
@@ -491,13 +491,13 @@
       }
     },
     "sig-release-master-informing#gce-master-scale-correctness": {
-      "scan": 1798033786.993082,
+      "scan": 1798075731.236128,
       "oldest": 1795539717,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-scale-correctness",
       "current_job_hours": 5.0,
       "job_hours": {
-        "5": 1798051786.993082
+        "5": 1798093731.236128
       },
       "rows": {
         "overall": false,
@@ -505,13 +505,13 @@
       }
     },
     "sig-release-master-informing#gce-master-scale-performance-5000": {
-      "scan": 1798033786.993082,
+      "scan": 1798075731.236128,
       "oldest": 1792947729,
       "margin": 8.0,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-scale-performance-5000",
       "current_job_hours": 8.0,
       "job_hours": {
-        "8": 1798062586.993082
+        "8": 1798104531.236128
       },
       "rows": {
         "overall": true,
@@ -519,13 +519,13 @@
       }
     },
     "sig-release-master-informing#kind-master-alpha-beta-enabled": {
-      "scan": 1798033786.993082,
+      "scan": 1798075731.236128,
       "oldest": 1797393112,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled",
       "current_job_hours": 1.5,
       "job_hours": {
-        "1.5": 1798039186.993082
+        "1.5": 1798081131.236128
       },
       "rows": {
         "overall": true,
@@ -533,13 +533,13 @@
       }
     },
     "sig-release-master-informing#kind-master-alpha-beta-enabled-conformance": {
-      "scan": 1798033786.993082,
-      "oldest": 1796739041,
+      "scan": 1798075731.236128,
+      "oldest": 1796782304,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-conformance",
       "current_job_hours": 1.5,
       "job_hours": {
-        "1.5": 1798039186.993082
+        "1.5": 1798081131.236128
       },
       "rows": {
         "overall": true,
@@ -547,13 +547,13 @@
       }
     },
     "sig-release-master-informing#kind-master-alpha-beta-features": {
-      "scan": 1798033786.993082,
-      "oldest": 1796883159,
+      "scan": 1798075731.236128,
+      "oldest": 1797764515,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features",
       "current_job_hours": 1.5,
       "job_hours": {
-        "1.5": 1798039186.993082
+        "1.5": 1798081131.236128
       },
       "rows": {
         "overall": true,
@@ -561,13 +561,13 @@
       }
     },
     "sig-release-master-informing#kind-master-beta-enabled": {
-      "scan": 1798033786.993082,
+      "scan": 1798075731.236128,
       "oldest": 1797536456,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled",
       "current_job_hours": 1.5,
       "job_hours": {
-        "1.5": 1798039186.993082
+        "1.5": 1798081131.236128
       },
       "rows": {
         "overall": true,
@@ -575,13 +575,13 @@
       }
     },
     "sig-release-master-informing#kind-master-beta-enabled-conformance": {
-      "scan": 1798033786.993082,
-      "oldest": 1796735409,
+      "scan": 1798075731.236128,
+      "oldest": 1796778697,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled-conformance",
       "current_job_hours": 1.5,
       "job_hours": {
-        "1.5": 1798039186.993082
+        "1.5": 1798081131.236128
       },
       "rows": {
         "overall": true,
@@ -589,13 +589,13 @@
       }
     },
     "sig-release-master-informing#kubeadm-kinder-latest": {
-      "scan": 1798033786.993082,
-      "oldest": 1796735384,
+      "scan": 1798075731.236128,
+      "oldest": 1796778704,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-latest",
       "current_job_hours": 1.5,
       "job_hours": {
-        "1.5": 1798039186.993082
+        "1.5": 1798081131.236128
       },
       "rows": {
         "overall": true,
@@ -618,13 +618,13 @@
       "margin": 6
     },
     "sig-release-master-informing#kubeadm-kinder-latest-on-1-38": {
-      "scan": 1798033786.993082,
-      "oldest": 1796738264,
+      "scan": 1798075731.236128,
+      "oldest": 1796781524,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-latest-on-1-38",
       "current_job_hours": 1.5,
       "job_hours": {
-        "1.5": 1798039186.993082
+        "1.5": 1798081131.236128
       },
       "rows": {
         "overall": true,
@@ -647,13 +647,13 @@
       "margin": 6
     },
     "sig-release-master-informing#kubeadm-kinder-upgrade-1-38-latest": {
-      "scan": 1798033786.993082,
-      "oldest": 1796738264,
+      "scan": 1798075731.236128,
+      "oldest": 1796781523,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-38-latest",
       "current_job_hours": 1.5,
       "job_hours": {
-        "1.5": 1798039186.993082
+        "1.5": 1798081131.236128
       },
       "rows": {
         "overall": true,
@@ -661,13 +661,13 @@
       }
     },
     "sig-release-master-informing#periodic-kubernetes-e2e-kind-kms": {
-      "scan": 1798033786.993082,
-      "oldest": 1796753320,
+      "scan": 1798075731.236128,
+      "oldest": 1796796522,
       "margin": 6,
       "query": "kubernetes-ci-logs/logs/periodic-kubernetes-e2e-kind-kms",
       "current_job_hours": 3.0,
       "job_hours": {
-        "3": 1798044586.993082
+        "3": 1798086531.236128
       },
       "rows": {
         "overall": true,
@@ -690,7 +690,7 @@
         },
         "test_group": "ci-kubernetes-gce-conformance-latest"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#build-master": {
       "config": {
@@ -703,7 +703,7 @@
         },
         "test_group": "ci-kubernetes-build"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#build-master-fast": {
       "config": {
@@ -716,7 +716,7 @@
         },
         "test_group": "ci-kubernetes-build-fast"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#ci-kubernetes-unit": {
       "config": {
@@ -729,7 +729,7 @@
         },
         "test_group": "ci-kubernetes-unit"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#ci-node-crio-conformance": {
       "config": {
@@ -742,7 +742,7 @@
         },
         "test_group": "ci-node-crio-conformance"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#ci-node-e2e": {
       "config": {
@@ -755,7 +755,7 @@
         },
         "test_group": "ci-kubernetes-node-e2e-containerd"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#cmd-master": {
       "config": {
@@ -768,7 +768,7 @@
         },
         "test_group": "ci-kubernetes-cmd-master"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#conformance-ga-only": {
       "config": {
@@ -781,7 +781,7 @@
         },
         "test_group": "ci-kubernetes-conformance-kind-ga-only"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#gce-cos-alphafeatures-master": {
       "config": {
@@ -794,7 +794,7 @@
         },
         "test_group": "ci-kubernetes-e2e-gce-cos-alphafeatures-master"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#gce-cos-default-master": {
       "config": {
@@ -807,7 +807,7 @@
         },
         "test_group": "ci-kubernetes-e2e-gce-cos-default-master"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#gce-cos-master-default": {
       "config": {
@@ -820,7 +820,7 @@
         },
         "test_group": "ci-kubernetes-e2e-gci-gce"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#gce-device-plugin-gpu-master": {
       "config": {
@@ -833,7 +833,7 @@
         },
         "test_group": "ci-kubernetes-e2e-gce-device-plugin-gpu"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#gce-master-scale-performance-100": {
       "config": {
@@ -846,7 +846,7 @@
         },
         "test_group": "ci-kubernetes-e2e-gce-scale-performance-100"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#gce-ubuntu-master-containerd": {
       "config": {
@@ -859,7 +859,7 @@
         },
         "test_group": "ci-kubernetes-e2e-ubuntu-gce-containerd"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#integration-arm64-master": {
       "config": {
@@ -872,7 +872,7 @@
         },
         "test_group": "ci-kubernetes-integration-arm64-master"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#integration-master": {
       "config": {
@@ -885,7 +885,7 @@
         },
         "test_group": "ci-kubernetes-integration-master"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#kind-ipv6-master": {
       "config": {
@@ -898,7 +898,7 @@
         },
         "test_group": "ci-kubernetes-e2e-kind-ipv6"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#kind-master": {
       "config": {
@@ -911,7 +911,7 @@
         },
         "test_group": "ci-kubernetes-e2e-kind"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#kind-master-beta-features": {
       "config": {
@@ -924,7 +924,7 @@
         },
         "test_group": "ci-kubernetes-e2e-kind-beta-features"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#sig-network-kind, loadbalancer": {
       "config": {
@@ -937,7 +937,7 @@
         },
         "test_group": "ci-kubernetes-kind-cloud-provider-loadbalancer"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#skew-cluster-latest-kubectl-stable2-gce": {
       "config": {
@@ -950,7 +950,7 @@
         },
         "test_group": "ci-kubernetes-e2e-gce-master-new-gci-kubectl-skew"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-blocking#verify-master": {
       "config": {
@@ -963,7 +963,7 @@
         },
         "test_group": "ci-kubernetes-verify-master"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#Conformance - EC2 - arm64 - master": {
       "config": {
@@ -976,7 +976,7 @@
         },
         "test_group": "ci-kubernetes-ec2-arm64-conformance-latest"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#Conformance - EC2 - master": {
       "config": {
@@ -989,7 +989,7 @@
         },
         "test_group": "ci-kubernetes-ec2-conformance-latest"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#capz-windows-master": {
       "config": {
@@ -1002,7 +1002,7 @@
         },
         "test_group": "ci-kubernetes-e2e-capz-master-windows"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#ci-kind-dra": {
       "config": {
@@ -1015,7 +1015,7 @@
         },
         "test_group": "ci-kind-dra"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#ci-node-crio-dra": {
       "config": {
@@ -1028,7 +1028,7 @@
         },
         "test_group": "ci-node-crio-dra"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#ci-node-e2e-containerd-2-4-cos-dra": {
       "config": {
@@ -1041,7 +1041,7 @@
         },
         "test_group": "ci-node-e2e-containerd-2-4-cos-dra"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#ci-node-e2e-containerd-2-4-ubuntu-dra": {
       "config": {
@@ -1054,7 +1054,7 @@
         },
         "test_group": "ci-node-e2e-containerd-2-4-ubuntu-dra"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#ec2-master-scale-performance-5000": {
       "config": {
@@ -1067,7 +1067,7 @@
         },
         "test_group": "ci-kubernetes-e2e-ec2-scale-performance-5000"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#gce-cos-master-alpha-features": {
       "config": {
@@ -1080,7 +1080,7 @@
         },
         "test_group": "ci-kubernetes-e2e-gci-gce-alpha-features"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#gce-cos-master-serial": {
       "config": {
@@ -1093,7 +1093,7 @@
         },
         "test_group": "ci-kubernetes-e2e-gci-gce-serial"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#gce-cos-master-slow": {
       "config": {
@@ -1106,7 +1106,7 @@
         },
         "test_group": "ci-kubernetes-e2e-gci-gce-slow"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#gce-cos-serial-master": {
       "config": {
@@ -1119,7 +1119,7 @@
         },
         "test_group": "ci-kubernetes-e2e-gce-cos-serial-master"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#gce-cos-slow-master": {
       "config": {
@@ -1132,7 +1132,7 @@
         },
         "test_group": "ci-kubernetes-e2e-gce-cos-slow-master"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#gce-master-scale-correctness": {
       "config": {
@@ -1145,7 +1145,7 @@
         },
         "test_group": "ci-kubernetes-e2e-gce-scale-correctness"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#gce-master-scale-performance-5000": {
       "config": {
@@ -1158,7 +1158,7 @@
         },
         "test_group": "ci-kubernetes-e2e-gce-scale-performance-5000"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#kind-master-alpha-beta-enabled": {
       "config": {
@@ -1171,7 +1171,7 @@
         },
         "test_group": "ci-kubernetes-e2e-kind-alpha-beta-enabled"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#kind-master-alpha-beta-enabled-conformance": {
       "config": {
@@ -1184,7 +1184,7 @@
         },
         "test_group": "ci-kubernetes-e2e-kind-alpha-beta-conformance"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#kind-master-alpha-beta-features": {
       "config": {
@@ -1197,7 +1197,7 @@
         },
         "test_group": "ci-kubernetes-e2e-kind-alpha-beta-features"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#kind-master-beta-enabled": {
       "config": {
@@ -1210,7 +1210,7 @@
         },
         "test_group": "ci-kubernetes-e2e-kind-beta-enabled"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#kind-master-beta-enabled-conformance": {
       "config": {
@@ -1223,7 +1223,7 @@
         },
         "test_group": "ci-kubernetes-e2e-kind-beta-enabled-conformance"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#kubeadm-kinder-latest": {
       "config": {
@@ -1236,7 +1236,7 @@
         },
         "test_group": "ci-kubernetes-e2e-kubeadm-kinder-latest"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#kubeadm-kinder-latest-on-1-37": {
       "config": {
@@ -1262,7 +1262,7 @@
         },
         "test_group": "ci-kubernetes-e2e-kubeadm-kinder-latest-on-1-38"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#kubeadm-kinder-upgrade-1-37-latest": {
       "config": {
@@ -1288,7 +1288,7 @@
         },
         "test_group": "ci-kubernetes-e2e-kubeadm-kinder-upgrade-1-38-latest"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     },
     "sig-release-master-informing#periodic-kubernetes-e2e-kind-kms": {
       "config": {
@@ -1301,30 +1301,30 @@
         },
         "test_group": "periodic-kubernetes-e2e-kind-kms"
       },
-      "read": 1798033786.993082
+      "read": 1798075731.236128
     }
   },
   "testgrid_config": {
     "source": {
-      "test_infra": "7911b2dddcf2165c1d775331b563a8956addcf48",
-      "committed": 1798012442,
+      "test_infra": "a7d831108a49c82f759a6f80176bce61c7a35467",
+      "committed": 1798053845,
       "image": "gcr.io/k8s-staging-test-infra/configurator:v20261212-5973d7b805",
       "digest": "sha256:da702d3ec327af6e6a85c84b9445526a257671be83e76fd6eb1f74a9266b8ef4",
-      "upload": "2135645311337500672",
-      "uploaded": 1798012509
+      "upload": "2135818757413539840",
+      "uploaded": 1798053860
     },
-    "read": 1798033786.993082
+    "read": 1798075731.236128
   },
   "config_uploads": [
     {
-      "build": "2107754478781337600",
-      "commit": "47a93aee1aa480c0dcc991fd69ac7f9c30c1f231",
-      "started": 1791362812,
-      "finished": 1791362817,
+      "build": "2107917455698432000",
+      "commit": "2894d67d5b91534ac46cd9f40f882876cd08fcb5",
+      "started": 1791401669,
+      "finished": 1791401673,
       "listed": 1791841862.377787,
-      "recipe": "47a93aee1aa4-cb25d24903bf",
+      "recipe": "2894d67d5b91-1e2f514bce2c",
       "built": {
-        "committed": 1791362799,
+        "committed": 1791401656,
         "image": "gcr.io/k8s-staging-test-infra/configurator:v20260729-f66136c16c",
         "digest": "sha256:03aabfdf6f0cc5882a7ffd4ff5c2905735e57a569aabf0ec7b7de7ca5f70fe24"
       },
@@ -1377,54 +1377,6 @@
         "sig-release-master-informing#periodic-kubernetes-e2e-kind-kms": "8686fa8f3ee52d25"
       },
       "base": true,
-      "config_digest": "17483a05e54a51f7",
-      "group_changes": {}
-    },
-    {
-      "build": "2107882662642323456",
-      "commit": "e6d1fc1737cc6685dd082c61ad3c156ca1771629",
-      "started": 1791393373,
-      "finished": 1791393378,
-      "listed": 1791841862.377787,
-      "recipe": "e6d1fc1737cc-67d10828a4a5",
-      "built": {
-        "committed": 1791393361,
-        "image": "gcr.io/k8s-staging-test-infra/configurator:v20260729-f66136c16c",
-        "digest": "sha256:03aabfdf6f0cc5882a7ffd4ff5c2905735e57a569aabf0ec7b7de7ca5f70fe24"
-      },
-      "tabs": {},
-      "config_digest": "17483a05e54a51f7",
-      "group_changes": {}
-    },
-    {
-      "build": "2107914441348616192",
-      "commit": "e4a2fc5241b8fc7383bb2752e26771f150682c7e",
-      "started": 1791400950,
-      "finished": 1791400955,
-      "listed": 1791841862.377787,
-      "recipe": "e4a2fc5241b8-70a08083f413",
-      "built": {
-        "committed": 1791400937,
-        "image": "gcr.io/k8s-staging-test-infra/configurator:v20260729-f66136c16c",
-        "digest": "sha256:03aabfdf6f0cc5882a7ffd4ff5c2905735e57a569aabf0ec7b7de7ca5f70fe24"
-      },
-      "tabs": {},
-      "config_digest": "17483a05e54a51f7",
-      "group_changes": {}
-    },
-    {
-      "build": "2107917455698432000",
-      "commit": "2894d67d5b91534ac46cd9f40f882876cd08fcb5",
-      "started": 1791401669,
-      "finished": 1791401673,
-      "listed": 1791841862.377787,
-      "recipe": "2894d67d5b91-1e2f514bce2c",
-      "built": {
-        "committed": 1791401656,
-        "image": "gcr.io/k8s-staging-test-infra/configurator:v20260729-f66136c16c",
-        "digest": "sha256:03aabfdf6f0cc5882a7ffd4ff5c2905735e57a569aabf0ec7b7de7ca5f70fe24"
-      },
-      "tabs": {},
       "config_digest": "17483a05e54a51f7",
       "group_changes": {}
     },
@@ -7581,6 +7533,38 @@
       "recipe": "7911b2dddcf2-6bca42c88f09",
       "built": {
         "committed": 1798012442,
+        "image": "gcr.io/k8s-staging-test-infra/configurator:v20261212-5973d7b805",
+        "digest": "sha256:da702d3ec327af6e6a85c84b9445526a257671be83e76fd6eb1f74a9266b8ef4"
+      },
+      "tabs": {},
+      "config_digest": "fa9a53dadf231845",
+      "group_changes": {}
+    },
+    {
+      "build": "2135806672516419584",
+      "commit": "55499d670684a6851d0e5d09f9dcdb19f1e7cc23",
+      "started": 1798050976,
+      "finished": 1798050981,
+      "listed": 1798075731.236128,
+      "recipe": "55499d670684-08195bf97c7f",
+      "built": {
+        "committed": 1798050964,
+        "image": "gcr.io/k8s-staging-test-infra/configurator:v20261212-5973d7b805",
+        "digest": "sha256:da702d3ec327af6e6a85c84b9445526a257671be83e76fd6eb1f74a9266b8ef4"
+      },
+      "tabs": {},
+      "config_digest": "fa9a53dadf231845",
+      "group_changes": {}
+    },
+    {
+      "build": "2135818757413539840",
+      "commit": "a7d831108a49c82f759a6f80176bce61c7a35467",
+      "started": 1798053855,
+      "finished": 1798053860,
+      "listed": 1798075731.236128,
+      "recipe": "a7d831108a49-8333f9ac68f4",
+      "built": {
+        "committed": 1798053845,
         "image": "gcr.io/k8s-staging-test-infra/configurator:v20261212-5973d7b805",
         "digest": "sha256:da702d3ec327af6e6a85c84b9445526a257671be83e76fd6eb1f74a9266b8ef4"
       },

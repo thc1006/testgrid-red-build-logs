@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-gci-gce-serial",
+  "build": "2135697287949586432",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-serial",
+  "started": 1798024888,
+  "created": 1798024887,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "gce-cos-master-serial",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] CSI Volumes [Driver: pd.csi.storage.gke.io] [Provider:gce] [Testpattern: Generic Ephemeral-volume (block volmode) (late-binding)] ephemeral should create read/write inline ephemeral volume [Serial]",
+          "status": "FAIL",
+          "message": "[FAILED] PersistentVolume pvc-c511950d-6a72-4752-ae4d-e394e09eb9ec sti...t/e2e/storage/testsuites/provisioning.go:1224 @ 12/23/26 15:06:10.802\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gci-gce-serial.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.focus=\\[Serial\\]|\\[Disrupti...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798041783,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.352+be76cbd32f695f",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-serial/2135697287949586432",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-serial/2135697287949586432/build-log.txt",
+  "log": {
+    "bytes": 225312,
+    "md5": "e61e40a10e795d84212b446b4a6b5728",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 31557,
+    "gcs": {
+      "generation": "1798041811912983",
+      "md5": "e61e40a10e795d84212b446b4a6b5728",
+      "crc32c": "ffc5df02",
+      "bytes": 225312,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 69769,
+    "md5": "18b88f4586471ceb585aaeedb83d942e",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 10534,
+    "gcs": {
+      "generation": "1798041813793162",
+      "md5": "18b88f4586471ceb585aaeedb83d942e",
+      "crc32c": "928bb356",
+      "bytes": 69769,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-24T012851Z",
+  "archived_at": 1798075731.0,
+  "settled": true,
+  "final": false
+}
