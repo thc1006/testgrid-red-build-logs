@@ -1,0 +1,63 @@
+{
+  "job": "ci-kubernetes-e2e-capz-master-windows",
+  "build": "2136387592545898496",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows",
+  "started": 1798189486,
+  "created": 1798189468,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "capz-windows-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-capz-master-windows.Overall",
+          "status": "FAIL",
+          "message": "Build failed outside of test results"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798189852,
+  "commits": {
+    "kubernetes-sigs/windows-testing": "f80b21e584fab8633c7b12e2eace859bcf66473f",
+    "kubernetes-sigs/cluster-api-provider-azure": "32e95b99723f2b0151c24ff8bac0c5b893e53f9c",
+    "kubernetes-sigs/cloud-provider-azure": "5f90f289460ece3598bf14e5b40cf831e0399fca"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows/2136387592545898496",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows/2136387592545898496/build-log.txt",
+  "log": {
+    "bytes": 9715,
+    "md5": "0e0b726628f46585a9b164487e9d158d",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 2389,
+    "gcs": {
+      "generation": "1798189852796221",
+      "md5": "0e0b726628f46585a9b164487e9d158d",
+      "crc32c": "cbb0dde1",
+      "bytes": 9715,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 91574,
+    "md5": "0420570a46096669ed7eeee1cea9fa66",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12988,
+    "gcs": {
+      "generation": "1798189855014363",
+      "md5": "0420570a46096669ed7eeee1cea9fa66",
+      "crc32c": "505f2bd7",
+      "bytes": 91574,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-25T124429Z",
+  "archived_at": 1798202669.0,
+  "settled": true,
+  "final": false
+}

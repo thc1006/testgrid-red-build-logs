@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind",
+  "build": "2136251443332517888",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind",
+  "started": 1798157044,
+  "created": 1798157008,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master",
+      "tab_status": "PASSING",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] PVC Protection Verify that scheduling of a pod that uses PVC that is being deleted fails and the pod becomes Unschedulable",
+          "status": "FAIL",
+          "message": "[FAILED] While creating second pod that uses a PVC that is being delet...rnetes/test/e2e/storage/pvc_protection.go:160 @ 12/25/26 00:15:40.244\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798158781,
+  "commits": {
+    "kubernetes/kubernetes": "99bf58449c7bc01d5de02b645c60b9f9ab7c2a98"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2136251443332517888",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2136251443332517888/build-log.txt",
+  "log": {
+    "bytes": 124591,
+    "md5": "61a81ad2c5e04ebb01b7e702310f8b77",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 20103,
+    "gcs": {
+      "generation": "1798158794330956",
+      "md5": "61a81ad2c5e04ebb01b7e702310f8b77",
+      "crc32c": "5793ad01",
+      "bytes": 124591,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 98189,
+    "md5": "c0ee3518ccbb6ea3e28f2287b3cdac8a",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12832,
+    "gcs": {
+      "generation": "1798158796754211",
+      "md5": "c0ee3518ccbb6ea3e28f2287b3cdac8a",
+      "crc32c": "adc6474b",
+      "bytes": 98189,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-25T124429Z",
+  "archived_at": 1798202669.0,
+  "settled": true,
+  "final": false
+}

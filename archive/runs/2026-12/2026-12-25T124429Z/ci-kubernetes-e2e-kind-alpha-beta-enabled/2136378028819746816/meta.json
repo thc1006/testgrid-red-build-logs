@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-alpha-beta-enabled",
+  "build": "2136378028819746816",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled",
+  "started": 1798187221,
+  "created": 1798187188,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kind-master-alpha-beta-enabled",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] CSI Volumes [Driver: csi-hostpath] [Testpattern: Dynamic PV (default fs)(allowExpansion)] volume-expand Verify if offline PVC expansion works",
+          "status": "FAIL",
+          "message": "[FAILED] While creating pods for resizing: pod \"pod-fc2cff08-d5b1-49d9...t/e2e/storage/testsuites/volume_expand.go:226 @ 12/25/26 08:39:05.219\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-alpha-beta-enabled.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798188807,
+  "commits": {
+    "kubernetes/kubernetes": "93a0fa4e2f206a88f7ae0923bd9aa761b1fccc33"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2136378028819746816",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2136378028819746816/build-log.txt",
+  "log": {
+    "bytes": 211659,
+    "md5": "a9c058d93b4fc17eeb683e45b624a34e",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 28580,
+    "gcs": {
+      "generation": "1798188821305062",
+      "md5": "a9c058d93b4fc17eeb683e45b624a34e",
+      "crc32c": "14b1a214",
+      "bytes": 211659,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 97247,
+    "md5": "4028ae9c0a1c7faa4004f8d930a7d753",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12712,
+    "gcs": {
+      "generation": "1798188823421553",
+      "md5": "4028ae9c0a1c7faa4004f8d930a7d753",
+      "crc32c": "944b5138",
+      "bytes": 97247,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-25T124429Z",
+  "archived_at": 1798202669.0,
+  "settled": true,
+  "final": false
+}

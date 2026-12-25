@@ -1,0 +1,45 @@
+{
+  "run": "2026-12-25T124429Z",
+  "outcome": "ok",
+  "started": 1798202690.3247528,
+  "finished": 1798202708.8427923,
+  "tool": {
+    "commit": "79e98e96f44973b70aeeed7ea4479d6f4ef6587a",
+    "modified": false
+  },
+  "github": {
+    "repository": "thc1006/testgrid-red-build-logs",
+    "run_id": "51786889164",
+    "run_attempt": "1"
+  },
+  "scope": {
+    "window": {
+      "from": 1798029869.8921697,
+      "to": 1798202669.8921697
+    },
+    "tabs": 46,
+    "builds": 2558,
+    "compared_with_gcs": 394,
+    "sevenths": [
+      1
+    ],
+    "differ": 0,
+    "not_settled": 0,
+    "assets": {
+      "uploaded": 146,
+      "compared_with_gcs": 29,
+      "downloaded": 1
+    },
+    "red_on_testgrid": 22,
+    "red_not_settled": 0,
+    "gcs_builds": 1976,
+    "judged_by_rule": 27
+  },
+  "problem_count": 0,
+  "problems": [],
+  "note_count": 2,
+  "notes": [
+    "ci-kubernetes-e2e-gce-cos-default-master/2136413261665406976: ERROR, TestGrid paints it NO_RESULT (not red, not archived)",
+    "ci-kubernetes-unit/2136141970794352640: ERROR, not listed on TestGrid (not archived)"
+  ]
+}

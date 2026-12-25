@@ -1,0 +1,19 @@
+# Run 2026-12-25 12:44:29 UTC
+
+46 tabs read (0 failed), 165 red builds on TestGrid. This run archived 6 new builds.
+TestGrid's config: test-infra 124c19cce079 of 2026-12-24T18:16:04Z, uploaded 2026-12-24T18:16:20Z, read by this run.
+
+[run.json](run.json) has the details; [INDEX.md](../../../INDEX.md) lists the archived builds of the last 14 days, and links a page for each week. A file marked provisional may have been taken before Prow finished uploading; it is compared with GCS on every run and fetched again if GCS changes.
+
+## Builds archived by this run (6)
+
+### 2026-12-25
+
+| Time | Tab | Build | Red tests | Files |
+|---|---|---|---|---|
+| 09:04 | informing#capz-windows-master | [ci-kubernetes-e2e-capz-master-windows 2136387592545898496](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows/2136387592545898496) | ci-kubernetes-e2e-capz-master-windows.Overall | [build-log.txt.gz](../../../runs/2026-12/2026-12-25T124429Z/ci-kubernetes-e2e-capz-master-windows/2136387592545898496/build-log.txt.gz) [podinfo.json.gz](../../../runs/2026-12/2026-12-25T124429Z/ci-kubernetes-e2e-capz-master-windows/2136387592545898496/podinfo.json.gz) |
+| 08:27 | informing#kind-master-alpha-beta-enabled | [ci-kubernetes-e2e-kind-alpha-beta-enabled 2136378028819746816](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2136378028819746816) | Kubernetes e2e suite.\[It\] \[sig-storage\] CSI Volumes \[Driver: csi-hostpath\] \[Testpattern: D (+1) | [build-log.txt.gz](../../../runs/2026-12/2026-12-25T124429Z/ci-kubernetes-e2e-kind-alpha-beta-enabled/2136378028819746816/build-log.txt.gz) [podinfo.json.gz](../../../runs/2026-12/2026-12-25T124429Z/ci-kubernetes-e2e-kind-alpha-beta-enabled/2136378028819746816/podinfo.json.gz) |
+| 06:22 | blocking#cmd-master | [ci-kubernetes-cmd-master 2136346572047257600](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-cmd-master/2136346572047257600) | test-cmd.run\_kubectl\_apply\_tests (+1) | [build-log.txt.gz](../../../runs/2026-12/2026-12-25T124429Z/ci-kubernetes-cmd-master/2136346572047257600/build-log.txt.gz) [podinfo.json.gz](../../../runs/2026-12/2026-12-25T124429Z/ci-kubernetes-cmd-master/2136346572047257600/podinfo.json.gz) |
+| 04:37 | informing#gce-cos-master-slow | [ci-kubernetes-e2e-gci-gce-slow 2136320399615463424](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2136320399615463424) | Kubernetes e2e suite.\[It\] \[sig-network\] LoadBalancers ExternalTrafficPolicy: Local \[Featur (+2) | [build-log.txt.gz](../../../runs/2026-12/2026-12-25T124429Z/ci-kubernetes-e2e-gci-gce-slow/2136320399615463424/build-log.txt.gz) [podinfo.json.gz](../../../runs/2026-12/2026-12-25T124429Z/ci-kubernetes-e2e-gci-gce-slow/2136320399615463424/podinfo.json.gz) |
+| 03:16 | blocking#gce-ubuntu-master-containerd | [ci-kubernetes-e2e-ubuntu-gce-containerd 2136300014861815808](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2136300014861815808) | Kubernetes e2e suite.\[It\] \[sig-storage\] Volume metrics PVC should create prometheus metric (+2) | [build-log.txt.gz](../../../runs/2026-12/2026-12-25T124429Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2136300014861815808/build-log.txt.gz) [podinfo.json.gz](../../../runs/2026-12/2026-12-25T124429Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2136300014861815808/podinfo.json.gz) |
+| 00:04 | blocking#kind-master | [ci-kubernetes-e2e-kind 2136251443332517888](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2136251443332517888) | Kubernetes e2e suite.\[It\] \[sig-storage\] PVC Protection Verify that scheduling of a pod tha (+1) | [build-log.txt.gz](../../../runs/2026-12/2026-12-25T124429Z/ci-kubernetes-e2e-kind/2136251443332517888/build-log.txt.gz) [podinfo.json.gz](../../../runs/2026-12/2026-12-25T124429Z/ci-kubernetes-e2e-kind/2136251443332517888/podinfo.json.gz) |
