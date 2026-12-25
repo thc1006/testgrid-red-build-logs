@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-integration-master",
+  "build": "2136106990575816704",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-integration-master",
+  "started": 1798122600,
+  "created": 1798122568,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "integration-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-integration-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "[sig-api-machinery] k8s.io/apiextensions-apiserver/test.integration",
+          "status": "FAIL",
+          "message": "Failed\n=== RUN   TestApplyCRDuringCRDFinalization\n    testserver.go:31...ndition to be set\n--- FAIL: TestApplyCRDuringCRDFinalization (32.96s)\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798124948,
+  "commits": {
+    "kubernetes/kubernetes": "64ce296e3c4ff1a759dc515e6bb4905b29a1a224"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2136106990575816704",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2136106990575816704/build-log.txt",
+  "log": {
+    "bytes": 175798,
+    "md5": "0f2db42c065a7fda7d61f92365ae4286",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 13829,
+    "gcs": {
+      "generation": "1798124951846942",
+      "md5": "0f2db42c065a7fda7d61f92365ae4286",
+      "crc32c": "1389e715",
+      "bytes": 175798,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 97256,
+    "md5": "86fbd7186658ef7b3e3865ffa32533c3",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12587,
+    "gcs": {
+      "generation": "1798124954193504",
+      "md5": "86fbd7186658ef7b3e3865ffa32533c3",
+      "crc32c": "2df0db47",
+      "bytes": 97256,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-25T004504Z",
+  "archived_at": 1798159504.0,
+  "settled": true,
+  "final": false
+}

@@ -62,6 +62,6 @@
   "node_e2e": false,
   "archived_by_run": "2026-12-24T124431Z",
   "archived_at": 1798116271.0,
-  "settled": false,
+  "settled": true,
   "final": false
 }

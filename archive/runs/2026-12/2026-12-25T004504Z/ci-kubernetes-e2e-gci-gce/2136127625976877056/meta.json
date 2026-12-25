@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-gci-gce",
+  "build": "2136127625976877056",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce",
+  "started": 1798127488,
+  "created": 1798127488,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-master-default",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-gci-gce.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-network] Services should implement NodePort and HealthCheckNodePort correctly when ExternalTrafficPolicy changes",
+          "status": "FAIL",
+          "message": "[FAILED] updating ExternalTrafficPolicy and HealthCheckNodePort: faile...o/kubernetes/test/e2e/network/service.go:4036 @ 12/24/26 16:04:41.771\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798129989,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.376+64ce296e3c4ff1",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2136127625976877056",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2136127625976877056/build-log.txt",
+  "log": {
+    "bytes": 153550,
+    "md5": "b44f18e2f772361921c8b6b33732cff0",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 24591,
+    "gcs": {
+      "generation": "1798130004820058",
+      "md5": "b44f18e2f772361921c8b6b33732cff0",
+      "crc32c": "e39f4d8f",
+      "bytes": 153550,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 90569,
+    "md5": "111ca87293712369d4fe043ba27b3bb4",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12136,
+    "gcs": {
+      "generation": "1798130007420859",
+      "md5": "111ca87293712369d4fe043ba27b3bb4",
+      "crc32c": "278eecf8",
+      "bytes": 90569,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-25T004504Z",
+  "archived_at": 1798159504.0,
+  "settled": true,
+  "final": false
+}

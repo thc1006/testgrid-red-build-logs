@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-beta-features",
+  "build": "2136115294639230976",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features",
+  "started": 1798124584,
+  "created": 1798124548,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master-beta-features",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-api-machinery] CustomResourceValidationRules [Privileged:ClusterAdmin] MUST fail validation for create of a custom resource that does not satisfy the x-kubernetes-validations rules",
+          "status": "FAIL",
+          "message": "[FAILED] creating CustomResourceDefinition: customresourcedefinitions..../e2e/apimachinery/crd_validation_rules.go:133 @ 12/24/26 15:08:35.117\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-beta-features.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798126231,
+  "commits": {
+    "kubernetes/kubernetes": "64ce296e3c4ff1a759dc515e6bb4905b29a1a224"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2136115294639230976",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2136115294639230976/build-log.txt",
+  "log": {
+    "bytes": 104029,
+    "md5": "8966c4a745a1b23af822904f67b74669",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 16292,
+    "gcs": {
+      "generation": "1798126246896185",
+      "md5": "8966c4a745a1b23af822904f67b74669",
+      "crc32c": "0f89313e",
+      "bytes": 104029,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 99215,
+    "md5": "d76069c54a64f8ec2595135bb0cc110a",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12954,
+    "gcs": {
+      "generation": "1798126249603439",
+      "md5": "d76069c54a64f8ec2595135bb0cc110a",
+      "crc32c": "603a05bd",
+      "bytes": 99215,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-25T004504Z",
+  "archived_at": 1798159504.0,
+  "settled": true,
+  "final": false
+}
