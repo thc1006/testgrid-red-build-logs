@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-beta-features",
+  "build": "2136661650869063680",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features",
+  "started": 1798254838,
+  "created": 1798254809,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master-beta-features",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-scheduling] WorkloadAwarePreemption [FeatureGate:GenericWorkload] workload-aware preemption should preempt partial group with Single disruption mode by an individual pod [Beta] [Feature:OffByDefault]",
+          "status": "FAIL",
+          "message": "[FAILED] failed to create PodGroup pg-victim-workload-aware-preemption...e2e/scheduling/workload_aware_preemption.go:72 @ 12/26/26 03:27:39.08\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-beta-features.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798256493,
+  "commits": {
+    "kubernetes/kubernetes": "83ac48fc3a61a6e5a05246f1b1f73147d353c33c"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2136661650869063680",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2136661650869063680/build-log.txt",
+  "log": {
+    "bytes": 123327,
+    "md5": "d6d4c1f511528b98b7f3f9d2868d713d",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 19222,
+    "gcs": {
+      "generation": "1798256507609717",
+      "md5": "d6d4c1f511528b98b7f3f9d2868d713d",
+      "crc32c": "746f0da6",
+      "bytes": 123327,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 99170,
+    "md5": "8eab2260d90772020dcabc7a20a7a777",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12935,
+    "gcs": {
+      "generation": "1798256510586440",
+      "md5": "8eab2260d90772020dcabc7a20a7a777",
+      "crc32c": "ee7249c7",
+      "bytes": 99170,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-26T124615Z",
+  "archived_at": 1798289175.0,
+  "settled": true,
+  "final": false
+}

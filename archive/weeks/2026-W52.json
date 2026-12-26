@@ -1,5 +1,180 @@
 [
   {
+    "time": 1798276804,
+    "job": "ci-kubernetes-e2e-kind-alpha-beta-features",
+    "build": "2136753758028173312",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#kind-master-alpha-beta-features"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs] [Testpattern: Pre-provisioned PV (default fs)] volumes should allow exec of files on the volume",
+      "ci-kubernetes-e2e-kind-alpha-beta-features.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-26T124615Z/ci-kubernetes-e2e-kind-alpha-beta-features/2136753758028173312",
+    "run": "2026-12-26T124615Z",
+    "files": [
+      "runs/2026-12/2026-12-26T124615Z/ci-kubernetes-e2e-kind-alpha-beta-features/2136753758028173312/build-log.txt.gz",
+      "runs/2026-12/2026-12-26T124615Z/ci-kubernetes-e2e-kind-alpha-beta-features/2136753758028173312/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 268407,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2136753758028173312"
+  },
+  {
+    "time": 1798274766,
+    "job": "ci-kubernetes-integration-arm64-master",
+    "build": "2136745202923081728",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-arm64-master"
+    ],
+    "red_tests": [
+      "[sig-api-machinery] k8s.io/kubernetes/test/integration.examples",
+      "ci-kubernetes-integration-arm64-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-26T124615Z/ci-kubernetes-integration-arm64-master/2136745202923081728",
+    "run": "2026-12-26T124615Z",
+    "files": [
+      "runs/2026-12/2026-12-26T124615Z/ci-kubernetes-integration-arm64-master/2136745202923081728/build-log.txt.gz",
+      "runs/2026-12/2026-12-26T124615Z/ci-kubernetes-integration-arm64-master/2136745202923081728/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 651863,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2136745202923081728"
+  },
+  {
+    "time": 1798269600,
+    "job": "ci-kubernetes-e2e-kind-alpha-beta-features",
+    "build": "2136723558791909376",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#kind-master-alpha-beta-features"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS with multiple PVs and PVCs all in same ns should create 2 PVs and 4 PVCs: test write access",
+      "ci-kubernetes-e2e-kind-alpha-beta-features.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-26T124615Z/ci-kubernetes-e2e-kind-alpha-beta-features/2136723558791909376",
+    "run": "2026-12-26T124615Z",
+    "files": [
+      "runs/2026-12/2026-12-26T124615Z/ci-kubernetes-e2e-kind-alpha-beta-features/2136723558791909376/build-log.txt.gz",
+      "runs/2026-12/2026-12-26T124615Z/ci-kubernetes-e2e-kind-alpha-beta-features/2136723558791909376/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 250392,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2136723558791909376"
+  },
+  {
+    "time": 1798264530,
+    "job": "ci-kubernetes-e2e-gci-gce-slow",
+    "build": "2136702419319394304",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#gce-cos-master-slow"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-network] LoadBalancers [Feature:LoadBalancer] should be able to change the type and ports of a UDP service [Slow]",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gci-gce-slow.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-26T124615Z/ci-kubernetes-e2e-gci-gce-slow/2136702419319394304",
+    "run": "2026-12-26T124615Z",
+    "files": [
+      "runs/2026-12/2026-12-26T124615Z/ci-kubernetes-e2e-gci-gce-slow/2136702419319394304/build-log.txt.gz",
+      "runs/2026-12/2026-12-26T124615Z/ci-kubernetes-e2e-gci-gce-slow/2136702419319394304/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 224108,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2136702419319394304"
+  },
+  {
+    "time": 1798260092,
+    "job": "ci-kubernetes-integration-master",
+    "build": "2136683544779427840",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-master"
+    ],
+    "red_tests": [
+      "[sig-scheduling] k8s.io/kubernetes/test/integration/scheduler/preemption.podgroup",
+      "ci-kubernetes-integration-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-26T124615Z/ci-kubernetes-integration-master/2136683544779427840",
+    "run": "2026-12-26T124615Z",
+    "files": [
+      "runs/2026-12/2026-12-26T124615Z/ci-kubernetes-integration-master/2136683544779427840/build-log.txt.gz",
+      "runs/2026-12/2026-12-26T124615Z/ci-kubernetes-integration-master/2136683544779427840/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 332228,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2136683544779427840"
+  },
+  {
+    "time": 1798254838,
+    "job": "ci-kubernetes-e2e-kind-beta-features",
+    "build": "2136661650869063680",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-master-beta-features"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-scheduling] WorkloadAwarePreemption [FeatureGate:GenericWorkload] workload-aware preemption should preempt partial group with Single disruption mode by an individual pod [Beta] [Feature:OffByDefault]",
+      "ci-kubernetes-e2e-kind-beta-features.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-26T124615Z/ci-kubernetes-e2e-kind-beta-features/2136661650869063680",
+    "run": "2026-12-26T124615Z",
+    "files": [
+      "runs/2026-12/2026-12-26T124615Z/ci-kubernetes-e2e-kind-beta-features/2136661650869063680/build-log.txt.gz",
+      "runs/2026-12/2026-12-26T124615Z/ci-kubernetes-e2e-kind-beta-features/2136661650869063680/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 222497,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2136661650869063680"
+  },
+  {
     "time": 1798239725,
     "job": "ci-kubernetes-unit",
     "build": "2136597989605511168",
@@ -20,7 +195,7 @@
     ],
     "remote": [],
     "bytes": 344109,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,
@@ -520,7 +695,7 @@
     "remote": [],
     "bytes": 292977,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -550,7 +725,7 @@
     "remote": [],
     "bytes": 228161,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -579,7 +754,7 @@
     "remote": [],
     "bytes": 260788,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -610,7 +785,7 @@
     "remote": [],
     "bytes": 315071,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -639,7 +814,7 @@
     "remote": [],
     "bytes": 283282,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -669,7 +844,7 @@
     "remote": [],
     "bytes": 318713,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,

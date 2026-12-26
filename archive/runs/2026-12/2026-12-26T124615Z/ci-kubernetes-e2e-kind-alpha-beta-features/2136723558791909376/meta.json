@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-alpha-beta-features",
+  "build": "2136723558791909376",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features",
+  "started": 1798269600,
+  "created": 1798269569,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kind-master-alpha-beta-features",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-kind-alpha-beta-features.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS with multiple PVs and PVCs all in same ns should create 2 PVs and 4 PVCs: test write access",
+          "status": "FAIL",
+          "message": "[FAILED] pod \"pvc-tester-wzlsb\" did not exit with Success: pod \"pvc-te...es/test/e2e/storage/persistent_volumes.go:340 @ 12/26/26 07:31:16.327\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798271206,
+  "commits": {
+    "kubernetes/kubernetes": "83ac48fc3a61a6e5a05246f1b1f73147d353c33c"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2136723558791909376",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2136723558791909376/build-log.txt",
+  "log": {
+    "bytes": 150670,
+    "md5": "9c2044c48996ae7776e96da8720efe0b",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 22988,
+    "gcs": {
+      "generation": "1798271219725292",
+      "md5": "9c2044c48996ae7776e96da8720efe0b",
+      "crc32c": "ece35a33",
+      "bytes": 150670,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 99722,
+    "md5": "9cf7d2464672f137c393c931b89c8b02",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12875,
+    "gcs": {
+      "generation": "1798271222168328",
+      "md5": "9cf7d2464672f137c393c931b89c8b02",
+      "crc32c": "5fa97c0a",
+      "bytes": 99722,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-26T124615Z",
+  "archived_at": 1798289175.0,
+  "settled": true,
+  "final": false
+}

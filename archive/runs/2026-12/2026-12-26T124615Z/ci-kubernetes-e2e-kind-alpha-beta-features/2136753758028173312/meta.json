@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-alpha-beta-features",
+  "build": "2136753758028173312",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features",
+  "started": 1798276804,
+  "created": 1798276769,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kind-master-alpha-beta-features",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-kind-alpha-beta-features.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs] [Testpattern: Pre-provisioned PV (default fs)] volumes should allow exec of files on the volume",
+          "status": "FAIL",
+          "message": "[FAILED] expected pod \"exec-volume-test-preprovisionedpv-5662\" success...s/test/e2e/framework/pod/output/output.go:263 @ 12/26/26 09:31:50.973\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798278475,
+  "commits": {
+    "kubernetes/kubernetes": "83ac48fc3a61a6e5a05246f1b1f73147d353c33c"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2136753758028173312",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2136753758028173312/build-log.txt",
+  "log": {
+    "bytes": 168243,
+    "md5": "b2558cfacea2ea22a767f7142367dab0",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 25437,
+    "gcs": {
+      "generation": "1798278489349391",
+      "md5": "b2558cfacea2ea22a767f7142367dab0",
+      "crc32c": "7324d90e",
+      "bytes": 168243,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 100164,
+    "md5": "eab267f88e5a633a9a1a410967ca50b4",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12935,
+    "gcs": {
+      "generation": "1798278491698962",
+      "md5": "eab267f88e5a633a9a1a410967ca50b4",
+      "crc32c": "8c676086",
+      "bytes": 100164,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-26T124615Z",
+  "archived_at": 1798289175.0,
+  "settled": true,
+  "final": false
+}
