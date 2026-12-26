@@ -1,5 +1,123 @@
 [
   {
+    "time": 1798239725,
+    "job": "ci-kubernetes-unit",
+    "build": "2136597989605511168",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#ci-kubernetes-unit"
+    ],
+    "red_tests": [
+      "[sig-api-machinery] k8s.io/apimachinery/pkg/runtime/serializer.cbor",
+      "ci-kubernetes-unit.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-26T005727Z/ci-kubernetes-unit/2136597989605511168",
+    "run": "2026-12-26T005727Z",
+    "files": [
+      "runs/2026-12/2026-12-26T005727Z/ci-kubernetes-unit/2136597989605511168/build-log.txt.gz",
+      "runs/2026-12/2026-12-26T005727Z/ci-kubernetes-unit/2136597989605511168/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 344109,
+    "settled": false,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-unit/2136597989605511168"
+  },
+  {
+    "time": 1798226189,
+    "job": "ci-kubernetes-e2e-gci-gce-slow",
+    "build": "2136541608072450048",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#gce-cos-master-slow"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-network] LoadBalancers [Feature:LoadBalancer] should be able to change the type and ports of a UDP service [Slow]",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gci-gce-slow.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-26T005727Z/ci-kubernetes-e2e-gci-gce-slow/2136541608072450048",
+    "run": "2026-12-26T005727Z",
+    "files": [
+      "runs/2026-12/2026-12-26T005727Z/ci-kubernetes-e2e-gci-gce-slow/2136541608072450048/build-log.txt.gz",
+      "runs/2026-12/2026-12-26T005727Z/ci-kubernetes-e2e-gci-gce-slow/2136541608072450048/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 236539,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2136541608072450048"
+  },
+  {
+    "time": 1798211040,
+    "job": "ci-kubernetes-e2e-kind",
+    "build": "2136477938525147136",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] Volume metrics Ephemeral should create prometheus metrics for volume provisioning and attach/detach",
+      "ci-kubernetes-e2e-kind.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-26T005727Z/ci-kubernetes-e2e-kind/2136477938525147136",
+    "run": "2026-12-26T005727Z",
+    "files": [
+      "runs/2026-12/2026-12-26T005727Z/ci-kubernetes-e2e-kind/2136477938525147136/build-log.txt.gz",
+      "runs/2026-12/2026-12-26T005727Z/ci-kubernetes-e2e-kind/2136477938525147136/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 248932,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2136477938525147136"
+  },
+  {
+    "time": 1798208401,
+    "job": "ci-kubernetes-e2e-gce-cos-slow-master",
+    "build": "2136466864937635840",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#gce-cos-slow-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-node] kubelet host cleanup with volume mounts [HostCleanup] Host cleanup after disrupting NFS volume [NFS] [Provider:gce,aws,local,azure] after stopping the nfs-server and deleting the (sleeping) client pod, the NFS mount and the pod's UID directory should be removed. [Slow]",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gce-cos-slow-master.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-26T005727Z/ci-kubernetes-e2e-gce-cos-slow-master/2136466864937635840",
+    "run": "2026-12-26T005727Z",
+    "files": [
+      "runs/2026-12/2026-12-26T005727Z/ci-kubernetes-e2e-gce-cos-slow-master/2136466864937635840/build-log.txt.gz",
+      "runs/2026-12/2026-12-26T005727Z/ci-kubernetes-e2e-gce-cos-slow-master/2136466864937635840/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 221992,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-slow-master/2136466864937635840"
+  },
+  {
     "time": 1798189486,
     "job": "ci-kubernetes-e2e-capz-master-windows",
     "build": "2136387592545898496",
@@ -580,7 +698,7 @@
     "remote": [],
     "bytes": 3072340,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -612,7 +730,7 @@
     "remote": [],
     "bytes": 300666,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -640,7 +758,7 @@
     "remote": [],
     "bytes": 207154,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -670,7 +788,7 @@
     "remote": [],
     "bytes": 295081,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,

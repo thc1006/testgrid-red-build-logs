@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-unit",
+  "build": "2136597989605511168",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-unit",
+  "started": 1798239725,
+  "created": 1798239631,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "ci-kubernetes-unit",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "[sig-api-machinery] k8s.io/apimachinery/pkg/runtime/serializer.cbor",
+          "status": "FAIL",
+          "message": "Failed\npanic: test timed out after 3m0s\n\trunning tests:\n\t\tTestFuzzColl...uzzCollectionsEncoding\n=== RUN   TestFuzzCollectionsEncoding/CarpList\n"
+        },
+        {
+          "test": "ci-kubernetes-unit.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798241506,
+  "commits": {
+    "kubernetes/kubernetes": "83ac48fc3a61a6e5a05246f1b1f73147d353c33c"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-unit/2136597989605511168",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-unit/2136597989605511168/build-log.txt",
+  "log": {
+    "bytes": 238336,
+    "md5": "1b297bd69d962b783c59404339f228ff",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 33496,
+    "gcs": {
+      "generation": "1798241506670404",
+      "md5": "1b297bd69d962b783c59404339f228ff",
+      "crc32c": "f52308e3",
+      "bytes": 238336,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 105773,
+    "md5": "34ed02b5d5c1800371182b2fff43706e",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12760,
+    "gcs": {
+      "generation": "1798241509263620",
+      "md5": "34ed02b5d5c1800371182b2fff43706e",
+      "crc32c": "8c4eeff6",
+      "bytes": 105773,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-26T005727Z",
+  "archived_at": 1798246647.0,
+  "settled": false,
+  "final": false
+}

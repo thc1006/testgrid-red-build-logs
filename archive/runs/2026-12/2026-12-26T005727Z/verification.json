@@ -1,0 +1,47 @@
+{
+  "run": "2026-12-26T005727Z",
+  "outcome": "ok",
+  "started": 1798246668.689314,
+  "finished": 1798246691.790902,
+  "tool": {
+    "commit": "15a0a6ef1c8b0a2ce0740c5f1ded4e4ee8ff042e",
+    "modified": false
+  },
+  "github": {
+    "repository": "thc1006/testgrid-red-build-logs",
+    "run_id": "51872535532",
+    "run_attempt": "1"
+  },
+  "scope": {
+    "window": {
+      "from": 1798073847.898702,
+      "to": 1798246647.898702
+    },
+    "tabs": 46,
+    "builds": 2562,
+    "compared_with_gcs": 379,
+    "sevenths": [
+      2
+    ],
+    "differ": 0,
+    "not_settled": 1,
+    "assets": {
+      "uploaded": 146,
+      "compared_with_gcs": 24,
+      "downloaded": 1
+    },
+    "red_on_testgrid": 22,
+    "red_not_settled": 0,
+    "gcs_builds": 1968,
+    "judged_by_rule": 37
+  },
+  "problem_count": 0,
+  "problems": [],
+  "note_count": 4,
+  "notes": [
+    "ci-kubernetes-build-fast/2136453528061743104: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-e2e-gce-cos-default-master/2136413261665406976: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-e2e-gce-scale-performance-100/2136468626956357632: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-ec2-conformance-latest/2136560483908456448: ERROR, TestGrid paints it NO_RESULT (not red, not archived)"
+  ]
+}
