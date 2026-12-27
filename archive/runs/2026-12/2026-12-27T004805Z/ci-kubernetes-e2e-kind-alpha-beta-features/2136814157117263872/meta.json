@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-alpha-beta-features",
+  "build": "2136814157117263872",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features",
+  "started": 1798291215,
+  "created": 1798291169,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kind-master-alpha-beta-features",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-cli] Kubectl client Simple pod should support inline execution and attach",
+          "status": "FAIL",
+          "message": "[INTERRUPTED] Interrupted by User\nIn [It] at: k8s.io/kubernetes/test/e...etes/test/e2e/framework/kubectl/builder.go:97 @ 12/26/26 14:20:17.269\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-alpha-beta-features.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798294881,
+  "commits": {
+    "kubernetes/kubernetes": "83ac48fc3a61a6e5a05246f1b1f73147d353c33c"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2136814157117263872",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2136814157117263872/build-log.txt",
+  "log": {
+    "bytes": 154264,
+    "md5": "bec5229d35e4c533c927b7419cda58c6",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 23781,
+    "gcs": {
+      "generation": "1798294895490027",
+      "md5": "bec5229d35e4c533c927b7419cda58c6",
+      "crc32c": "dba0a125",
+      "bytes": 154264,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 72983,
+    "md5": "f2a7b7ac0c1bb3f3de70872961dde136",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11269,
+    "gcs": {
+      "generation": "1798294897806999",
+      "md5": "f2a7b7ac0c1bb3f3de70872961dde136",
+      "crc32c": "1a8a752d",
+      "bytes": 72983,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-27T004805Z",
+  "archived_at": 1798332485.0,
+  "settled": true,
+  "final": false
+}

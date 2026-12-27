@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-integration-master",
+  "build": "2136940491512483840",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-integration-master",
+  "started": 1798321321,
+  "created": 1798321290,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "integration-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "[sig-node] k8s.io/kubernetes/test/integration/dra.preemption",
+          "status": "FAIL",
+          "message": "Failed\n=== RUN   TestDRA/preemption/Preemption/ScheduledElsewhere\n    ...DRA/preemption (98.41s)\n\n=== RUN   TestDRA\n--- FAIL: TestDRA (98.42s)\n"
+        },
+        {
+          "test": "ci-kubernetes-integration-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798323677,
+  "commits": {
+    "kubernetes/kubernetes": "83ac48fc3a61a6e5a05246f1b1f73147d353c33c"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2136940491512483840",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2136940491512483840/build-log.txt",
+  "log": {
+    "bytes": 491880,
+    "md5": "d6dcf29063b23154bafeb968250f52d1",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 39218,
+    "gcs": {
+      "generation": "1798323681470448",
+      "md5": "d6dcf29063b23154bafeb968250f52d1",
+      "crc32c": "cac572a4",
+      "bytes": 491880,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 99911,
+    "md5": "a39951c66af5f646cf2c13eac8fc5635",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12617,
+    "gcs": {
+      "generation": "1798323684052090",
+      "md5": "a39951c66af5f646cf2c13eac8fc5635",
+      "crc32c": "01e1af7f",
+      "bytes": 99911,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-27T004805Z",
+  "archived_at": 1798332485.0,
+  "settled": true,
+  "final": false
+}
