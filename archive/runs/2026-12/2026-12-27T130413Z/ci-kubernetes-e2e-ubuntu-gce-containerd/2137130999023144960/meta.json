@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "build": "2137130999023144960",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "started": 1798366711,
+  "created": 1798366710,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-ubuntu-master-containerd",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-auth] [FeatureGate:ClusterTrustBundle] [FeatureGate:ClusterTrustBundleProjection] should prevent a pod from starting if: sets optional=false and the configured CTB does not exist [MinimumKubeletVersion:1.37] [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] expected the pod to not be ready because of a missing volume,.../e2e/auth/projected_clustertrustbundle.go:290 @ 12/27/26 10:41:56.875\n"
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798369020,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.390+83ac48fc3a61a6",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2137130999023144960",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2137130999023144960/build-log.txt",
+  "log": {
+    "bytes": 132706,
+    "md5": "c120003fcadc609256e7986f27300198",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 22335,
+    "gcs": {
+      "generation": "1798369033267765",
+      "md5": "c120003fcadc609256e7986f27300198",
+      "crc32c": "6dd008c4",
+      "bytes": 132706,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 91117,
+    "md5": "9a232fa7aec8a9a7c5fb7a073042cdf4",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12293,
+    "gcs": {
+      "generation": "1798369035228904",
+      "md5": "9a232fa7aec8a9a7c5fb7a073042cdf4",
+      "crc32c": "1c3c934d",
+      "bytes": 91117,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-27T130413Z",
+  "archived_at": 1798376653.0,
+  "settled": true,
+  "final": false
+}
