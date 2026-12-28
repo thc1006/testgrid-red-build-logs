@@ -1,31 +1,31 @@
 # Red TestGrid builds
 
-Updated 2026-12-28T01:02:47Z. The builds with a red cell on sig-release-master-blocking and sig-release-master-informing that the runs found: seen red on TestGrid, or taken from GCS by TestGrid's rule ([what that can miss or add](../README.md#limits)); times are UTC. Each archived build is in the folder of the run that first archived it, under [runs/](runs/). A file marked provisional may have been taken before Prow finished uploading; it is compared with GCS on every run and fetched again if GCS changes.
+Updated 2026-12-28T12:45:39Z. The builds with a red cell on sig-release-master-blocking and sig-release-master-informing that the runs found: seen red on TestGrid, or taken from GCS by TestGrid's rule ([what that can miss or add](../README.md#limits)); times are UTC. Each archived build is in the folder of the run that first archived it, under [runs/](runs/). A file marked provisional may have been taken before Prow finished uploading; it is compared with GCS on every run and fetched again if GCS changes.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/trend-dark.svg">
-  <img alt="Red builds per day, data to Dec 28 01:02 UTC. Blocking: last 7 full days 44 · -51% vs previous 7 (90); Informing: last 7 full days 28 · -24% vs previous 7 (37)" src="charts/trend-light.svg">
+  <img alt="Red builds per day, data to Dec 28 12:45 UTC. Blocking: last 7 full days 48 · -37% vs previous 7 (76); Informing: last 7 full days 29 · -12% vs previous 7 (33)" src="charts/trend-light.svg">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/tabs-dark.svg">
-  <img alt="Red builds per tab, 14 days to Dec 28 01:02 UTC. Busiest over the last 7 of them: gce-cos-master-slow 8, integration-master 7, gce-ubuntu-master-containerd 6, gce-cos-master-default 6, kind-master-beta-features 4." src="charts/tabs-light.svg">
+  <img alt="Red builds per tab, 14 days to Dec 28 12:45 UTC. Busiest over the last 7 of them: gce-cos-master-slow 8, gce-ubuntu-master-containerd 7, integration-master 7, gce-cos-master-default 6, kind-master-alpha-beta-features 5." src="charts/tabs-light.svg">
 </picture>
 
 <details><summary>Red builds per tab (table)</summary>
 
 | Dashboard | Tab | 7 days to Dec 28 | 14 days |
 |---|---|---:|---:|
+| Blocking | gce-ubuntu-master-containerd | 7 | 16 |
 | Blocking | integration-master | 7 | 9 |
-| Blocking | gce-ubuntu-master-containerd | 6 | 15 |
 | Blocking | gce-cos-master-default | 6 | 10 |
 | Blocking | kind-master-beta-features | 4 | 9 |
 | Blocking | kind-master | 3 | 7 |
+| Blocking | ci-node-e2e | 3 | 6 |
+| Blocking | ci-kubernetes-unit | 2 | 10 |
 | Blocking | ci-node-crio-conformance | 2 | 9 |
-| Blocking | ci-node-e2e | 2 | 5 |
 | Blocking | gce-cos-default-master | 2 | 4 |
 | Blocking | integration-arm64-master | 1 | 10 |
-| Blocking | ci-kubernetes-unit | 1 | 9 |
 | Blocking | kind-ipv6-master | 1 | 8 |
 | Blocking | sig-network-kind, loadbalancer | 1 | 3 |
 | Blocking | build-master | 1 | 2 |
@@ -34,8 +34,8 @@ Updated 2026-12-28T01:02:47Z. The builds with a red cell on sig-release-master-b
 | Blocking | gce-cos-alphafeatures-master | 0 | 3 |
 | Blocking | gce-master-scale-performance-100 | 0 | 2 |
 | Informing | gce-cos-master-slow | 8 | 14 |
+| Informing | kind-master-alpha-beta-features | 5 | 6 |
 | Informing | kind-master-alpha-beta-enabled | 4 | 8 |
-| Informing | kind-master-alpha-beta-features | 4 | 5 |
 | Informing | gce-cos-slow-master | 3 | 6 |
 | Informing | gce-cos-master-serial | 2 | 5 |
 | Informing | capz-windows-master | 1 | 5 |
@@ -53,8 +53,8 @@ Updated 2026-12-28T01:02:47Z. The builds with a red cell on sig-release-master-b
 
 | Day (UTC) | Blocking | Informing |
 |---|---:|---:|
-| 2026-12-28 | 0 (so far, to 01:02 UTC) | 0 (so far, to 01:02 UTC) |
-| 2026-12-27 | 6 (partial) | 4 (partial) |
+| 2026-12-28 | 3 (so far, to 12:45 UTC) | 1 (so far, to 12:45 UTC) |
+| 2026-12-27 | 6 | 4 |
 | 2026-12-26 | 9 | 5 |
 | 2026-12-25 | 5 | 5 |
 | 2026-12-24 | 9 | 4 |
@@ -94,6 +94,7 @@ Verification is the outcome that verification recorded in the run's verification
 
 | Run (UTC) | New builds | Updated | Collection result | Verification |
 |---|---:|---:|---|---|
+| [2026-12-28 12:44:19](runs/2026-12/2026-12-28T124419Z/) | 4 | 0 | ok | [ok](runs/2026-12/2026-12-28T124419Z/verification.json) |
 | [2026-12-28 01:01:43](runs/2026-12/2026-12-28T010143Z/) | 4 | 0 | ok | [ok](runs/2026-12/2026-12-28T010143Z/verification.json) |
 | [2026-12-27 13:04:13](runs/2026-12/2026-12-27T130413Z/) | 6 | 0 | ok | [ok](runs/2026-12/2026-12-27T130413Z/verification.json) |
 | [2026-12-27 00:48:05](runs/2026-12/2026-12-27T004805Z/) | 8 | 0 | ok | [ok](runs/2026-12/2026-12-27T004805Z/verification.json) |
@@ -140,15 +141,24 @@ Not counted: rows of the job (such as .Overall) and of kubetest's and kubetest2'
 | 8 | \[sig-storage\] Volume metrics Ephemeral shoul…ics for volume provisioning and attach/detach (+1) | blocking#gce-ubuntu-master-containerd<br>blocking#kind-ipv6-master<br>blocking#kind-master<br>blocking#kind-master-beta-features<br>informing#kind-master-alpha-beta-enabled | \[FAILED\] Unable to get updated metrics for plugin … (volume\_metrics.go) | 2026-12-25 15:04 [ci-kubernetes-e2e-kind 2136477938525147136](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2136477938525147136) |
 | 6 | \[sig-network\] LoadBalancers ExternalTrafficP…cer\] should work for type=LoadBalancer \[Slow\] | informing#gce-cos-master-slow<br>informing#gce-cos-slow-master | \[FAILED\] timed out waiting for the condition (loadbalancer.go) | 2026-12-27 16:26 [ci-kubernetes-e2e-gci-gce-slow 2137223609062526976](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2137223609062526976) |
 | 5 | \[sig-network\] LoadBalancers ExternalTrafficP…hould only target nodes with endpoints \[Slow\] | informing#gce-cos-master-slow<br>informing#gce-cos-slow-master | \[FAILED\] Could not reach HTTP service through N:N … (util.go) | 2026-12-25 04:37 [ci-kubernetes-e2e-gci-gce-slow 2136320399615463424](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2136320399615463424) |
+| 4 | \[sig-storage\] In-tree Volumes \[Driver: nfs3\]…ed PV (default fs)\] volumes should store data (+3) | blocking#kind-master-beta-features<br>informing#kind-master-alpha-beta-features<br>informing#kind-master-beta-enabled | \[FAILED\] Failed to create injector pod: Timed out after Ns (fixtures.go) | 2026-12-28 01:25 [ci-kubernetes-e2e-kind-alpha-beta-features 2137359003447988224](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2137359003447988224) |
 | 4 | \[sig-storage\] CSI Mock volume expansion Expa…f controller expansion fails with final error | blocking#gce-cos-default-master<br>blocking#gce-ubuntu-master-containerd<br>blocking#kind-ipv6-master<br>informing#kind-master-beta-enabled | \[FAILED\] While waiting for PV resize to finish: error while waiting … (csi\_volume\_expansion.go) | 2026-12-24 00:43 [ci-kubernetes-e2e-gce-cos-default-master 2135899118663372800](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2135899118663372800) |
-| 3 | \[sig-storage\] In-tree Volumes \[Driver: nfs\] …ed PV (default fs)\] volumes should store data (+2) | blocking#kind-master-beta-features<br>informing#kind-master-beta-enabled | \[FAILED\] Failed to create injector pod: Timed out after Ns (fixtures.go) | 2026-12-26 22:19 [ci-kubernetes-e2e-kind-beta-features 2136949801953005568](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2136949801953005568) |
 | 3 | \[sig-node\] k8s.io/kubernetes/test/integration/dra.preemption | blocking#integration-arm64-master<br>blocking#integration-master | \=== RUN TestDRA/preemption/Preemption/ScheduledElsewhere | 2026-12-26 21:42 [ci-kubernetes-integration-master 2136940491512483840](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2136940491512483840) |
 | 3 | \[sig-api-machinery\] Garbage collector should support orphan deletion of custom resources | blocking#gce-cos-master-default<br>blocking#gce-ubuntu-master-containerd<br>blocking#kind-master-beta-features | \[FAILED\] Told to stop trying after Ns (garbage\_collector.go) | 2026-12-17 23:14 [ci-kubernetes-e2e-kind-beta-features 2133702371182645248](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2133702371182645248) |
 | 3 | \[sig-node\] MirrorPod (Pod Generation) mirror…pod: update container image \[NodeConformance\] (+1) | blocking#ci-node-crio-conformance | \[FAILED\] Timed out after Ns (mirror\_pod\_test.go) | 2026-12-16 01:57 [ci-node-crio-conformance 2133018608903655424](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2133018608903655424) |
 
 ## Builds from the last 14 days
 
-163 archived builds that started since 2026-12-15 (UTC), newest first.
+167 archived builds that started since 2026-12-15 (UTC), newest first.
+
+### 2026-12-28
+
+| Time | Tab | Build | Red tests | Files |
+|---|---|---|---|---|
+| 04:15 | blocking#ci-kubernetes-unit | [ci-kubernetes-unit 2137401973480099840](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-unit/2137401973480099840) | \[sig-api-machinery\] k8s.io/client-go/tools.remotecommand (+1) | [build-log.txt.gz](runs/2026-12/2026-12-28T124419Z/ci-kubernetes-unit/2137401973480099840/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-28T124419Z/ci-kubernetes-unit/2137401973480099840/podinfo.json.gz) |
+| 02:26 | blocking#ci-node-e2e | [ci-kubernetes-node-e2e-containerd 2137374354147643392](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-node-e2e-containerd/2137374354147643392) | kubetest.Node Tests (+1) | [build-log.txt.gz](runs/2026-12/2026-12-28T124419Z/ci-kubernetes-node-e2e-containerd/2137374354147643392/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-28T124419Z/ci-kubernetes-node-e2e-containerd/2137374354147643392/podinfo.json.gz) [artifacts/ as .tar.xz](https://github.com/thc1006/testgrid-red-build-logs/releases/download/node-logs-2026-12/ci-kubernetes-node-e2e-containerd_2137374354147643392.tar.xz) |
+| 01:25 | informing#kind-master-alpha-beta-features | [ci-kubernetes-e2e-kind-alpha-beta-features 2137359003447988224](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2137359003447988224) | Kubernetes e2e suite.\[It\] \[sig-storage\] In-tree Volumes \[Driver: nfs3\] \[Testpattern: Pre-p (+1) | [build-log.txt.gz](runs/2026-12/2026-12-28T124419Z/ci-kubernetes-e2e-kind-alpha-beta-features/2137359003447988224/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-28T124419Z/ci-kubernetes-e2e-kind-alpha-beta-features/2137359003447988224/podinfo.json.gz) |
+| 00:41 | blocking#gce-ubuntu-master-containerd | [ci-kubernetes-e2e-ubuntu-gce-containerd 2137348181011206144](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2137348181011206144) | Kubernetes e2e suite.\[It\] \[sig-network\] Networking Granular Checks: Services should update (+2) | [build-log.txt.gz](runs/2026-12/2026-12-28T124419Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2137348181011206144/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-28T124419Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2137348181011206144/podinfo.json.gz) |
 
 ### 2026-12-27
 
@@ -382,16 +392,16 @@ Not counted: rows of the job (such as .Overall) and of kubetest's and kubetest2'
 
 | | Builds |
 |---|---:|
-| Archived builds | 2586 |
-| … with a log | 2574 |
+| Archived builds | 2590 |
+| … with a log | 2578 |
 | … with only podinfo.json (the pod never ran) | 12 |
 | … without a file (GCS had none) | 0 |
 | … with a file stored in parts (too large for one file in git) | 0 |
 | … with control-plane or node logs (its cluster did not come up) | 46 |
-| … with its artifacts/ in a release (a node e2e build) | 147 |
+| … with its artifacts/ in a release (a node e2e build) | 148 |
 | … whose artifacts/ are pending upload | 0 |
 | … provisional (perhaps taken before Prow finished uploading) | 0 |
-| … still compared with GCS on every run | 24 |
+| … still compared with GCS on every run | 22 |
 | … given up on after failed comparisons with GCS (still compared at least once a week) | 0 |
 | … taken from GCS, judged by TestGrid's rule | 0 |
 | Red builds waiting to be archived | 0 |
@@ -401,6 +411,7 @@ Not counted: rows of the job (such as .Overall) and of kubetest's and kubetest2'
 
 ## Every week
 
+- [2026-W53](weeks/2026-W53.md): Dec 28 – Jan 3, 4 builds
 - [2026-W52](weeks/2026-W52.md): Dec 21 – Dec 27, 77 builds
 - [2026-W51](weeks/2026-W51.md): Dec 14 – Dec 20, 109 builds
 - [2026-W50](weeks/2026-W50.md): Dec 7 – Dec 13, 122 builds
