@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-integration-master",
+  "build": "2137228217163976704",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-integration-master",
+  "started": 1798389920,
+  "created": 1798389889,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "integration-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "[sig-apps] k8s.io/kubernetes/test/integration.controllermanager",
+          "status": "FAIL",
+          "message": "Failed\n=== RUN   TestKubeControllerManagerLeaderElectionRecovery\n    t...il>\n--- FAIL: TestKubeControllerManagerLeaderElectionRecovery (3.65s)\n"
+        },
+        {
+          "test": "ci-kubernetes-integration-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798392268,
+  "commits": {
+    "kubernetes/kubernetes": "61f9bbb9be2fa28a57aa2db9de7ccd7319a734e1"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2137228217163976704",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2137228217163976704/build-log.txt",
+  "log": {
+    "bytes": 307447,
+    "md5": "2eb518b7abdd361b49c1f260daa12020",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 32413,
+    "gcs": {
+      "generation": "1798392272854074",
+      "md5": "2eb518b7abdd361b49c1f260daa12020",
+      "crc32c": "0b6db5bd",
+      "bytes": 307447,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 98643,
+    "md5": "934ab22349dfb61ae959e53a3c1dc880",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12677,
+    "gcs": {
+      "generation": "1798392276874055",
+      "md5": "934ab22349dfb61ae959e53a3c1dc880",
+      "crc32c": "6df556ae",
+      "bytes": 98643,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-28T010143Z",
+  "archived_at": 1798419703.0,
+  "settled": true,
+  "final": false
+}

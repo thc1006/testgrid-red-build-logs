@@ -1,0 +1,46 @@
+{
+  "run": "2026-12-28T010143Z",
+  "outcome": "ok",
+  "started": 1798419768.3067112,
+  "finished": 1798419789.5875316,
+  "tool": {
+    "commit": "0422a0a228670b0010779c83ea588800dea32b0b",
+    "modified": false
+  },
+  "github": {
+    "repository": "thc1006/testgrid-red-build-logs",
+    "run_id": "52196915932",
+    "run_attempt": "1"
+  },
+  "scope": {
+    "window": {
+      "from": 1798246903.8677263,
+      "to": 1798419703.8677263
+    },
+    "tabs": 46,
+    "builds": 2586,
+    "compared_with_gcs": 391,
+    "sevenths": [
+      4
+    ],
+    "differ": 0,
+    "not_settled": 0,
+    "assets": {
+      "uploaded": 147,
+      "compared_with_gcs": 20,
+      "downloaded": 1
+    },
+    "red_on_testgrid": 24,
+    "red_not_settled": 0,
+    "gcs_builds": 1988,
+    "judged_by_rule": 23
+  },
+  "problem_count": 0,
+  "problems": [],
+  "note_count": 3,
+  "notes": [
+    "ci-kubernetes-build/2137249781926334464: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-e2e-kind-beta-enabled/2136736393563475968: ERROR, not listed on TestGrid (not archived)",
+    "ci-kubernetes-e2e-kind-ipv6/2136885378085294080: ERROR, not listed on TestGrid (not archived)"
+  ]
+}
