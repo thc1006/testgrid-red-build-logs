@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-gci-gce",
+  "build": "2137856643621195776",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce",
+  "started": 1798539718,
+  "created": 1798539717,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-master-default",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS with Single PV - PVC pairs should create a non-pre-bound PV and PVC: test write access",
+          "status": "FAIL",
+          "message": "[FAILED] pod \"pvc-tester-w5v8p\" did not exit with Success: pod \"pvc-te...tes/test/e2e/storage/persistent_volumes.go:63 @ 12/29/26 10:40:39.696\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gci-gce.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798542310,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.394+61b3841fb8dc31",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2137856643621195776",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2137856643621195776/build-log.txt",
+  "log": {
+    "bytes": 145621,
+    "md5": "db2d96480a441cccdc83cfc204dc52f2",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 24653,
+    "gcs": {
+      "generation": "1798542327637648",
+      "md5": "db2d96480a441cccdc83cfc204dc52f2",
+      "crc32c": "7524ffd6",
+      "bytes": 145621,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 90462,
+    "md5": "932fceca61d1b792773ea753d7586d9d",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12122,
+    "gcs": {
+      "generation": "1798542330123594",
+      "md5": "932fceca61d1b792773ea753d7586d9d",
+      "crc32c": "798c4eca",
+      "bytes": 90462,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-29T124333Z",
+  "archived_at": 1798548213.0,
+  "settled": false,
+  "final": false
+}

@@ -1,5 +1,181 @@
 [
   {
+    "time": 1798539718,
+    "job": "ci-kubernetes-e2e-gci-gce",
+    "build": "2137856643621195776",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-cos-master-default"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS with Single PV - PVC pairs should create a non-pre-bound PV and PVC: test write access",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gci-gce.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-29T124333Z/ci-kubernetes-e2e-gci-gce/2137856643621195776",
+    "run": "2026-12-29T124333Z",
+    "files": [
+      "runs/2026-12/2026-12-29T124333Z/ci-kubernetes-e2e-gci-gce/2137856643621195776/build-log.txt.gz",
+      "runs/2026-12/2026-12-29T124333Z/ci-kubernetes-e2e-gci-gce/2137856643621195776/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 236083,
+    "settled": false,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2137856643621195776"
+  },
+  {
+    "time": 1798531112,
+    "job": "ci-kubernetes-e2e-gci-gce-slow",
+    "build": "2137820548426633216",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#gce-cos-master-slow"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-node] kubelet host cleanup with volume mounts [HostCleanup] Host cleanup after disrupting NFS volume [NFS] [Provider:gce,aws,local,azure] after stopping the nfs-server and deleting the (sleeping) client pod, the NFS mount and the pod's UID directory should be removed. [Slow]",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gci-gce-slow.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-29T124333Z/ci-kubernetes-e2e-gci-gce-slow/2137820548426633216",
+    "run": "2026-12-29T124333Z",
+    "files": [
+      "runs/2026-12/2026-12-29T124333Z/ci-kubernetes-e2e-gci-gce-slow/2137820548426633216/build-log.txt.gz",
+      "runs/2026-12/2026-12-29T124333Z/ci-kubernetes-e2e-gci-gce-slow/2137820548426633216/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 217990,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2137820548426633216"
+  },
+  {
+    "time": 1798523705,
+    "job": "ci-kubernetes-integration-master",
+    "build": "2137789342695821312",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-master"
+    ],
+    "red_tests": [
+      "[sig-apps] k8s.io/kubernetes/test/integration.daemonset",
+      "ci-kubernetes-integration-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-29T124333Z/ci-kubernetes-integration-master/2137789342695821312",
+    "run": "2026-12-29T124333Z",
+    "files": [
+      "runs/2026-12/2026-12-29T124333Z/ci-kubernetes-integration-master/2137789342695821312/build-log.txt.gz",
+      "runs/2026-12/2026-12-29T124333Z/ci-kubernetes-integration-master/2137789342695821312/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 323591,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2137789342695821312"
+  },
+  {
+    "time": 1798522144,
+    "job": "ci-kubernetes-kind-cloud-provider-loadbalancer",
+    "build": "2137782800403664896",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#sig-network-kind, loadbalancer"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-network] Networking Granular Checks: Services should update nodePort: udp [Slow]",
+      "ci-kubernetes-kind-cloud-provider-loadbalancer.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-29T124333Z/ci-kubernetes-kind-cloud-provider-loadbalancer/2137782800403664896",
+    "run": "2026-12-29T124333Z",
+    "files": [
+      "runs/2026-12/2026-12-29T124333Z/ci-kubernetes-kind-cloud-provider-loadbalancer/2137782800403664896/build-log.txt.gz",
+      "runs/2026-12/2026-12-29T124333Z/ci-kubernetes-kind-cloud-provider-loadbalancer/2137782800403664896/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 281971,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-kind-cloud-provider-loadbalancer/2137782800403664896"
+  },
+  {
+    "time": 1798517193,
+    "job": "ci-kubernetes-e2e-gci-gce",
+    "build": "2137762165015187456",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-cos-master-default"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs] [Testpattern: Inline-volume (default fs)] volumes should store data",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gci-gce.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-29T124333Z/ci-kubernetes-e2e-gci-gce/2137762165015187456",
+    "run": "2026-12-29T124333Z",
+    "files": [
+      "runs/2026-12/2026-12-29T124333Z/ci-kubernetes-e2e-gci-gce/2137762165015187456/build-log.txt.gz",
+      "runs/2026-12/2026-12-29T124333Z/ci-kubernetes-e2e-gci-gce/2137762165015187456/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 235773,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2137762165015187456"
+  },
+  {
+    "time": 1798502930,
+    "job": "ci-kubernetes-e2e-capz-master-windows",
+    "build": "2137702268751843328",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#capz-windows-master"
+    ],
+    "red_tests": [
+      "ci-kubernetes-e2e-capz-master-windows.Overall"
+    ],
+    "red_test_count": 1,
+    "dir": "runs/2026-12/2026-12-29T124333Z/ci-kubernetes-e2e-capz-master-windows/2137702268751843328",
+    "run": "2026-12-29T124333Z",
+    "files": [
+      "runs/2026-12/2026-12-29T124333Z/ci-kubernetes-e2e-capz-master-windows/2137702268751843328/build-log.txt.gz",
+      "runs/2026-12/2026-12-29T124333Z/ci-kubernetes-e2e-capz-master-windows/2137702268751843328/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 1150759,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows/2137702268751843328"
+  },
+  {
     "time": 1798498205,
     "job": "ci-kubernetes-integration-master",
     "build": "2137682386551312384",
@@ -20,7 +196,7 @@
     ],
     "remote": [],
     "bytes": 321491,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,

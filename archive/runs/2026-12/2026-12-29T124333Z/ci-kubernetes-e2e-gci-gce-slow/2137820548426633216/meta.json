@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-gci-gce-slow",
+  "build": "2137820548426633216",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow",
+  "started": 1798531112,
+  "created": 1798531112,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "gce-cos-master-slow",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-node] kubelet host cleanup with volume mounts [HostCleanup] Host cleanup after disrupting NFS volume [NFS] [Provider:gce,aws,local,azure] after stopping the nfs-server and deleting the (sleeping) client pod, the NFS mount and the pod's UID directory should be removed. [Slow]",
+          "status": "FAIL",
+          "message": "[FAILED] command terminated with exit code 1\nIn [It] at: k8s.io/kubern...detected after the initial failure. These are visible in the timeline\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gci-gce-slow.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.focus=\\[Slow\\] --ginkgo.ski...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798533874,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.394+61b3841fb8dc31",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2137820548426633216",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2137820548426633216/build-log.txt",
+  "log": {
+    "bytes": 127844,
+    "md5": "08d2c8fd4118588d91d1b1e8465e6471",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 22636,
+    "gcs": {
+      "generation": "1798533880885552",
+      "md5": "08d2c8fd4118588d91d1b1e8465e6471",
+      "crc32c": "f7fb6668",
+      "bytes": 127844,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 90146,
+    "md5": "bd171a7004ed8785017009542bfac01f",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12084,
+    "gcs": {
+      "generation": "1798533882781227",
+      "md5": "bd171a7004ed8785017009542bfac01f",
+      "crc32c": "977b30fc",
+      "bytes": 90146,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-29T124333Z",
+  "archived_at": 1798548213.0,
+  "settled": true,
+  "final": false
+}
