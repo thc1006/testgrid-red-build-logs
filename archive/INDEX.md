@@ -1,50 +1,51 @@
 # Red TestGrid builds
 
-Updated 2026-12-28T12:45:39Z. The builds with a red cell on sig-release-master-blocking and sig-release-master-informing that the runs found: seen red on TestGrid, or taken from GCS by TestGrid's rule ([what that can miss or add](../README.md#limits)); times are UTC. Each archived build is in the folder of the run that first archived it, under [runs/](runs/). A file marked provisional may have been taken before Prow finished uploading; it is compared with GCS on every run and fetched again if GCS changes.
+Updated 2026-12-29T00:44:58Z. The builds with a red cell on sig-release-master-blocking and sig-release-master-informing that the runs found: seen red on TestGrid, or taken from GCS by TestGrid's rule ([what that can miss or add](../README.md#limits)); times are UTC. Each archived build is in the folder of the run that first archived it, under [runs/](runs/). A file marked provisional may have been taken before Prow finished uploading; it is compared with GCS on every run and fetched again if GCS changes.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/trend-dark.svg">
-  <img alt="Red builds per day, data to Dec 28 12:45 UTC. Blocking: last 7 full days 48 · -37% vs previous 7 (76); Informing: last 7 full days 29 · -12% vs previous 7 (33)" src="charts/trend-light.svg">
+  <img alt="Red builds per day, data to Dec 29 00:44 UTC. Blocking: last 7 full days 48 · -37% vs previous 7 (76); Informing: last 7 full days 29 · -12% vs previous 7 (33)" src="charts/trend-light.svg">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/tabs-dark.svg">
-  <img alt="Red builds per tab, 14 days to Dec 28 12:45 UTC. Busiest over the last 7 of them: gce-cos-master-slow 8, gce-ubuntu-master-containerd 7, integration-master 7, gce-cos-master-default 6, kind-master-alpha-beta-features 5." src="charts/tabs-light.svg">
+  <img alt="Red builds per tab, 14 days to Dec 29 00:44 UTC. Busiest over the last 7 of them: integration-master 8, gce-cos-master-slow 8, gce-cos-master-default 6, gce-ubuntu-master-containerd 5, kind-master-beta-features 5." src="charts/tabs-light.svg">
 </picture>
 
 <details><summary>Red builds per tab (table)</summary>
 
-| Dashboard | Tab | 7 days to Dec 28 | 14 days |
+| Dashboard | Tab | 7 days to Dec 29 | 14 days |
 |---|---|---:|---:|
-| Blocking | gce-ubuntu-master-containerd | 7 | 16 |
-| Blocking | integration-master | 7 | 9 |
-| Blocking | gce-cos-master-default | 6 | 10 |
-| Blocking | kind-master-beta-features | 4 | 9 |
-| Blocking | kind-master | 3 | 7 |
-| Blocking | ci-node-e2e | 3 | 6 |
+| Blocking | integration-master | 8 | 9 |
+| Blocking | gce-cos-master-default | 6 | 9 |
+| Blocking | gce-ubuntu-master-containerd | 5 | 17 |
+| Blocking | kind-master-beta-features | 5 | 9 |
+| Blocking | kind-master | 3 | 8 |
 | Blocking | ci-kubernetes-unit | 2 | 10 |
-| Blocking | ci-node-crio-conformance | 2 | 9 |
+| Blocking | kind-ipv6-master | 2 | 8 |
+| Blocking | ci-node-crio-conformance | 2 | 7 |
+| Blocking | ci-node-e2e | 2 | 6 |
 | Blocking | gce-cos-default-master | 2 | 4 |
 | Blocking | integration-arm64-master | 1 | 10 |
-| Blocking | kind-ipv6-master | 1 | 8 |
-| Blocking | sig-network-kind, loadbalancer | 1 | 3 |
 | Blocking | build-master | 1 | 2 |
+| Blocking | sig-network-kind, loadbalancer | 1 | 2 |
 | Blocking | cmd-master | 1 | 1 |
 | Blocking | build-master-fast | 0 | 3 |
-| Blocking | gce-cos-alphafeatures-master | 0 | 3 |
 | Blocking | gce-master-scale-performance-100 | 0 | 2 |
-| Informing | gce-cos-master-slow | 8 | 14 |
+| Blocking | gce-cos-alphafeatures-master | 0 | 1 |
+| Informing | gce-cos-master-slow | 8 | 15 |
 | Informing | kind-master-alpha-beta-features | 5 | 6 |
 | Informing | kind-master-alpha-beta-enabled | 4 | 8 |
 | Informing | gce-cos-slow-master | 3 | 6 |
-| Informing | gce-cos-master-serial | 2 | 5 |
-| Informing | capz-windows-master | 1 | 5 |
-| Informing | gce-cos-master-alpha-features | 1 | 3 |
-| Informing | kind-master-beta-enabled | 1 | 3 |
-| Informing | kind-master-beta-enabled-conformance | 1 | 1 |
+| Informing | gce-cos-master-serial | 2 | 4 |
+| Informing | capz-windows-master | 1 | 3 |
+| Informing | kind-master-beta-enabled | 1 | 2 |
+| Informing | gce-cos-serial-master | 1 | 1 |
 | Informing | kubeadm-kinder-upgrade-1-38-latest | 1 | 1 |
+| Informing | gce-cos-master-alpha-features | 0 | 3 |
 | Informing | ci-node-e2e-containerd-2-4-cos-dra | 0 | 1 |
 | Informing | ci-node-e2e-containerd-2-4-ubuntu-dra | 0 | 1 |
+| Informing | kind-master-beta-enabled-conformance | 0 | 1 |
 | Informing | kubeadm-kinder-latest-on-1-38 | 0 | 1 |
 
 </details>
@@ -53,7 +54,8 @@ Updated 2026-12-28T12:45:39Z. The builds with a red cell on sig-release-master-b
 
 | Day (UTC) | Blocking | Informing |
 |---|---:|---:|
-| 2026-12-28 | 3 (so far, to 12:45 UTC) | 1 (so far, to 12:45 UTC) |
+| 2026-12-29 | 0 (so far, to 00:44 UTC) | 0 (so far, to 00:44 UTC) |
+| 2026-12-28 | 8 (partial) | 3 (partial) |
 | 2026-12-27 | 6 | 4 |
 | 2026-12-26 | 9 | 5 |
 | 2026-12-25 | 5 | 5 |
@@ -82,7 +84,6 @@ Updated 2026-12-28T12:45:39Z. The builds with a red cell on sig-release-master-b
 | 2026-12-02 | 9 (partial) | 11 |
 | 2026-12-01 | 10 (partial) | 7 |
 | 2026-11-30 | 12 | 5 |
-| 2026-11-29 | 9 (partial) | 4 |
 
 </details>
 
@@ -94,6 +95,7 @@ Verification is the outcome that verification recorded in the run's verification
 
 | Run (UTC) | New builds | Updated | Collection result | Verification |
 |---|---:|---:|---|---|
+| [2026-12-29 00:44:44](runs/2026-12/2026-12-29T004444Z/) | 7 | 0 | ok | [ok](runs/2026-12/2026-12-29T004444Z/verification.json) |
 | [2026-12-28 12:44:19](runs/2026-12/2026-12-28T124419Z/) | 4 | 0 | ok | [ok](runs/2026-12/2026-12-28T124419Z/verification.json) |
 | [2026-12-28 01:01:43](runs/2026-12/2026-12-28T010143Z/) | 4 | 0 | ok | [ok](runs/2026-12/2026-12-28T010143Z/verification.json) |
 | [2026-12-27 13:04:13](runs/2026-12/2026-12-27T130413Z/) | 6 | 0 | ok | [ok](runs/2026-12/2026-12-27T130413Z/verification.json) |
@@ -124,9 +126,6 @@ Verification is the outcome that verification recorded in the run's verification
 | [2026-12-17 00:05:22](runs/2026-12/2026-12-17T000522Z/) | 4 | 0 | ok | [ok](runs/2026-12/2026-12-17T000522Z/verification.json) |
 | [2026-12-16 17:14:31](runs/2026-12/2026-12-16T171431Z/) | 5 | 0 | ok | [ok](runs/2026-12/2026-12-16T171431Z/verification.json) |
 | [2026-12-16 05:56:21](runs/2026-12/2026-12-16T055621Z/) | 4 | 0 | ok | [ok](runs/2026-12/2026-12-16T055621Z/verification.json) |
-| [2026-12-15 23:46:08](runs/2026-12/2026-12-15T234608Z/) | 6 | 0 | ok | [ok](runs/2026-12/2026-12-15T234608Z/verification.json) |
-| [2026-12-15 12:33:16](runs/2026-12/2026-12-15T123316Z/) | 6 | 0 | ok | [ok](runs/2026-12/2026-12-15T123316Z/verification.json) |
-| [2026-12-15 01:14:43](runs/2026-12/2026-12-15T011443Z/) | 13 | 0 | ok | [ok](runs/2026-12/2026-12-15T011443Z/verification.json) |
 
 ## Failures on more than one test or tab
 
@@ -136,25 +135,32 @@ Not counted: rows of the job (such as .Overall) and of kubetest's and kubetest2'
 
 | Builds | Red tests | Tabs | Failure | Newest (UTC) |
 |---:|---|---|---|---|
-| 10 | \[sig-storage\] PersistentVolumes NFS with Sin…t phase transition timestamp multiple updates (+5) | blocking#gce-cos-default-master<br>blocking#gce-cos-master-default<br>blocking#kind-master<br>blocking#kind-master-beta-features<br>informing#kind-master-alpha-beta-enabled<br>informing#kind-master-alpha-beta-features | \[FAILED\] pod "…" … (persistent\_volumes.go) | 2026-12-27 06:34 [ci-kubernetes-e2e-kind-alpha-beta-enabled 2137074374400806912](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2137074374400806912) |
-| 8 | \[sig-storage\] In-tree Volumes \[Driver: nfs\] …umes should allow exec of files on the volume (+3) | blocking#gce-cos-master-default<br>blocking#kind-ipv6-master<br>blocking#kind-master<br>blocking#kind-master-beta-features<br>informing#kind-master-alpha-beta-features<br>informing#kind-master-beta-enabled | \[FAILED\] expected pod "…" … (output.go) | 2026-12-27 01:21 [ci-kubernetes-e2e-kind-beta-features 2136995605002588160](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2136995605002588160) |
-| 8 | \[sig-storage\] Volume metrics Ephemeral shoul…ics for volume provisioning and attach/detach (+1) | blocking#gce-ubuntu-master-containerd<br>blocking#kind-ipv6-master<br>blocking#kind-master<br>blocking#kind-master-beta-features<br>informing#kind-master-alpha-beta-enabled | \[FAILED\] Unable to get updated metrics for plugin … (volume\_metrics.go) | 2026-12-25 15:04 [ci-kubernetes-e2e-kind 2136477938525147136](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2136477938525147136) |
+| 9 | \[sig-storage\] Volume metrics PVC should crea…ics for volume provisioning and attach/detach (+1) | blocking#gce-ubuntu-master-containerd<br>blocking#kind-ipv6-master<br>blocking#kind-master<br>blocking#kind-master-beta-features<br>informing#kind-master-alpha-beta-enabled | \[FAILED\] Unable to get updated metrics for plugin … (volume\_metrics.go) | 2026-12-28 18:23 [ci-kubernetes-e2e-kind 2137615194321326080](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2137615194321326080) |
+| 9 | \[sig-storage\] PersistentVolumes NFS with Sin…t phase transition timestamp multiple updates (+5) | blocking#gce-cos-default-master<br>blocking#gce-cos-master-default<br>blocking#kind-master<br>blocking#kind-master-beta-features<br>informing#kind-master-alpha-beta-enabled<br>informing#kind-master-alpha-beta-features | \[FAILED\] pod "…" … (persistent\_volumes.go) | 2026-12-27 06:34 [ci-kubernetes-e2e-kind-alpha-beta-enabled 2137074374400806912](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-enabled/2137074374400806912) |
+| 7 | \[sig-storage\] In-tree Volumes \[Driver: nfs\] …umes should allow exec of files on the volume (+2) | blocking#gce-cos-master-default<br>blocking#kind-ipv6-master<br>blocking#kind-master<br>blocking#kind-master-beta-features<br>informing#kind-master-alpha-beta-features<br>informing#kind-master-beta-enabled | \[FAILED\] expected pod "…" … (output.go) | 2026-12-27 01:21 [ci-kubernetes-e2e-kind-beta-features 2136995605002588160](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2136995605002588160) |
 | 6 | \[sig-network\] LoadBalancers ExternalTrafficP…cer\] should work for type=LoadBalancer \[Slow\] | informing#gce-cos-master-slow<br>informing#gce-cos-slow-master | \[FAILED\] timed out waiting for the condition (loadbalancer.go) | 2026-12-27 16:26 [ci-kubernetes-e2e-gci-gce-slow 2137223609062526976](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2137223609062526976) |
+| 5 | \[sig-storage\] In-tree Volumes \[Driver: nfs\] …olume (default fs)\] volumes should store data (+2) | blocking#kind-ipv6-master<br>blocking#kind-master-beta-features<br>informing#kind-master-alpha-beta-features | \[FAILED\] Failed to create injector pod: Timed out after Ns (fixtures.go) | 2026-12-28 20:26 [ci-kubernetes-e2e-kind-beta-features 2137646147794112512](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2137646147794112512) |
 | 5 | \[sig-network\] LoadBalancers ExternalTrafficP…hould only target nodes with endpoints \[Slow\] | informing#gce-cos-master-slow<br>informing#gce-cos-slow-master | \[FAILED\] Could not reach HTTP service through N:N … (util.go) | 2026-12-25 04:37 [ci-kubernetes-e2e-gci-gce-slow 2136320399615463424](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2136320399615463424) |
-| 4 | \[sig-storage\] In-tree Volumes \[Driver: nfs3\]…ed PV (default fs)\] volumes should store data (+3) | blocking#kind-master-beta-features<br>informing#kind-master-alpha-beta-features<br>informing#kind-master-beta-enabled | \[FAILED\] Failed to create injector pod: Timed out after Ns (fixtures.go) | 2026-12-28 01:25 [ci-kubernetes-e2e-kind-alpha-beta-features 2137359003447988224](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2137359003447988224) |
 | 4 | \[sig-storage\] CSI Mock volume expansion Expa…f controller expansion fails with final error | blocking#gce-cos-default-master<br>blocking#gce-ubuntu-master-containerd<br>blocking#kind-ipv6-master<br>informing#kind-master-beta-enabled | \[FAILED\] While waiting for PV resize to finish: error while waiting … (csi\_volume\_expansion.go) | 2026-12-24 00:43 [ci-kubernetes-e2e-gce-cos-default-master 2135899118663372800](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2135899118663372800) |
 | 3 | \[sig-node\] k8s.io/kubernetes/test/integration/dra.preemption | blocking#integration-arm64-master<br>blocking#integration-master | \=== RUN TestDRA/preemption/Preemption/ScheduledElsewhere | 2026-12-26 21:42 [ci-kubernetes-integration-master 2136940491512483840](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2136940491512483840) |
 | 3 | \[sig-api-machinery\] Garbage collector should support orphan deletion of custom resources | blocking#gce-cos-master-default<br>blocking#gce-ubuntu-master-containerd<br>blocking#kind-master-beta-features | \[FAILED\] Told to stop trying after Ns (garbage\_collector.go) | 2026-12-17 23:14 [ci-kubernetes-e2e-kind-beta-features 2133702371182645248](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2133702371182645248) |
-| 3 | \[sig-node\] MirrorPod (Pod Generation) mirror…pod: update container image \[NodeConformance\] (+1) | blocking#ci-node-crio-conformance | \[FAILED\] Timed out after Ns (mirror\_pod\_test.go) | 2026-12-16 01:57 [ci-node-crio-conformance 2133018608903655424](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2133018608903655424) |
+| 2 | \[sig-node\] Pod InPlace Resize Container (def…es) pod-resize-retry-deferred-test-2 \[Serial\] (+1) | informing#gce-cos-master-serial<br>informing#gce-cos-serial-master | \[FAILED\] Timed out after Ns (pod\_resize.go) | 2026-12-28 18:09 [ci-kubernetes-e2e-gce-cos-serial-master 2137611670481014784](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-serial-master/2137611670481014784) |
 
 ## Builds from the last 14 days
 
-167 archived builds that started since 2026-12-15 (UTC), newest first.
+161 archived builds that started since 2026-12-16 (UTC), newest first.
 
 ### 2026-12-28
 
 | Time | Tab | Build | Red tests | Files |
 |---|---|---|---|---|
+| 22:50 | blocking#integration-master | [ci-kubernetes-integration-master 2137682386551312384](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2137682386551312384) | \[sig-apps\] k8s.io/kubernetes/test/integration.daemonset (+1) | [build-log.txt.gz](runs/2026-12/2026-12-29T004444Z/ci-kubernetes-integration-master/2137682386551312384/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-29T004444Z/ci-kubernetes-integration-master/2137682386551312384/podinfo.json.gz) (provisional) |
+| 20:26 | blocking#kind-master-beta-features | [ci-kubernetes-e2e-kind-beta-features 2137646147794112512](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2137646147794112512) | Kubernetes e2e suite.\[It\] \[sig-storage\] In-tree Volumes \[Driver: nfs\] \[Testpattern: Inline (+1) | [build-log.txt.gz](runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-kind-beta-features/2137646147794112512/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-kind-beta-features/2137646147794112512/podinfo.json.gz) |
+| 18:23 | blocking#kind-master | [ci-kubernetes-e2e-kind 2137615194321326080](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2137615194321326080) | Kubernetes e2e suite.\[It\] \[sig-storage\] Volume metrics PVC should create prometheus metric (+1) | [build-log.txt.gz](runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-kind/2137615194321326080/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-kind/2137615194321326080/podinfo.json.gz) |
+| 18:09 | informing#gce-cos-serial-master | [ci-kubernetes-e2e-gce-cos-serial-master 2137611670481014784](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-serial-master/2137611670481014784) | Kubernetes e2e suite.\[It\] \[sig-node\] Pod InPlace Resize Container (deferred-resizes) pod-r (+2) | [build-log.txt.gz](runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-gce-cos-serial-master/2137611670481014784/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-gce-cos-serial-master/2137611670481014784/podinfo.json.gz) |
+| 16:35 | informing#gce-cos-master-slow | [ci-kubernetes-e2e-gci-gce-slow 2137588265413251072](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2137588265413251072) | Kubernetes e2e suite.\[It\] \[sig-storage\] HostPathType Block Device Should fail on mounting (+2) | [build-log.txt.gz](runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-gci-gce-slow/2137588265413251072/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-gci-gce-slow/2137588265413251072/podinfo.json.gz) |
+| 12:45 | blocking#gce-ubuntu-master-containerd | [ci-kubernetes-e2e-ubuntu-gce-containerd 2137530384571699200](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2137530384571699200) | Kubernetes e2e suite.\[It\] \[sig-api-machinery\] ResourceQuota should create a ResourceQuota (+2) | [build-log.txt.gz](runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2137530384571699200/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2137530384571699200/podinfo.json.gz) |
+| 12:15 | blocking#kind-ipv6-master | [ci-kubernetes-e2e-kind-ipv6 2137522581891190784](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2137522581891190784) | Kubernetes e2e suite.\[It\] \[sig-storage\] In-tree Volumes \[Driver: nfs\] \[Testpattern: Pre-pr (+1) | [build-log.txt.gz](runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-kind-ipv6/2137522581891190784/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-kind-ipv6/2137522581891190784/podinfo.json.gz) |
 | 04:15 | blocking#ci-kubernetes-unit | [ci-kubernetes-unit 2137401973480099840](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-unit/2137401973480099840) | \[sig-api-machinery\] k8s.io/client-go/tools.remotecommand (+1) | [build-log.txt.gz](runs/2026-12/2026-12-28T124419Z/ci-kubernetes-unit/2137401973480099840/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-28T124419Z/ci-kubernetes-unit/2137401973480099840/podinfo.json.gz) |
 | 02:26 | blocking#ci-node-e2e | [ci-kubernetes-node-e2e-containerd 2137374354147643392](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-node-e2e-containerd/2137374354147643392) | kubetest.Node Tests (+1) | [build-log.txt.gz](runs/2026-12/2026-12-28T124419Z/ci-kubernetes-node-e2e-containerd/2137374354147643392/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-28T124419Z/ci-kubernetes-node-e2e-containerd/2137374354147643392/podinfo.json.gz) [artifacts/ as .tar.xz](https://github.com/thc1006/testgrid-red-build-logs/releases/download/node-logs-2026-12/ci-kubernetes-node-e2e-containerd_2137374354147643392.tar.xz) |
 | 01:25 | informing#kind-master-alpha-beta-features | [ci-kubernetes-e2e-kind-alpha-beta-features 2137359003447988224](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2137359003447988224) | Kubernetes e2e suite.\[It\] \[sig-storage\] In-tree Volumes \[Driver: nfs3\] \[Testpattern: Pre-p (+1) | [build-log.txt.gz](runs/2026-12/2026-12-28T124419Z/ci-kubernetes-e2e-kind-alpha-beta-features/2137359003447988224/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-28T124419Z/ci-kubernetes-e2e-kind-alpha-beta-features/2137359003447988224/podinfo.json.gz) |
@@ -370,38 +376,20 @@ Not counted: rows of the job (such as .Overall) and of kubetest's and kubetest2'
 | 02:29 | blocking#integration-arm64-master | [ci-kubernetes-integration-arm64-master 2133026663573753856](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-arm64-master/2133026663573753856) | \[sig-api-machinery\] k8s.io/apiextensions-apiserver/test/integration.conversion (+1) | [build-log.txt.gz](runs/2026-12/2026-12-16T055621Z/ci-kubernetes-integration-arm64-master/2133026663573753856/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-16T055621Z/ci-kubernetes-integration-arm64-master/2133026663573753856/podinfo.json.gz) |
 | 01:57 | blocking#ci-node-crio-conformance | [ci-node-crio-conformance 2133018608903655424](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2133018608903655424) | E2eNode Suite.\[It\] \[sig-node\] MirrorPod (Pod Generation) mirror pod updates mirror pod: up (+2) | [build-log.txt.gz](runs/2026-12/2026-12-16T055621Z/ci-node-crio-conformance/2133018608903655424/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-16T055621Z/ci-node-crio-conformance/2133018608903655424/podinfo.json.gz) [artifacts/ as .tar.xz](https://github.com/thc1006/testgrid-red-build-logs/releases/download/node-logs-2026-12/ci-node-crio-conformance_2133018608903655424.tar.xz) |
 
-### 2026-12-15
-
-| Time | Tab | Build | Red tests | Files |
-|---|---|---|---|---|
-| 23:57 | blocking#ci-node-crio-conformance | [ci-node-crio-conformance 2132988409591894016](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2132988409591894016) | E2eNode Suite.\[It\] \[sig-node\] MirrorPod (Pod Generation) mirror pod updates mirror pod: up (+2) | [build-log.txt.gz](runs/2026-12/2026-12-16T055621Z/ci-node-crio-conformance/2132988409591894016/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-16T055621Z/ci-node-crio-conformance/2132988409591894016/podinfo.json.gz) [artifacts/ as .tar.xz](https://github.com/thc1006/testgrid-red-build-logs/releases/download/node-logs-2026-12/ci-node-crio-conformance_2132988409591894016.tar.xz) |
-| 21:15 | informing#gce-cos-master-serial | [ci-kubernetes-e2e-gci-gce-serial 2132947641628102656](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656) | kubetest.Up (+1) | [build-log.txt.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/podinfo.json.gz) [bootstrap-e2e-master.containerd.log.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-master.containerd.log.gz) [bootstrap-e2e-master.etcd.log.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-master.etcd.log.gz) [bootstrap-e2e-master.kube-master-configuration.log.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-master.kube-master-configuration.log.gz) [bootstrap-e2e-master.kube-master-installation.log.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-master.kube-master-installation.log.gz) [bootstrap-e2e-master.serial-1.log.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-master.serial-1.log.gz) [bootstrap-e2e-minion-group-1sxm.kube-node-configuration.log.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-minion-group-1sxm.kube-node-configuration.log.gz) [bootstrap-e2e-minion-group-1sxm.kube-node-installation.log.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-minion-group-1sxm.kube-node-installation.log.gz) [bootstrap-e2e-minion-group-7674.kube-node-configuration.log.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-minion-group-7674.kube-node-configuration.log.gz) [bootstrap-e2e-minion-group-7674.kube-node-installation.log.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-minion-group-7674.kube-node-installation.log.gz) [bootstrap-e2e-minion-group-nq40.kube-node-configuration.log.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-minion-group-nq40.kube-node-configuration.log.gz) [bootstrap-e2e-minion-group-nq40.kube-node-installation.log.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gci-gce-serial/2132947641628102656/bootstrap-e2e-minion-group-nq40.kube-node-installation.log.gz) |
-| 18:51 | blocking#kind-master-beta-features | [ci-kubernetes-e2e-kind-beta-features 2132911167398481920](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2132911167398481920) | Kubernetes e2e suite.\[It\] \[sig-api-machinery\] WebSocket streaming should exec over the Web (+1) | [build-log.txt.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-kind-beta-features/2132911167398481920/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-kind-beta-features/2132911167398481920/podinfo.json.gz) |
-| 18:16 | blocking#gce-cos-alphafeatures-master | [ci-kubernetes-e2e-gce-cos-alphafeatures-master 2132902614801584128](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2132902614801584128) | kubetest.TearDown (+2) | [build-log.txt.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2132902614801584128/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2132902614801584128/podinfo.json.gz) |
-| 17:39 | blocking#kind-ipv6-master | [ci-kubernetes-e2e-kind-ipv6 2132893282286440448](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2132893282286440448) | Kubernetes e2e suite.\[It\] \[sig-storage\] In-tree Volumes \[Driver: nfs3\] \[Testpattern: Inlin (+1) | [build-log.txt.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-kind-ipv6/2132893282286440448/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-kind-ipv6/2132893282286440448/podinfo.json.gz) |
-| 17:31 | informing#kind-master-beta-enabled | [ci-kubernetes-e2e-kind-beta-enabled 2132891269213458432](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled/2132891269213458432) | Kubernetes e2e suite.\[It\] \[sig-storage\] In-tree Volumes \[Driver: nfs3\] \[Testpattern: Inlin (+1) | [build-log.txt.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-kind-beta-enabled/2132891269213458432/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-kind-beta-enabled/2132891269213458432/podinfo.json.gz) |
-| 16:25 | informing#capz-windows-master | [ci-kubernetes-e2e-capz-master-windows 2132874658695876608](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows/2132874658695876608) | ci-kubernetes-e2e-capz-master-windows.Overall | [build-log.txt.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-capz-master-windows/2132874658695876608/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-15T234608Z/ci-kubernetes-e2e-capz-master-windows/2132874658695876608/podinfo.json.gz) |
-| 11:22 | blocking#integration-master | [ci-kubernetes-integration-master 2132798405167026176](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2132798405167026176) | \[sig-api-machinery\] k8s.io/kubernetes/test/integration.storageversionmigrator (+1) | [build-log.txt.gz](runs/2026-12/2026-12-15T123316Z/ci-kubernetes-integration-master/2132798405167026176/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-15T123316Z/ci-kubernetes-integration-master/2132798405167026176/podinfo.json.gz) |
-| 10:10 | blocking#gce-cos-alphafeatures-master | [ci-kubernetes-e2e-gce-cos-alphafeatures-master 2132780286033793024](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2132780286033793024) | kubetest.TearDown (+2) | [build-log.txt.gz](runs/2026-12/2026-12-15T123316Z/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2132780286033793024/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-15T123316Z/ci-kubernetes-e2e-gce-cos-alphafeatures-master/2132780286033793024/podinfo.json.gz) |
-| 07:49 | blocking#ci-node-crio-conformance | [ci-node-crio-conformance 2132744682571042816](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-node-crio-conformance/2132744682571042816) | E2eNode Suite.\[It\] \[sig-node\] MirrorPod (Pod Generation) mirror pod updates mirror pod: up (+2) | [build-log.txt.gz](runs/2026-12/2026-12-15T123316Z/ci-node-crio-conformance/2132744682571042816/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-15T123316Z/ci-node-crio-conformance/2132744682571042816/podinfo.json.gz) [artifacts/ as .tar.xz](https://github.com/thc1006/testgrid-red-build-logs/releases/download/node-logs-2026-12/ci-node-crio-conformance_2132744682571042816.tar.xz) |
-| 06:18 | blocking#sig-network-kind, loadbalancer | [ci-kubernetes-kind-cloud-provider-loadbalancer 2132721783453782016](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-kind-cloud-provider-loadbalancer/2132721783453782016) | Kubernetes e2e suite.\[It\] \[sig-network\] Networking Granular Checks: Services should update (+1) | [build-log.txt.gz](runs/2026-12/2026-12-15T123316Z/ci-kubernetes-kind-cloud-provider-loadbalancer/2132721783453782016/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-15T123316Z/ci-kubernetes-kind-cloud-provider-loadbalancer/2132721783453782016/podinfo.json.gz) |
-| 02:46 | blocking#gce-cos-master-default | [ci-kubernetes-e2e-gci-gce 2132668680943702016](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2132668680943702016) | Kubernetes e2e suite.\[It\] \[sig-storage\] PersistentVolumes NFS with Single PV - PVC pairs c (+2) | [build-log.txt.gz](runs/2026-12/2026-12-15T123316Z/ci-kubernetes-e2e-gci-gce/2132668680943702016/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-15T123316Z/ci-kubernetes-e2e-gci-gce/2132668680943702016/podinfo.json.gz) |
-| 00:15 | informing#capz-windows-master | [ci-kubernetes-e2e-capz-master-windows 2132630428836696064](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-capz-master-windows/2132630428836696064) | ci-kubernetes-e2e-capz-master-windows.Overall | [build-log.txt.gz](runs/2026-12/2026-12-15T123316Z/ci-kubernetes-e2e-capz-master-windows/2132630428836696064/build-log.txt.gz) [podinfo.json.gz](runs/2026-12/2026-12-15T123316Z/ci-kubernetes-e2e-capz-master-windows/2132630428836696064/podinfo.json.gz) |
-
 ## What the archive holds
 
 | | Builds |
 |---|---:|
-| Archived builds | 2590 |
-| … with a log | 2578 |
+| Archived builds | 2597 |
+| … with a log | 2585 |
 | … with only podinfo.json (the pod never ran) | 12 |
 | … without a file (GCS had none) | 0 |
 | … with a file stored in parts (too large for one file in git) | 0 |
 | … with control-plane or node logs (its cluster did not come up) | 46 |
 | … with its artifacts/ in a release (a node e2e build) | 148 |
 | … whose artifacts/ are pending upload | 0 |
-| … provisional (perhaps taken before Prow finished uploading) | 0 |
-| … still compared with GCS on every run | 22 |
+| … provisional (perhaps taken before Prow finished uploading) | 1 |
+| … still compared with GCS on every run | 21 |
 | … given up on after failed comparisons with GCS (still compared at least once a week) | 0 |
 | … taken from GCS, judged by TestGrid's rule | 0 |
 | Red builds waiting to be archived | 0 |
@@ -411,7 +399,7 @@ Not counted: rows of the job (such as .Overall) and of kubetest's and kubetest2'
 
 ## Every week
 
-- [2026-W53](weeks/2026-W53.md): Dec 28 – Jan 3, 4 builds
+- [2026-W53](weeks/2026-W53.md): Dec 28 – Jan 3, 11 builds
 - [2026-W52](weeks/2026-W52.md): Dec 21 – Dec 27, 77 builds
 - [2026-W51](weeks/2026-W51.md): Dec 14 – Dec 20, 109 builds
 - [2026-W50](weeks/2026-W50.md): Dec 7 – Dec 13, 122 builds

@@ -1,5 +1,211 @@
 [
   {
+    "time": 1798498205,
+    "job": "ci-kubernetes-integration-master",
+    "build": "2137682386551312384",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-master"
+    ],
+    "red_tests": [
+      "[sig-apps] k8s.io/kubernetes/test/integration.daemonset",
+      "ci-kubernetes-integration-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-integration-master/2137682386551312384",
+    "run": "2026-12-29T004444Z",
+    "files": [
+      "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-integration-master/2137682386551312384/build-log.txt.gz",
+      "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-integration-master/2137682386551312384/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 321491,
+    "settled": false,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2137682386551312384"
+  },
+  {
+    "time": 1798489616,
+    "job": "ci-kubernetes-e2e-kind-beta-features",
+    "build": "2137646147794112512",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-master-beta-features"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs] [Testpattern: Inline-volume (default fs)] volumes should store data",
+      "ci-kubernetes-e2e-kind-beta-features.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-kind-beta-features/2137646147794112512",
+    "run": "2026-12-29T004444Z",
+    "files": [
+      "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-kind-beta-features/2137646147794112512/build-log.txt.gz",
+      "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-kind-beta-features/2137646147794112512/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 233763,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2137646147794112512"
+  },
+  {
+    "time": 1798482185,
+    "job": "ci-kubernetes-e2e-kind",
+    "build": "2137615194321326080",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] Volume metrics PVC should create prometheus metrics for volume provisioning and attach/detach",
+      "ci-kubernetes-e2e-kind.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-kind/2137615194321326080",
+    "run": "2026-12-29T004444Z",
+    "files": [
+      "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-kind/2137615194321326080/build-log.txt.gz",
+      "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-kind/2137615194321326080/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 258490,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2137615194321326080"
+  },
+  {
+    "time": 1798481343,
+    "job": "ci-kubernetes-e2e-gce-cos-serial-master",
+    "build": "2137611670481014784",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#gce-cos-serial-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-node] Pod InPlace Resize Container (deferred-resizes) pod-resize-retry-deferred-test-2 [Serial]",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gce-cos-serial-master.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-gce-cos-serial-master/2137611670481014784",
+    "run": "2026-12-29T004444Z",
+    "files": [
+      "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-gce-cos-serial-master/2137611670481014784/build-log.txt.gz",
+      "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-gce-cos-serial-master/2137611670481014784/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 201478,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-serial-master/2137611670481014784"
+  },
+  {
+    "time": 1798475732,
+    "job": "ci-kubernetes-e2e-gci-gce-slow",
+    "build": "2137588265413251072",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#gce-cos-master-slow"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] HostPathType Block Device Should fail on mounting block device 'ablkdev' when HostPathType is HostPathFile [Slow]",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gci-gce-slow.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-gci-gce-slow/2137588265413251072",
+    "run": "2026-12-29T004444Z",
+    "files": [
+      "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-gci-gce-slow/2137588265413251072/build-log.txt.gz",
+      "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-gci-gce-slow/2137588265413251072/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 213975,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-slow/2137588265413251072"
+  },
+  {
+    "time": 1798461932,
+    "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+    "build": "2137530384571699200",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-ubuntu-master-containerd"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-api-machinery] ResourceQuota should create a ResourceQuota and capture the life of a custom resource.",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2137530384571699200",
+    "run": "2026-12-29T004444Z",
+    "files": [
+      "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2137530384571699200/build-log.txt.gz",
+      "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-ubuntu-gce-containerd/2137530384571699200/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 220214,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2137530384571699200"
+  },
+  {
+    "time": 1798460104,
+    "job": "ci-kubernetes-e2e-kind-ipv6",
+    "build": "2137522581891190784",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-ipv6-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs] [Testpattern: Pre-provisioned PV (default fs)] volumes should store data",
+      "ci-kubernetes-e2e-kind-ipv6.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-kind-ipv6/2137522581891190784",
+    "run": "2026-12-29T004444Z",
+    "files": [
+      "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-kind-ipv6/2137522581891190784/build-log.txt.gz",
+      "runs/2026-12/2026-12-29T004444Z/ci-kubernetes-e2e-kind-ipv6/2137522581891190784/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 236172,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2137522581891190784"
+  },
+  {
     "time": 1798431349,
     "job": "ci-kubernetes-unit",
     "build": "2137401973480099840",

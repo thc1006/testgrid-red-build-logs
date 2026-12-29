@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-ipv6",
+  "build": "2137522581891190784",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6",
+  "started": 1798460104,
+  "created": 1798460071,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-ipv6-master",
+      "tab_status": "PASSING",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs] [Testpattern: Pre-provisioned PV (default fs)] volumes should store data",
+          "status": "FAIL",
+          "message": "[FAILED] Failed to create injector pod: Timed out after 300.000s.\nExpe...tes/test/e2e/framework/volume/fixtures.go:641 @ 12/28/26 12:26:46.648\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-ipv6.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798461814,
+  "commits": {
+    "kubernetes/kubernetes": "61f9bbb9be2fa28a57aa2db9de7ccd7319a734e1"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2137522581891190784",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2137522581891190784/build-log.txt",
+  "log": {
+    "bytes": 137446,
+    "md5": "f5256260a855a971374d276e937ef094",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 21680,
+    "gcs": {
+      "generation": "1798461828556110",
+      "md5": "f5256260a855a971374d276e937ef094",
+      "crc32c": "e4e69861",
+      "bytes": 137446,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 98726,
+    "md5": "341b0aac7964a4b94ebe4ecb7a29f2d3",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12853,
+    "gcs": {
+      "generation": "1798461837644318",
+      "md5": "341b0aac7964a4b94ebe4ecb7a29f2d3",
+      "crc32c": "bbf379ae",
+      "bytes": 98726,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-29T004444Z",
+  "archived_at": 1798505084.0,
+  "settled": true,
+  "final": false
+}
