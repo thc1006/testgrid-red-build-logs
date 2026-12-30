@@ -1,5 +1,122 @@
 [
   {
+    "time": 1798624924,
+    "job": "ci-kubernetes-integration-master",
+    "build": "2138213895486050304",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#integration-master"
+    ],
+    "red_tests": [
+      "[sig-api-machinery] k8s.io/kubernetes/test/integration/apiserver.coordinatedleaderelection",
+      "ci-kubernetes-integration-master.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-30T124432Z/ci-kubernetes-integration-master/2138213895486050304",
+    "run": "2026-12-30T124432Z",
+    "files": [
+      "runs/2026-12/2026-12-30T124432Z/ci-kubernetes-integration-master/2138213895486050304/build-log.txt.gz",
+      "runs/2026-12/2026-12-30T124432Z/ci-kubernetes-integration-master/2138213895486050304/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 285654,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-integration-master/2138213895486050304"
+  },
+  {
+    "time": 1798608783,
+    "job": "ci-kubernetes-e2e-kind",
+    "build": "2138146197787906048",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#kind-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-api-machinery] Garbage collector should support orphan deletion of custom resources",
+      "ci-kubernetes-e2e-kind.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-30T124432Z/ci-kubernetes-e2e-kind/2138146197787906048",
+    "run": "2026-12-30T124432Z",
+    "files": [
+      "runs/2026-12/2026-12-30T124432Z/ci-kubernetes-e2e-kind/2138146197787906048/build-log.txt.gz",
+      "runs/2026-12/2026-12-30T124432Z/ci-kubernetes-e2e-kind/2138146197787906048/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 217340,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2138146197787906048"
+  },
+  {
+    "time": 1798606053,
+    "job": "ci-kubernetes-e2e-gci-gce",
+    "build": "2138134874026938368",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#gce-cos-master-default"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-storage] Volume metrics Ephemeral should create prometheus metrics for volume provisioning and attach/detach",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gci-gce.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-30T124432Z/ci-kubernetes-e2e-gci-gce/2138134874026938368",
+    "run": "2026-12-30T124432Z",
+    "files": [
+      "runs/2026-12/2026-12-30T124432Z/ci-kubernetes-e2e-gci-gce/2138134874026938368/build-log.txt.gz",
+      "runs/2026-12/2026-12-30T124432Z/ci-kubernetes-e2e-gci-gce/2138134874026938368/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 252416,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2138134874026938368"
+  },
+  {
+    "time": 1798591386,
+    "job": "ci-kubernetes-build-fast",
+    "build": "2138073215962976256",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#build-master-fast"
+    ],
+    "red_tests": [
+      "ci-kubernetes-build-fast.Pod",
+      "ci-kubernetes-build-fast.Overall"
+    ],
+    "red_test_count": 2,
+    "dir": "runs/2026-12/2026-12-30T124432Z/ci-kubernetes-build-fast/2138073215962976256",
+    "run": "2026-12-30T124432Z",
+    "files": [
+      "runs/2026-12/2026-12-30T124432Z/ci-kubernetes-build-fast/2138073215962976256/build-log.txt.gz",
+      "runs/2026-12/2026-12-30T124432Z/ci-kubernetes-build-fast/2138073215962976256/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 160920,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-build-fast/2138073215962976256"
+  },
+  {
     "time": 1798586523,
     "job": "ci-kubernetes-unit",
     "build": "2138052831381295104",
@@ -20,7 +137,7 @@
     ],
     "remote": [],
     "bytes": 330867,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,
@@ -692,7 +809,7 @@
     "remote": [],
     "bytes": 236172,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -721,7 +838,7 @@
     "remote": [],
     "bytes": 329714,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -750,7 +867,7 @@
     "remote": [],
     "bytes": 3045086,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -782,7 +899,7 @@
     "remote": [],
     "bytes": 232665,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -812,7 +929,7 @@
     "remote": [],
     "bytes": 236725,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,

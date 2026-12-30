@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind",
+  "build": "2138146197787906048",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind",
+  "started": 1798608783,
+  "created": 1798608753,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-api-machinery] Garbage collector should support orphan deletion of custom resources",
+          "status": "FAIL",
+          "message": "[FAILED] Told to stop trying after 0.003s.\nUnexpected final error whil...st/e2e/apimachinery/garbage_collector.go:1116 @ 12/30/26 05:51:06.007\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798610472,
+  "commits": {
+    "kubernetes/kubernetes": "9480e9938fca1537028d590d2e266f0b73108c19"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2138146197787906048",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind/2138146197787906048/build-log.txt",
+  "log": {
+    "bytes": 117577,
+    "md5": "4ea8f4e44b8341bec9653d21c03f837b",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 18829,
+    "gcs": {
+      "generation": "1798610487403893",
+      "md5": "4ea8f4e44b8341bec9653d21c03f837b",
+      "crc32c": "323714a3",
+      "bytes": 117577,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 99763,
+    "md5": "1d70a54fdfe85508f2810463e136c490",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12854,
+    "gcs": {
+      "generation": "1798610489028689",
+      "md5": "1d70a54fdfe85508f2810463e136c490",
+      "crc32c": "446e6fce",
+      "bytes": 99763,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-30T124432Z",
+  "archived_at": 1798634672.0,
+  "settled": true,
+  "final": false
+}
