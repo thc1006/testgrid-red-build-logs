@@ -1,0 +1,59 @@
+{
+  "job": "ci-kind-dra",
+  "build": "2138033957109764096",
+  "query": "kubernetes-ci-logs/logs/ci-kind-dra",
+  "started": 1798582003,
+  "created": 1798581992,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "ci-kind-dra",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kind-dra.Overall",
+          "status": "FAIL",
+          "message": "Build failed outside of test results"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798582084,
+  "commits": {},
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kind-dra/2138033957109764096",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kind-dra/2138033957109764096/build-log.txt",
+  "log": {
+    "bytes": 9542,
+    "md5": "d5b4214a18a5c6b544459c3c271e03c1",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 3134,
+    "gcs": {
+      "generation": "1798582084938731",
+      "md5": "d5b4214a18a5c6b544459c3c271e03c1",
+      "crc32c": "21aa745e",
+      "bytes": 9542,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 79329,
+    "md5": "b63eef1c1b98056c69a821e50146c1c6",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12392,
+    "gcs": {
+      "generation": "1798582087067046",
+      "md5": "b63eef1c1b98056c69a821e50146c1c6",
+      "crc32c": "f08a51bb",
+      "bytes": 79329,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-30T004643Z",
+  "archived_at": 1798591603.0,
+  "settled": true,
+  "final": false
+}

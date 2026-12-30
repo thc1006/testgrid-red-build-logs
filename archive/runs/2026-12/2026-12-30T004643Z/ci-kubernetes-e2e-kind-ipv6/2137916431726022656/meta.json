@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-ipv6",
+  "build": "2137916431726022656",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6",
+  "started": 1798554003,
+  "created": 1798553972,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-ipv6-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-kind-ipv6.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS with multiple PVs and PVCs all in same ns should create 2 PVs and 4 PVCs: test write access",
+          "status": "FAIL",
+          "message": "[FAILED] pod \"pvc-tester-qnczz\" did not exit with Success: pod \"pvc-te...es/test/e2e/storage/persistent_volumes.go:340 @ 12/29/26 14:40:29.134\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798555663,
+  "commits": {
+    "kubernetes/kubernetes": "61b3841fb8dc311affbbc448a5a98760ee44a363"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2137916431726022656",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-ipv6/2137916431726022656/build-log.txt",
+  "log": {
+    "bytes": 139303,
+    "md5": "ed5dbeb06566529c2ad4b11c4d87691e",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 22434,
+    "gcs": {
+      "generation": "1798555679169529",
+      "md5": "ed5dbeb06566529c2ad4b11c4d87691e",
+      "crc32c": "b3704565",
+      "bytes": 139303,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 98849,
+    "md5": "e407ac6a83cca4a25af14dc8cd2e5a6f",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12842,
+    "gcs": {
+      "generation": "1798555681741691",
+      "md5": "e407ac6a83cca4a25af14dc8cd2e5a6f",
+      "crc32c": "25f230bc",
+      "bytes": 98849,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-30T004643Z",
+  "archived_at": 1798591603.0,
+  "settled": true,
+  "final": false
+}

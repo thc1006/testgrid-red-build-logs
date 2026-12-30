@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-beta-features",
+  "build": "2137889755340214272",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features",
+  "started": 1798547647,
+  "created": 1798547612,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "kind-master-beta-features",
+      "tab_status": "PASSING",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: nfs3] [Testpattern: Inline-volume (default fs)] volumes should allow exec of files on the volume",
+          "status": "FAIL",
+          "message": "[FAILED] expected pod \"exec-volume-test-inlinevolume-2mhh\" success: Ti...s/test/e2e/framework/pod/output/output.go:263 @ 12/29/26 12:56:43.531\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-beta-features.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798549236,
+  "commits": {
+    "kubernetes/kubernetes": "61b3841fb8dc311affbbc448a5a98760ee44a363"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2137889755340214272",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-features/2137889755340214272/build-log.txt",
+  "log": {
+    "bytes": 143819,
+    "md5": "c059c2fe96e374f3225dd50334e58a92",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 22910,
+    "gcs": {
+      "generation": "1798549250787533",
+      "md5": "c059c2fe96e374f3225dd50334e58a92",
+      "crc32c": "de298545",
+      "bytes": 143819,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 100782,
+    "md5": "5d53f7d1ef3ad4a5bc2b67694d8961f2",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12999,
+    "gcs": {
+      "generation": "1798549253363651",
+      "md5": "5d53f7d1ef3ad4a5bc2b67694d8961f2",
+      "crc32c": "8cd5ae57",
+      "bytes": 100782,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-30T004643Z",
+  "archived_at": 1798591603.0,
+  "settled": true,
+  "final": false
+}

@@ -1,0 +1,67 @@
+{
+  "job": "ci-kubernetes-kind-cloud-provider-loadbalancer",
+  "build": "2137934300333477888",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-kind-cloud-provider-loadbalancer",
+  "started": 1798558277,
+  "created": 1798558232,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "sig-network-kind, loadbalancer",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-network] Networking Granular Checks: Services should update nodePort: udp [Slow]",
+          "status": "FAIL",
+          "message": "[FAILED] Failure validating that node port service STOPPED removed pro...kubernetes/test/e2e/network/networking.go:407 @ 12/29/26 15:40:32.872\n"
+        },
+        {
+          "test": "ci-kubernetes-kind-cloud-provider-loadbalancer.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798559445,
+  "commits": {
+    "kubernetes-sigs/cloud-provider-kind": "99ca5e41b9d36ae9479dea4e269d2d7e68fd6e33",
+    "kubernetes/kubernetes": "61b3841fb8dc311affbbc448a5a98760ee44a363"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-kind-cloud-provider-loadbalancer/2137934300333477888",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-kind-cloud-provider-loadbalancer/2137934300333477888/build-log.txt",
+  "log": {
+    "bytes": 168694,
+    "md5": "8f77d9456deb77b826767e7784e9db5a",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 26127,
+    "gcs": {
+      "generation": "1798559448187838",
+      "md5": "8f77d9456deb77b826767e7784e9db5a",
+      "crc32c": "ea67390a",
+      "bytes": 168694,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 105824,
+    "md5": "da5ff2837ed84eec7080e40f10d1b188",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 13455,
+    "gcs": {
+      "generation": "1798559450781550",
+      "md5": "da5ff2837ed84eec7080e40f10d1b188",
+      "crc32c": "0429f48f",
+      "bytes": 105824,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-30T004643Z",
+  "archived_at": 1798591603.0,
+  "settled": true,
+  "final": false
+}

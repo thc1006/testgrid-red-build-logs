@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-unit",
+  "build": "2138052831381295104",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-unit",
+  "started": 1798586523,
+  "created": 1798586492,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "ci-kubernetes-unit",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "[sig-api-machinery] k8s.io/apiserver/pkg/storage.cacher",
+          "status": "FAIL",
+          "message": "Failed\n=== RUN   TestWatchNotHangingOnStartupFailure\n    cacher_whiteb...ed error: <nil>\n--- FAIL: TestWatchNotHangingOnStartupFailure (0.00s)\n"
+        },
+        {
+          "test": "ci-kubernetes-unit.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798588004,
+  "commits": {
+    "kubernetes/kubernetes": "9480e9938fca1537028d590d2e266f0b73108c19"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-unit/2138052831381295104",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-unit/2138052831381295104/build-log.txt",
+  "log": {
+    "bytes": 235523,
+    "md5": "4cac1e29b28bf19cc3c73ae3a88e9dbd",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 32740,
+    "gcs": {
+      "generation": "1798588004393840",
+      "md5": "4cac1e29b28bf19cc3c73ae3a88e9dbd",
+      "crc32c": "43ffbedb",
+      "bytes": 235523,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 95344,
+    "md5": "4a2e854672696262bbcc140696bd54f6",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11984,
+    "gcs": {
+      "generation": "1798588006314884",
+      "md5": "4a2e854672696262bbcc140696bd54f6",
+      "crc32c": "580a5ad1",
+      "bytes": 95344,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-30T004643Z",
+  "archived_at": 1798591603.0,
+  "settled": false,
+  "final": false
+}
