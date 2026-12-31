@@ -1,5 +1,93 @@
 [
   {
+    "time": 1798700129,
+    "job": "ci-kubernetes-gce-conformance-latest",
+    "build": "2138529225383088128",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-blocking#Conformance - GCE - master"
+    ],
+    "red_tests": [
+      "ci-kubernetes-gce-conformance-latest.Overall"
+    ],
+    "red_test_count": 1,
+    "dir": "runs/2026-12/2026-12-31T124507Z/ci-kubernetes-gce-conformance-latest/2138529225383088128",
+    "run": "2026-12-31T124507Z",
+    "files": [
+      "runs/2026-12/2026-12-31T124507Z/ci-kubernetes-gce-conformance-latest/2138529225383088128/build-log.txt.gz",
+      "runs/2026-12/2026-12-31T124507Z/ci-kubernetes-gce-conformance-latest/2138529225383088128/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 179435,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-gce-conformance-latest/2138529225383088128"
+  },
+  {
+    "time": 1798693326,
+    "job": "ci-kubernetes-e2e-gce-cos-serial-master",
+    "build": "2138500787645452288",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#gce-cos-serial-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-node] Pod InPlace Resize Container (deferred-resizes) pod-resize-retry-deferred-test-2 [Serial]",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gce-cos-serial-master.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-31T124507Z/ci-kubernetes-e2e-gce-cos-serial-master/2138500787645452288",
+    "run": "2026-12-31T124507Z",
+    "files": [
+      "runs/2026-12/2026-12-31T124507Z/ci-kubernetes-e2e-gce-cos-serial-master/2138500787645452288/build-log.txt.gz",
+      "runs/2026-12/2026-12-31T124507Z/ci-kubernetes-e2e-gce-cos-serial-master/2138500787645452288/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 150178,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-serial-master/2138500787645452288"
+  },
+  {
+    "time": 1798678087,
+    "job": "ci-kubernetes-e2e-gce-cos-serial-master",
+    "build": "2138436865764626432",
+    "result": "FAILURE",
+    "tabs": [
+      "sig-release-master-informing#gce-cos-serial-master"
+    ],
+    "red_tests": [
+      "Kubernetes e2e suite.[It] [sig-apps] Daemon set should surge pods onto nodes when spec was updated and update strategy is RollingUpdate [Serial]",
+      "kubetest.Test",
+      "ci-kubernetes-e2e-gce-cos-serial-master.Overall"
+    ],
+    "red_test_count": 3,
+    "dir": "runs/2026-12/2026-12-31T124507Z/ci-kubernetes-e2e-gce-cos-serial-master/2138436865764626432",
+    "run": "2026-12-31T124507Z",
+    "files": [
+      "runs/2026-12/2026-12-31T124507Z/ci-kubernetes-e2e-gce-cos-serial-master/2138436865764626432/build-log.txt.gz",
+      "runs/2026-12/2026-12-31T124507Z/ci-kubernetes-e2e-gce-cos-serial-master/2138436865764626432/podinfo.json.gz"
+    ],
+    "remote": [],
+    "bytes": 289631,
+    "settled": true,
+    "final": false,
+    "backfilled": false,
+    "has_log": true,
+    "in_parts": false,
+    "from_gcs": false,
+    "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-serial-master/2138436865764626432"
+  },
+  {
     "time": 1798669685,
     "job": "ci-kubernetes-unit",
     "build": "2138401633300647936",
@@ -20,7 +108,7 @@
     ],
     "remote": [],
     "bytes": 330936,
-    "settled": false,
+    "settled": true,
     "final": false,
     "backfilled": false,
     "has_log": true,
@@ -604,7 +692,7 @@
     "remote": [],
     "bytes": 236083,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -634,7 +722,7 @@
     "remote": [],
     "bytes": 217990,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -663,7 +751,7 @@
     "remote": [],
     "bytes": 323591,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -692,7 +780,7 @@
     "remote": [],
     "bytes": 281971,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -722,7 +810,7 @@
     "remote": [],
     "bytes": 235773,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,
@@ -750,7 +838,7 @@
     "remote": [],
     "bytes": 1150759,
     "settled": true,
-    "final": false,
+    "final": true,
     "backfilled": false,
     "has_log": true,
     "in_parts": false,

@@ -1,0 +1,62 @@
+{
+  "job": "ci-kubernetes-gce-conformance-latest",
+  "build": "2138529225383088128",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-gce-conformance-latest",
+  "started": 1798700129,
+  "created": 1798700073,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "Conformance - GCE - master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-gce-conformance-latest.Overall",
+          "status": "FAIL",
+          "message": "Build failed outside of test results"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798709313,
+  "commits": {
+    "kubernetes/kubernetes": "5ef17c6b4a149a2794e53b2951490948ed3f6135"
+  },
+  "job_version": "v1.39.0-alpha.0.406+5ef17c6b4a149a",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-gce-conformance-latest/2138529225383088128",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-gce-conformance-latest/2138529225383088128/build-log.txt",
+  "log": {
+    "bytes": 101219,
+    "md5": "ab51c01658d54417ef3813270d71b1d5",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 11252,
+    "gcs": {
+      "generation": "1798709318159016",
+      "md5": "ab51c01658d54417ef3813270d71b1d5",
+      "crc32c": "4b0a2ac0",
+      "bytes": 101219,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 78216,
+    "md5": "9b1bd16b753b85e89c56eb81776ce0f4",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 11205,
+    "gcs": {
+      "generation": "1798709320424998",
+      "md5": "9b1bd16b753b85e89c56eb81776ce0f4",
+      "crc32c": "ddc90967",
+      "bytes": 78216,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-31T124507Z",
+  "archived_at": 1798721107.0,
+  "settled": true,
+  "final": false
+}

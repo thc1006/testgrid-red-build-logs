@@ -1,0 +1,72 @@
+{
+  "job": "ci-kubernetes-e2e-gce-cos-serial-master",
+  "build": "2138436865764626432",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-serial-master",
+  "started": 1798678087,
+  "created": 1798678053,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "gce-cos-serial-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-gce-cos-serial-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.focus=\\[Serial\\]|\\[Disrupti...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-apps] Daemon set should surge pods onto nodes when spec was updated and update strategy is RollingUpdate [Serial]",
+          "status": "FAIL",
+          "message": "[FAILED] complete surge rollout of DaemonSet \"daemon-set\" while preser...io/kubernetes/test/e2e/apps/daemon_set.go:833 @ 12/31/26 03:41:32.404\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798693244,
+  "commits": {
+    "kubernetes/kubernetes": "5ef17c6b4a149a2794e53b2951490948ed3f6135"
+  },
+  "job_version": "v1.39.0-alpha.0.406+5ef17c6b4a149a",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-serial-master/2138436865764626432",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-serial-master/2138436865764626432/build-log.txt",
+  "log": {
+    "bytes": 215198,
+    "md5": "719dc6509200481303fd723342454f7f",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 25309,
+    "gcs": {
+      "generation": "1798693266815923",
+      "md5": "719dc6509200481303fd723342454f7f",
+      "crc32c": "dbd1fc58",
+      "bytes": 215198,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 74433,
+    "md5": "7a0a76b95fd6502d724a6375d8ea5581",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 10946,
+    "gcs": {
+      "generation": "1798693269466093",
+      "md5": "7a0a76b95fd6502d724a6375d8ea5581",
+      "crc32c": "68caed9d",
+      "bytes": 74433,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2026-12-31T124507Z",
+  "archived_at": 1798721107.0,
+  "settled": true,
+  "final": false
+}
