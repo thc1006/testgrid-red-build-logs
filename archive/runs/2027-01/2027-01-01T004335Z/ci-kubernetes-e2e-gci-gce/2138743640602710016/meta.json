@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-gci-gce",
+  "build": "2138743640602710016",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce",
+  "started": 1798751195,
+  "created": 1798751194,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-master-default",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-api-machinery] ResourceQuota [FeatureGate:VolumeAttributesClass] should verify ResourceQuota's volume attributes class scope (quota set to pvc count: 1) against a pvc with different volume attributes class.",
+          "status": "FAIL",
+          "message": "[FAILED] persistentvolumeclaims \"test-claim\" is forbidden: exceeded qu.../test/e2e/apimachinery/resource_quota.go:1387 @ 12/31/26 21:24:30.061\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gci-gce.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798753793,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.410+3d1b70f3f7e760",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2138743640602710016",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2138743640602710016/build-log.txt",
+  "log": {
+    "bytes": 139567,
+    "md5": "6dcb15381d2058e1ed3abc67cdd1f877",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 22824,
+    "gcs": {
+      "generation": "1798753808069458",
+      "md5": "6dcb15381d2058e1ed3abc67cdd1f877",
+      "crc32c": "7e210b2d",
+      "bytes": 139567,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 90125,
+    "md5": "d026162268390ee61be2f8ea419a60ad",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12155,
+    "gcs": {
+      "generation": "1798753809646591",
+      "md5": "d026162268390ee61be2f8ea419a60ad",
+      "crc32c": "50294dcc",
+      "bytes": 90125,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2027-01-01T004335Z",
+  "archived_at": 1798764215.0,
+  "settled": true,
+  "final": false
+}
