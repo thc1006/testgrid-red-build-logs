@@ -1,0 +1,66 @@
+{
+  "job": "ci-kubernetes-e2e-kind-alpha-beta-features",
+  "build": "2138872490917629952",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features",
+  "started": 1798782041,
+  "created": 1798781914,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "kind-master-alpha-beta-features",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] PersistentVolumes NFS with Single PV - PVC pairs create a PVC and use it multiple times in a single pod",
+          "status": "FAIL",
+          "message": "[FAILED] pod \"pvc-tester-64jzt\" failed to reach Success: Timed out aft...es/test/e2e/storage/persistent_volumes.go:232 @ 01/01/27 06:06:41.149\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-kind-alpha-beta-features.Overall",
+          "status": "FAIL",
+          "message": ""
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798783782,
+  "commits": {
+    "kubernetes/kubernetes": "3d1b70f3f7e760cedf88d855849d48dfcde72bcf"
+  },
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2138872490917629952",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-alpha-beta-features/2138872490917629952/build-log.txt",
+  "log": {
+    "bytes": 134817,
+    "md5": "ddea62473d3b77fc178bfceddfc29826",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 20806,
+    "gcs": {
+      "generation": "1798783795650951",
+      "md5": "ddea62473d3b77fc178bfceddfc29826",
+      "crc32c": "af6c712d",
+      "bytes": 134817,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 111951,
+    "md5": "7a17e8459559ecb57eccd9aa89b4b2b0",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 14216,
+    "gcs": {
+      "generation": "1798783801964071",
+      "md5": "7a17e8459559ecb57eccd9aa89b4b2b0",
+      "crc32c": "ac1973cf",
+      "bytes": 111951,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2027-01-01T124338Z",
+  "archived_at": 1798807418.0,
+  "settled": true,
+  "final": false
+}

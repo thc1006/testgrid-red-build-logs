@@ -1,0 +1,72 @@
+{
+  "job": "ci-kubernetes-e2e-gce-cos-serial-master",
+  "build": "2138880040413171712",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-serial-master",
+  "started": 1798783747,
+  "created": 1798783714,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "gce-cos-serial-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-node] Pod InPlace Resize Memory-Backed Volume (deferred-resizes) [FeatureGate:InPlacePodVerticalScalingMemoryBackedVolumes] should isolate volume updates when container resource resize is deferred [Beta] [FeatureGate:NodeDeclaredFeatures] [Serial]",
+          "status": "FAIL",
+          "message": "[FAILED] failed to list framework namespaces: context deadline exceede...ubernetes/test/e2e/framework/framework.go:371 @ 01/01/27 10:08:37.338\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gce-cos-serial-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.focus=\\[Serial\\]|\\[Disrupti...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798798970,
+  "commits": {
+    "kubernetes/kubernetes": "3d1b70f3f7e760cedf88d855849d48dfcde72bcf"
+  },
+  "job_version": "v1.39.0-alpha.0.410+3d1b70f3f7e760",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-serial-master/2138880040413171712",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-serial-master/2138880040413171712/build-log.txt",
+  "log": {
+    "bytes": 76268,
+    "md5": "50f50c428b0e9252ba5d3939dca4899a",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 12947,
+    "gcs": {
+      "generation": "1798798994436379",
+      "md5": "50f50c428b0e9252ba5d3939dca4899a",
+      "crc32c": "dce70e74",
+      "bytes": 76268,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 74421,
+    "md5": "cd370853e963cf0d1b475c77554d615d",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 10893,
+    "gcs": {
+      "generation": "1798798997025473",
+      "md5": "cd370853e963cf0d1b475c77554d615d",
+      "crc32c": "71009127",
+      "bytes": 74421,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2027-01-01T124338Z",
+  "archived_at": 1798807418.0,
+  "settled": true,
+  "final": false
+}

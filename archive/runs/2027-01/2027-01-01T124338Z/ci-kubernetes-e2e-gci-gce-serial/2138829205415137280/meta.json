@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-gci-gce-serial",
+  "build": "2138829205415137280",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-serial",
+  "started": 1798771595,
+  "created": 1798771594,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-informing",
+      "tab": "gce-cos-master-serial",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-node] Pod InPlace Resize Container (scheduler-focused) pod-resize-scheduler-tests [Serial]",
+          "status": "FAIL",
+          "message": "[FAILED] failed to list framework namespaces: context deadline exceede...ubernetes/test/e2e/framework/framework.go:371 @ 01/01/27 05:52:24.904\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gci-gce-serial.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.focus=\\[Serial\\]|\\[Disrupti...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798787712,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.410+3d1b70f3f7e760",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-serial/2138829205415137280",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce-serial/2138829205415137280/build-log.txt",
+  "log": {
+    "bytes": 75928,
+    "md5": "35c0e9c3abd2a77054f1e792d30f1719",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 12963,
+    "gcs": {
+      "generation": "1798787735930570",
+      "md5": "35c0e9c3abd2a77054f1e792d30f1719",
+      "crc32c": "7cc6a737",
+      "bytes": 75928,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 68969,
+    "md5": "f9f51bd306264b44b15ff7e21ff2453a",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 10536,
+    "gcs": {
+      "generation": "1798787739135313",
+      "md5": "f9f51bd306264b44b15ff7e21ff2453a",
+      "crc32c": "3b68f15d",
+      "bytes": 68969,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2027-01-01T124338Z",
+  "archived_at": 1798807418.0,
+  "settled": true,
+  "final": false
+}
