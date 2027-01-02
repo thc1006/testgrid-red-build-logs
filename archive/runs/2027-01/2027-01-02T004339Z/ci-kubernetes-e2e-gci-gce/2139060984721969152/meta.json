@@ -1,0 +1,100 @@
+{
+  "job": "ci-kubernetes-e2e-gci-gce",
+  "build": "2139060984721969152",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce",
+  "started": 1798826855,
+  "created": 1798826855,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-master-default",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-cli] Kubectl client Simple pod should return command exit codes should handle in-cluster config",
+          "status": "FAIL",
+          "message": "[FAILED] error running /workspace/kubernetes/platforms/linux/amd64/kub...etes/test/e2e/framework/kubectl/builder.go:97 @ 01/01/27 18:21:46.694\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] CSI Mock volume expansion Expansion with recovery recovery should not be possible in partially expanded volumes",
+          "status": "FAIL",
+          "message": "[FAILED] while cleaning up after test: PersistentVolume pvc-9aedc236-2...bernetes/test/e2e/storage/csimock/base.go:280 @ 01/01/27 18:27:20.917\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] Downward API volume should provide container's memory limit [Conformance] [NodeConformance]",
+          "status": "FAIL",
+          "message": "[FAILED] failed to get logs from downwardapi-volume-1aa9b498-7916-4bc5...s/test/e2e/framework/pod/output/output.go:263 @ 01/01/27 18:21:34.302\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] EmptyDir volumes should support (non-root,0777,tmpfs) [LinuxOnly] [Conformance] [NodeConformance]",
+          "status": "FAIL",
+          "message": "[FAILED] failed to get logs from pod-675dc70a-b3f7-456d-a964-b3dae2f88...s/test/e2e/framework/pod/output/output.go:263 @ 01/01/27 18:21:34.295\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] In-tree Volumes [Driver: emptydir] [Testpattern: Inline-volume (default fs)] subPath should support readOnly file specified in the volumeMount [LinuxOnly]",
+          "status": "FAIL",
+          "message": "[FAILED] failed to get logs from pod-subpath-test-inlinevolume-7xm7 fo...s/test/e2e/framework/pod/output/output.go:263 @ 01/01/27 18:21:34.497\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] Projected configMap should be consumable from pods in volume with mappings as non-root with FSGroup [LinuxOnly] [NodeConformance]",
+          "status": "FAIL",
+          "message": "[FAILED] failed to get logs from pod-projected-configmaps-382f75b3-afb...s/test/e2e/framework/pod/output/output.go:281 @ 01/01/27 18:21:17.726\n"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] Projected secret should be consumable from pods in volume with mappings [Conformance] [NodeConformance]",
+          "status": "FAIL",
+          "message": "[FAILED] failed to get logs from pod-projected-secrets-350cc9ea-7b7c-4...s/test/e2e/framework/pod/output/output.go:281 @ 01/01/27 18:21:34.295\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gci-gce.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798829033,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.410+3d1b70f3f7e760",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2139060984721969152",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2139060984721969152/build-log.txt",
+  "log": {
+    "bytes": 704346,
+    "md5": "a7c7be23093066ee5c4aa5fdb19d8c2d",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 89199,
+    "gcs": {
+      "generation": "1798829047179864",
+      "md5": "a7c7be23093066ee5c4aa5fdb19d8c2d",
+      "crc32c": "ce86dedc",
+      "bytes": 704346,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 90430,
+    "md5": "d86507d0239838df2f97992e1807ee68",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12106,
+    "gcs": {
+      "generation": "1798829049255739",
+      "md5": "d86507d0239838df2f97992e1807ee68",
+      "crc32c": "8f41515b",
+      "bytes": 90430,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2027-01-02T004339Z",
+  "archived_at": 1798850619.0,
+  "settled": true,
+  "final": false
+}

@@ -1,0 +1,144 @@
+{
+  "job": "ci-kubernetes-e2e-gce-cos-default-master",
+  "build": "2139014678888583168",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master",
+  "started": 1798815845,
+  "created": 1798815815,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-default-master",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-gce-cos-default-master.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Up",
+          "status": "FAIL",
+          "message": "error during ./hack/e2e-internal/e2e-up.sh: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798816422,
+  "commits": {
+    "kubernetes/kubernetes": "3d1b70f3f7e760cedf88d855849d48dfcde72bcf"
+  },
+  "job_version": "v1.39.0-alpha.0.410+3d1b70f3f7e760",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2139014678888583168",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2139014678888583168/build-log.txt",
+  "log": {
+    "bytes": 32873,
+    "md5": "ae0913476c95e2f5d140ce44c35ced52",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 8002,
+    "gcs": {
+      "generation": "1798816423456966",
+      "md5": "ae0913476c95e2f5d140ce44c35ced52",
+      "crc32c": "47e5cf83",
+      "bytes": 32873,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 96830,
+    "md5": "0f701396246b50bfb440daec8b35d9e7",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12408,
+    "gcs": {
+      "generation": "1798816425474018",
+      "md5": "0f701396246b50bfb440daec8b35d9e7",
+      "crc32c": "cfa15bec",
+      "bytes": 96830,
+      "encoding": "identity"
+    }
+  },
+  "artifacts": [
+    {
+      "path": "artifacts/bootstrap-e2e-master/containerd.log",
+      "bytes": 91522,
+      "md5": "680b3d12da4bf4f86e64af8e8c0a6341",
+      "verified": true,
+      "file": "bootstrap-e2e-master.containerd.log.gz",
+      "file_bytes": 11536,
+      "gcs": {
+        "generation": "1798816423338747",
+        "md5": "680b3d12da4bf4f86e64af8e8c0a6341",
+        "crc32c": "c6f0cfed",
+        "bytes": 91522,
+        "encoding": "identity"
+      }
+    },
+    {
+      "path": "artifacts/bootstrap-e2e-master/etcd.log",
+      "bytes": 20303,
+      "md5": "7743710b699728ee09ec6f35e8481d25",
+      "verified": true,
+      "file": "bootstrap-e2e-master.etcd.log.gz",
+      "file_bytes": 4375,
+      "gcs": {
+        "generation": "1798816423269863",
+        "md5": "7743710b699728ee09ec6f35e8481d25",
+        "crc32c": "ca746187",
+        "bytes": 20303,
+        "encoding": "identity"
+      }
+    },
+    {
+      "path": "artifacts/bootstrap-e2e-master/kube-master-configuration.log",
+      "bytes": 47630,
+      "md5": "2565b463337d283c8b19ceeea5143b23",
+      "verified": true,
+      "file": "bootstrap-e2e-master.kube-master-configuration.log.gz",
+      "file_bytes": 5408,
+      "gcs": {
+        "generation": "1798816423181885",
+        "md5": "2565b463337d283c8b19ceeea5143b23",
+        "crc32c": "b61c1947",
+        "bytes": 47630,
+        "encoding": "identity"
+      }
+    },
+    {
+      "path": "artifacts/bootstrap-e2e-master/kube-master-installation.log",
+      "bytes": 24299,
+      "md5": "c57c8ea5fb63ac5b962bf75f12df2db9",
+      "verified": true,
+      "file": "bootstrap-e2e-master.kube-master-installation.log.gz",
+      "file_bytes": 3678,
+      "gcs": {
+        "generation": "1798816423078877",
+        "md5": "c57c8ea5fb63ac5b962bf75f12df2db9",
+        "crc32c": "d159e321",
+        "bytes": 24299,
+        "encoding": "identity"
+      }
+    },
+    {
+      "path": "artifacts/bootstrap-e2e-master/serial-1.log",
+      "bytes": 74691,
+      "md5": "80de937a1e2dbb795c4ab61f3f098d29",
+      "verified": true,
+      "file": "bootstrap-e2e-master.serial-1.log.gz",
+      "file_bytes": 20102,
+      "gcs": {
+        "generation": "1798816423230048",
+        "md5": "80de937a1e2dbb795c4ab61f3f098d29",
+        "crc32c": "7ce05191",
+        "bytes": 74691,
+        "encoding": "identity"
+      }
+    }
+  ],
+  "node_e2e": false,
+  "archived_by_run": "2027-01-02T004339Z",
+  "archived_at": 1798850619.0,
+  "settled": true,
+  "final": false
+}

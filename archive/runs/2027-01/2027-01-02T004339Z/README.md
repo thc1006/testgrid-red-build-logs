@@ -1,0 +1,16 @@
+# Run 2027-01-02 00:43:39 UTC
+
+46 tabs read (0 failed), 108 red builds on TestGrid. This run archived 3 new builds.
+TestGrid's config: test-infra 68fbc37917bc of 2026-12-31T07:24:20Z, uploaded 2026-12-31T07:24:34Z, read by this run.
+
+[run.json](run.json) has the details; [INDEX.md](../../../INDEX.md) lists the archived builds of the last 14 days, and links a page for each week. A file marked provisional may have been taken before Prow finished uploading; it is compared with GCS on every run and fetched again if GCS changes.
+
+## Builds archived by this run (3)
+
+### 2027-01-01
+
+| Time | Tab | Build | Red tests | Files |
+|---|---|---|---|---|
+| 18:07 | blocking#gce-cos-master-default | [ci-kubernetes-e2e-gci-gce 2139060984721969152](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2139060984721969152) | Kubernetes e2e suite.\[It\] \[sig-cli\] Kubectl client Simple pod should return command exit c (+8) | [build-log.txt.gz](../../../runs/2027-01/2027-01-02T004339Z/ci-kubernetes-e2e-gci-gce/2139060984721969152/build-log.txt.gz) [podinfo.json.gz](../../../runs/2027-01/2027-01-02T004339Z/ci-kubernetes-e2e-gci-gce/2139060984721969152/podinfo.json.gz) |
+| 15:04 | blocking#gce-cos-default-master | [ci-kubernetes-e2e-gce-cos-default-master 2139014678888583168](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gce-cos-default-master/2139014678888583168) | kubetest.Up (+1) | [build-log.txt.gz](../../../runs/2027-01/2027-01-02T004339Z/ci-kubernetes-e2e-gce-cos-default-master/2139014678888583168/build-log.txt.gz) [podinfo.json.gz](../../../runs/2027-01/2027-01-02T004339Z/ci-kubernetes-e2e-gce-cos-default-master/2139014678888583168/podinfo.json.gz) [bootstrap-e2e-master.containerd.log.gz](../../../runs/2027-01/2027-01-02T004339Z/ci-kubernetes-e2e-gce-cos-default-master/2139014678888583168/bootstrap-e2e-master.containerd.log.gz) [bootstrap-e2e-master.etcd.log.gz](../../../runs/2027-01/2027-01-02T004339Z/ci-kubernetes-e2e-gce-cos-default-master/2139014678888583168/bootstrap-e2e-master.etcd.log.gz) [bootstrap-e2e-master.kube-master-configuration.log.gz](../../../runs/2027-01/2027-01-02T004339Z/ci-kubernetes-e2e-gce-cos-default-master/2139014678888583168/bootstrap-e2e-master.kube-master-configuration.log.gz) [bootstrap-e2e-master.kube-master-installation.log.gz](../../../runs/2027-01/2027-01-02T004339Z/ci-kubernetes-e2e-gce-cos-default-master/2139014678888583168/bootstrap-e2e-master.kube-master-installation.log.gz) [bootstrap-e2e-master.serial-1.log.gz](../../../runs/2027-01/2027-01-02T004339Z/ci-kubernetes-e2e-gce-cos-default-master/2139014678888583168/bootstrap-e2e-master.serial-1.log.gz) |
+| 12:27 | informing#kind-master-beta-enabled | [ci-kubernetes-e2e-kind-beta-enabled 2138975169195020288](https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-kind-beta-enabled/2138975169195020288) | Kubernetes e2e suite.\[It\] \[sig-storage\] Volume metrics PVC should create prometheus metric (+1) | [build-log.txt.gz](../../../runs/2027-01/2027-01-02T004339Z/ci-kubernetes-e2e-kind-beta-enabled/2138975169195020288/build-log.txt.gz) [podinfo.json.gz](../../../runs/2027-01/2027-01-02T004339Z/ci-kubernetes-e2e-kind-beta-enabled/2138975169195020288/podinfo.json.gz) |
