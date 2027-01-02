@@ -1,0 +1,75 @@
+{
+  "job": "ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "build": "2139280180760285184",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd",
+  "started": 1798879116,
+  "created": 1798879115,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-ubuntu-master-containerd",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-cli] Kubectl client Simple pod should support inline execution and attach",
+          "status": "FAIL",
+          "message": "[INTERRUPTED] Interrupted by User\nIn [It] at: k8s.io/kubernetes/test/e...etes/test/e2e/framework/kubectl/builder.go:97 @ 01/02/27 09:58:38.739\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-ubuntu-gce-containerd.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...r=/logs/artifacts --disable-log-dump=true (interrupted): exit status 1"
+        },
+        {
+          "test": "kubetest.Timeout",
+          "status": "FAIL",
+          "message": "kubetest --timeout triggered"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798884406,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.410+3d1b70f3f7e760",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2139280180760285184",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-ubuntu-gce-containerd/2139280180760285184/build-log.txt",
+  "log": {
+    "bytes": 154833,
+    "md5": "39483fa93a57b10037d5cf034125e99c",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 25261,
+    "gcs": {
+      "generation": "1798884419176895",
+      "md5": "39483fa93a57b10037d5cf034125e99c",
+      "crc32c": "ad8d7f7c",
+      "bytes": 154833,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 68865,
+    "md5": "fe49e7b5de43d9c091dacb3055fde3df",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 10746,
+    "gcs": {
+      "generation": "1798884421743723",
+      "md5": "fe49e7b5de43d9c091dacb3055fde3df",
+      "crc32c": "7c8824e9",
+      "bytes": 68865,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2027-01-02T124435Z",
+  "archived_at": 1798893875.0,
+  "settled": true,
+  "final": false
+}

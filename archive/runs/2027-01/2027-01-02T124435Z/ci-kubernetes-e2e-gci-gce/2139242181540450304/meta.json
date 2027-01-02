@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-gci-gce",
+  "build": "2139242181540450304",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce",
+  "started": 1798870056,
+  "created": 1798870055,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-master-default",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-api-machinery] AdmissionWebhook [Privileged:ClusterAdmin] should mutate custom resource with different stored version [Conformance]",
+          "status": "FAIL",
+          "message": "[FAILED] failed to delete CustomResourceDefinition(e2e-test-webhook-49....io/kubernetes/test/utils/crd/crd_util.go:107 @ 01/02/27 06:27:52.717\n"
+        },
+        {
+          "test": "ci-kubernetes-e2e-gci-gce.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798872193,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.410+3d1b70f3f7e760",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2139242181540450304",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2139242181540450304/build-log.txt",
+  "log": {
+    "bytes": 211349,
+    "md5": "3ec80416823ec636efdb79351615b508",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 30912,
+    "gcs": {
+      "generation": "1798872206766242",
+      "md5": "3ec80416823ec636efdb79351615b508",
+      "crc32c": "8abfa0b8",
+      "bytes": 211349,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 89558,
+    "md5": "367b42c10b57299b51c269215be4177c",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12124,
+    "gcs": {
+      "generation": "1798872208408055",
+      "md5": "367b42c10b57299b51c269215be4177c",
+      "crc32c": "3878db54",
+      "bytes": 89558,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2027-01-02T124435Z",
+  "archived_at": 1798893875.0,
+  "settled": true,
+  "final": false
+}

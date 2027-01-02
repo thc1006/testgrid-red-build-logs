@@ -1,0 +1,70 @@
+{
+  "job": "ci-kubernetes-e2e-gci-gce",
+  "build": "2139183039979196416",
+  "query": "kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce",
+  "started": 1798855956,
+  "created": 1798855955,
+  "tabs": [
+    {
+      "dashboard": "sig-release-master-blocking",
+      "tab": "gce-cos-master-default",
+      "tab_status": "FLAKY",
+      "red_cells": [
+        {
+          "test": "ci-kubernetes-e2e-gci-gce.Overall",
+          "status": "FAIL",
+          "message": ""
+        },
+        {
+          "test": "kubetest.Test",
+          "status": "FAIL",
+          "message": "error during ./hack/ginkgo-e2e.sh --ginkgo.skip=\\[Driver:.gcepd\\]|\\[Sl...=8 --report-dir=/logs/artifacts --disable-log-dump=true: exit status 1"
+        },
+        {
+          "test": "Kubernetes e2e suite.[It] [sig-storage] Volume metrics Ephemeral should create prometheus metrics for volume provisioning and attach/detach",
+          "status": "FAIL",
+          "message": "[FAILED] Unable to get updated metrics for plugin csi-hostpath-volume-...rnetes/test/e2e/storage/volume_metrics.go:624 @ 01/02/27 03:03:32.746\n"
+        }
+      ]
+    }
+  ],
+  "result": "FAILURE",
+  "finished": 1798859510,
+  "commits": {},
+  "job_version": "v1.39.0-alpha.0.410+3d1b70f3f7e760",
+  "prow_url": "https://prow.k8s.io/view/gs/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2139183039979196416",
+  "log_url": "https://storage.googleapis.com/kubernetes-ci-logs/logs/ci-kubernetes-e2e-gci-gce/2139183039979196416/build-log.txt",
+  "log": {
+    "bytes": 183450,
+    "md5": "3ca62afd22fc2d19ecdfa335bd2a7e26",
+    "verified": true,
+    "file": "build-log.txt.gz",
+    "file_bytes": 25394,
+    "gcs": {
+      "generation": "1798859525080535",
+      "md5": "3ca62afd22fc2d19ecdfa335bd2a7e26",
+      "crc32c": "2ab3d8ce",
+      "bytes": 183450,
+      "encoding": "identity"
+    }
+  },
+  "podinfo": {
+    "bytes": 90153,
+    "md5": "d409add5c6430cc5e5f8cbbf0028ed78",
+    "verified": true,
+    "file": "podinfo.json.gz",
+    "file_bytes": 12103,
+    "gcs": {
+      "generation": "1798859527737344",
+      "md5": "d409add5c6430cc5e5f8cbbf0028ed78",
+      "crc32c": "bdd360b8",
+      "bytes": 90153,
+      "encoding": "identity"
+    }
+  },
+  "node_e2e": false,
+  "archived_by_run": "2027-01-02T124435Z",
+  "archived_at": 1798893875.0,
+  "settled": true,
+  "final": false
+}
